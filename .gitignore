@@ -1,0 +1,20 @@
+# Build output
+build/
+.gradle/
+.idea/
+*.iml
+local.properties
+captures/
+.cxx/
+.externalNativeBuild/
+# Keep only the fixed debug key (not secret, same key for every build)
+*.jks
+*.p12
+*.pem
+*.key
+keystore.properties
+secrets.properties
+.env
+# OS
+.DS_Store
+Thumbs.db
