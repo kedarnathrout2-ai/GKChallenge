@@ -29,7 +29,7 @@
     <string name="cat_indian_gk">Indian GK</string>
     <string name="cat_odisha_gk">Odisha GK</string>
     <string name="cat_world_gk">World GK</string>
-    <string name="cat_science">Science</string>
+    <string name="cat_science">Science GK</string>
     <string name="cat_history">History</string>
     <string name="cat_geography">Geography</string>
     <string name="cat_indian_constitution">Indian Constitution</string>
@@ -38,7 +38,7 @@
     <string name="cat_space_universe">Space and Universe</string>
     <string name="cat_animals_nature">Animals and Nature</string>
     <string name="cat_computer_gk">Computer GK</string>
-    <string name="cat_mathematics">Mathematics</string>
+    <string name="cat_mathematics">Maths GK</string>
     <string name="cat_current_affairs">Current Affairs</string>
     <string name="cat_famous_personalities">Famous Personalities</string>
     <string name="cat_gk_kids">GK for Kids</string>
@@ -122,4 +122,15 @@
     <string name="trophy_reward">Reward: %1$d virtual coins</string>
     <string name="trophy_celebrate_title">Trophy unlocked!</string>
     <string name="trophy_celebrate_coins">Virtual coins added: %1$d</string>
+    <string name="setting_auto_next">Auto next question</string>
+    <string name="play_now_title">Play now</string>
+    <string name="play_level">Level</string>
+    <string name="play_length">How many questions</string>
+    <string name="play_start">Start quiz</string>
+    <string name="play_short_note">Only %1$d questions are ready right now, so this quiz will have %1$d.</string>
+    <string name="length_unlimited">Unlimited</string>
+    <string name="level_beginner">Beginner</string>
+    <string name="level_medium">Medium</string>
+    <string name="level_expert">Expert</string>
+    <string name="level_genius">Genius</string>
 </resources>

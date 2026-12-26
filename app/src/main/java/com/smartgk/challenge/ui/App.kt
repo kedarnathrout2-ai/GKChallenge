@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.ContextWrapper
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
@@ -15,6 +16,8 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -23,6 +26,8 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -52,6 +57,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -64,6 +70,7 @@ import com.smartgk.challenge.data.QuestionBank
 import com.smartgk.challenge.logic.AnswerResult
 import com.smartgk.challenge.logic.Categories
 import com.smartgk.challenge.logic.Mode
+import com.smartgk.challenge.logic.PlayLevel
 import com.smartgk.challenge.logic.Question
 import com.smartgk.challenge.logic.QuizEngine
 import com.smartgk.challenge.logic.QuizSummary
@@ -74,6 +81,7 @@ import com.smartgk.challenge.logic.Trophy
 import com.smartgk.challenge.logic.TrophyClaim
 import com.smartgk.challenge.logic.TrophyStats
 import kotlinx.coroutines.delay
+import kotlin.math.sin
 import java.time.LocalDate
 import java.util.Locale
 
@@ -224,6 +232,13 @@ private fun claimBonus(prefs: Prefs): Boolean {
     return true
 }
 
+private fun levelLabel(lv: PlayLevel): Int = when (lv) {
+    PlayLevel.BEGINNER -> R.string.level_beginner
+    PlayLevel.MEDIUM -> R.string.level_medium
+    PlayLevel.EXPERT -> R.string.level_expert
+    PlayLevel.GENIUS -> R.string.level_genius
+}
+
 private fun modeLabel(m: Mode): Int = when (m) {
     Mode.QUICK -> R.string.mode_quick
     Mode.DAILY -> R.string.mode_daily
@@ -276,7 +291,9 @@ fun App() {
     val bank = remember(lang) { QuestionBank.load(context, lang) }
     var themeChoice by remember { mutableIntStateOf(prefs.theme) }
     var soundOn by remember { mutableStateOf(prefs.sound) }
+    var autoNextOn by remember { mutableStateOf(prefs.autoNext) }
     var snap by remember { mutableStateOf(Snap.of(prefs)) }
+    var splashDone by remember { mutableStateOf(false) }
     var screen by remember {
         mutableStateOf<Screen>(if (prefs.language == null) Screen.Language else Screen.Home)
     }
@@ -289,6 +306,17 @@ fun App() {
     fun startQuiz(mode: Mode, category: String?) {
         if (mode.needsCategory && category == null) {
             screen = Screen.Topics(mode)
+            return
+        }
+        if (mode == Mode.MIXED) {
+            // Mixed GK uses the length and level chosen on Home. Only the pool size can make it shorter.
+            val picked = Scoring.selectForPlay(
+                bank,
+                PlayLevel.fromKey(prefs.levelChoice),
+                prefs.challengeChoice.takeIf { it > 0 },
+                System.nanoTime()
+            )
+            screen = Screen.Quiz(mode, null, picked)
             return
         }
         val questions = Scoring.selectQuestions(bank, mode, category, LocalDate.now())
@@ -307,12 +335,19 @@ fun App() {
                 }
                 Screen.Home -> HomeScreen(
                     snap = snap,
-                    onMode = { startQuiz(it, null) },
+                    prefs = prefs,
+                    available = bank.size,
+                    trophiesUnlocked = Trophies.unlockedCount(trophyStats(prefs)),
+                    onMode = { Sound.tap(soundOn); startQuiz(it, null) },
+                    onPlay = {
+                        Sound.tap(soundOn)
+                        startQuiz(Mode.MIXED, null)
+                    },
                     onBonus = {
                         claimBonus(prefs)
                         snap = Snap.of(prefs)
                     },
-                    onNav = { screen = it }
+                    onNav = { Sound.tap(soundOn); screen = it }
                 )
                 Screen.Leaderboard -> LeaderboardScreen(prefs) { screen = Screen.Home }
                 Screen.Progress -> ProgressScreen(snap) { screen = Screen.Home }
@@ -336,6 +371,11 @@ fun App() {
                         soundOn = it
                         prefs.sound = it
                     },
+                    autoNext = autoNextOn,
+                    onAutoNext = {
+                        autoNextOn = it
+                        prefs.autoNext = it
+                    },
                     onReset = {
                         prefs.resetProgress()
                         snap = Snap.of(prefs)
@@ -353,6 +393,7 @@ fun App() {
                     questions = s.questions,
                     lang = lang,
                     soundOn = soundOn,
+                    autoNext = autoNextOn,
                     onDone = { summary ->
                         val rewards = finishQuiz(prefs, summary)
                         snap = Snap.of(prefs)
@@ -370,7 +411,38 @@ fun App() {
                     onHome = { screen = Screen.Home }
                 )
             }
+            if (!splashDone) {
+                SplashScreen { splashDone = true }
+            }
         }
+    }
+}
+
+@Composable
+private fun SplashScreen(onDone: () -> Unit) {
+    LaunchedEffect(Unit) {
+        delay(1500)
+        onDone()
+    }
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(Color(0xFF000125)),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center
+    ) {
+        Image(
+            painter = painterResource(R.drawable.splash_brain),
+            contentDescription = null,
+            modifier = Modifier.size(200.dp)
+        )
+        Spacer(Modifier.height(16.dp))
+        Text(
+            stringResource(R.string.app_name),
+            color = Color(0xFFFFD54F),
+            fontWeight = FontWeight.Bold,
+            style = MaterialTheme.typography.titleLarge
+        )
     }
 }
 
@@ -413,10 +485,16 @@ private fun LanguageScreen(onPick: (String) -> Unit) {
 @Composable
 private fun HomeScreen(
     snap: Snap,
+    prefs: Prefs,
+    available: Int,
+    trophiesUnlocked: Int,
     onMode: (Mode) -> Unit,
+    onPlay: (PlayLevel, Int?) -> Unit,
     onBonus: () -> Unit,
     onNav: (Screen) -> Unit
 ) {
+    var level by remember { mutableStateOf(PlayLevel.fromKey(prefs.levelChoice)) }
+    var length by remember { mutableIntStateOf(prefs.challengeChoice) }
     Page {
         Title(stringResource(R.string.home_title))
         Card(modifier = Modifier.fillMaxWidth()) {
@@ -437,6 +515,51 @@ private fun HomeScreen(
                 Text(stringResource(R.string.bonus_claim, Scoring.DAILY_BONUS_COINS))
             }
         }
+        Card(modifier = Modifier.fillMaxWidth()) {
+            Column(modifier = Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(stringResource(R.string.play_now_title), fontWeight = FontWeight.Bold)
+                Text(stringResource(R.string.play_level))
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.fillMaxWidth()) {
+                    PlayLevel.entries.forEach { lv ->
+                        val label = stringResource(levelLabel(lv))
+                        val onPick = {
+                            level = lv
+                            prefs.levelChoice = lv.key
+                        }
+                        if (lv == level) {
+                            Button(onClick = onPick, modifier = Modifier.weight(1f)) { Text(label, maxLines = 1) }
+                        } else {
+                            OutlinedButton(onClick = onPick, modifier = Modifier.weight(1f)) { Text(label, maxLines = 1) }
+                        }
+                    }
+                }
+                Text(stringResource(R.string.play_length))
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.fillMaxWidth()) {
+                    listOf(10, 20, 50, 0).forEach { n ->
+                        val label = if (n == 0) stringResource(R.string.length_unlimited) else n.toString()
+                        val onPick = {
+                            length = n
+                            prefs.challengeChoice = n
+                        }
+                        if (n == length) {
+                            Button(onClick = onPick, modifier = Modifier.weight(1f)) { Text(label, maxLines = 1) }
+                        } else {
+                            OutlinedButton(onClick = onPick, modifier = Modifier.weight(1f)) { Text(label, maxLines = 1) }
+                        }
+                    }
+                }
+                val wanted = if (length == 0) available else length
+                if (wanted > available) {
+                    Text(stringResource(R.string.play_short_note, available), style = MaterialTheme.typography.bodySmall)
+                }
+                Button(
+                    onClick = { onPlay(level, if (length == 0) null else length) },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(stringResource(R.string.play_start))
+                }
+            }
+        }
         Mode.entries.forEach { m ->
             Button(onClick = { onMode(m) }, modifier = Modifier.fillMaxWidth()) {
                 Text(stringResource(modeLabel(m)))
@@ -444,7 +567,13 @@ private fun HomeScreen(
         }
         Text(stringResource(R.string.mode_note), style = MaterialTheme.typography.bodySmall)
         OutlinedButton(onClick = { onNav(Screen.Trophies) }, modifier = Modifier.fillMaxWidth()) {
-            Text(stringResource(R.string.trophies_title))
+            Column(modifier = Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(stringResource(R.string.trophies_title))
+                Text(
+                    stringResource(R.string.trophies_count, trophiesUnlocked, Trophies.all.size),
+                    style = MaterialTheme.typography.bodySmall
+                )
+            }
         }
         OutlinedButton(onClick = { onNav(Screen.Leaderboard) }, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(R.string.nav_leaderboard))
@@ -478,6 +607,7 @@ private fun QuizScreen(
     questions: List<Question>,
     lang: String,
     soundOn: Boolean,
+    autoNext: Boolean,
     onDone: (QuizSummary) -> Unit,
     onQuit: () -> Unit
 ) {
@@ -493,6 +623,7 @@ private fun QuizScreen(
     var chosen by remember { mutableIntStateOf(-1) }
     var ttsCode by remember { mutableStateOf<Int?>(null) }
     var seconds by remember { mutableIntStateOf(0) }
+    var balloonRun by remember { mutableIntStateOf(0) }
     val timed = mode.seconds != null
 
     val qIndex = engine.index
@@ -509,7 +640,17 @@ private fun QuizScreen(
         if (!engine.isLocked && engine.current != null) {
             engine.submit(null)
             tick++
-            Sound.play(soundOn, false)
+            Sound.lose(soundOn)
+        }
+    }
+
+    // After an answer locks, show the result briefly and move on by itself (Next skips the wait).
+    LaunchedEffect(engine.index, engine.isLocked) {
+        if (engine.isLocked && autoNext) {
+            val correct = (engine.lastResult as? AnswerResult.Recorded)?.correct == true
+            delay(if (correct) 1500L else 2500L)
+            engine.next()
+            if (engine.isOver) onDone(engine.summary(mode, category)) else tick++
         }
     }
 
@@ -527,7 +668,13 @@ private fun QuizScreen(
         val r = engine.submit(i)
         if (r is AnswerResult.Recorded) {
             chosen = i
-            Sound.play(soundOn, r.correct)
+            Sound.tap(soundOn)
+            if (r.correct) {
+                Sound.win(soundOn)
+                balloonRun++
+            } else {
+                Sound.lose(soundOn)
+            }
         }
         refresh()
     }
@@ -538,6 +685,7 @@ private fun QuizScreen(
     }
 
     fun doSkip() {
+        Sound.tap(soundOn)
         engine.skip()
         if (engine.isOver) onDone(engine.summary(mode, category)) else refresh()
     }
@@ -559,6 +707,7 @@ private fun QuizScreen(
         }
     }
 
+    Box(modifier = Modifier.fillMaxSize()) {
     Page {
         Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             TextButton(onClick = onQuit) { Text(stringResource(R.string.back)) }
@@ -676,10 +825,43 @@ private fun QuizScreen(
                 if (result != null && !won) {
                     Text(stringResource(R.string.correct_answer, q.options[result.correctIndex]))
                 }
-                Button(onClick = { goNext() }, modifier = Modifier.fillMaxWidth()) {
+                Button(onClick = { Sound.tap(soundOn); goNext() }, modifier = Modifier.fillMaxWidth()) {
                     Text(stringResource(if (isLast) R.string.finish else R.string.next))
                 }
             }
+        }
+    }
+    if (balloonRun > 0) Balloons(balloonRun)
+    }
+}
+
+@Composable
+private fun Balloons(run: Int) {
+    val progress = remember { Animatable(0f) }
+    LaunchedEffect(run) {
+        progress.snapTo(0f)
+        progress.animateTo(1f, tween(1600, easing = LinearEasing))
+    }
+    val p = progress.value
+    if (p >= 1f) return
+    val colors = listOf(
+        Color(0xFFFF5252), Color(0xFF448AFF), Color(0xFFFFD54F),
+        Color(0xFF69F0AE), Color(0xFFE040FB), Color(0xFFFF9100)
+    )
+    Canvas(modifier = Modifier.fillMaxSize()) {
+        val radius = 16.dp.toPx()
+        for (k in 0 until 14) {
+            val spread = ((k * 53) % 100) / 100f
+            val speed = 0.75f + ((k * 37) % 50) / 100f
+            val x = size.width * (0.08f + 0.84f * spread) + sin(p * 10f + k) * 14.dp.toPx()
+            val y = size.height * (1.1f - 1.3f * p * speed)
+            drawCircle(colors[k % colors.size], radius, Offset(x, y))
+            drawLine(
+                Color(0x99FFFFFF),
+                Offset(x, y + radius),
+                Offset(x, y + radius + 34.dp.toPx()),
+                strokeWidth = 1.5.dp.toPx()
+            )
         }
     }
 }
@@ -800,6 +982,8 @@ private fun SettingsScreen(
     onLanguage: (String) -> Unit,
     onTheme: (Int) -> Unit,
     onSound: (Boolean) -> Unit,
+    autoNext: Boolean,
+    onAutoNext: (Boolean) -> Unit,
     onReset: () -> Unit,
     onBack: () -> Unit
 ) {
@@ -838,6 +1022,11 @@ private fun SettingsScreen(
         Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Text(stringResource(R.string.setting_sound), modifier = Modifier.weight(1f))
             Switch(checked = soundOn, onCheckedChange = onSound)
+        }
+
+        Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Text(stringResource(R.string.setting_auto_next), modifier = Modifier.weight(1f))
+            Switch(checked = autoNext, onCheckedChange = onAutoNext)
         }
 
         OutlinedButton(onClick = { confirm = true }, modifier = Modifier.fillMaxWidth()) {

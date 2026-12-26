@@ -1,25 +1,64 @@
 package com.smartgk.challenge.audio
 
 import android.content.Context
-import android.media.AudioManager
-import android.media.ToneGenerator
-import android.os.Handler
-import android.os.Looper
+import android.media.AudioAttributes
+import android.media.AudioFormat
+import android.media.AudioTrack
 import android.speech.tts.TextToSpeech
+import com.smartgk.challenge.logic.Tones
 import java.util.Locale
+import java.util.concurrent.Executors
 
-/** Short synthesised tones. No sound files are needed. */
+/** Short synthesised tones, played from the samples in logic/Tones.kt. Off when the Settings switch is off. */
 object Sound {
-    private val handler = Handler(Looper.getMainLooper())
+    private val worker = Executors.newSingleThreadExecutor()
+    private val cache = HashMap<String, ShortArray>()
 
-    fun play(enabled: Boolean, win: Boolean) {
+    private fun samples(name: String): ShortArray = synchronized(cache) {
+        cache.getOrPut(name) {
+            when (name) {
+                "win" -> Tones.win()
+                "lose" -> Tones.lose()
+                else -> Tones.tap()
+            }
+        }
+    }
+
+    fun win(enabled: Boolean) = play(enabled, "win")
+
+    fun lose(enabled: Boolean) = play(enabled, "lose")
+
+    fun tap(enabled: Boolean) = play(enabled, "tap")
+
+    private fun play(enabled: Boolean, name: String) {
         if (!enabled) return
-        try {
-            val tone = ToneGenerator(AudioManager.STREAM_MUSIC, 60)
-            tone.startTone(if (win) ToneGenerator.TONE_PROP_ACK else ToneGenerator.TONE_PROP_NACK, 250)
-            handler.postDelayed({ tone.release() }, 500)
-        } catch (e: Exception) {
-            // Some phones refuse tones. The quiz still works without sound.
+        worker.execute {
+            try {
+                val data = samples(name)
+                val track = AudioTrack.Builder()
+                    .setAudioAttributes(
+                        AudioAttributes.Builder()
+                            .setUsage(AudioAttributes.USAGE_GAME)
+                            .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                            .build()
+                    )
+                    .setAudioFormat(
+                        AudioFormat.Builder()
+                            .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
+                            .setSampleRate(Tones.RATE)
+                            .setChannelMask(AudioFormat.CHANNEL_OUT_MONO)
+                            .build()
+                    )
+                    .setTransferMode(AudioTrack.MODE_STATIC)
+                    .setBufferSizeInBytes(data.size * 2)
+                    .build()
+                track.write(data, 0, data.size)
+                track.play()
+                Thread.sleep(Tones.durationMillis(data) + 60)
+                track.release()
+            } catch (e: Exception) {
+                // Some phones refuse audio. The quiz still works without sound.
+            }
         }
     }
 }

@@ -42,6 +42,13 @@ class Prefs(context: Context) {
             sp.edit().putBoolean("sound", value).apply()
         }
 
+    /** Moves to the next question by itself after an answer. The Next button always works too. */
+    var autoNext: Boolean
+        get() = sp.getBoolean("auto_next", true)
+        set(value) {
+            sp.edit().putBoolean("auto_next", value).apply()
+        }
+
     var xp: Int
         get() = sp.getInt("xp", 0)
         set(value) {
