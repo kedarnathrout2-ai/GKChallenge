@@ -84,20 +84,6 @@
     "hint": "Its aerial roots grow down and become new trunks."
   },
   {
-    "id": "indian_gk-107",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "Who wrote the national song 'Vande Mataram'?",
-    "options": [
-      "Bankim Chandra Chatterjee",
-      "Rabindranath Tagore",
-      "Sarojini Naidu",
-      "Subramania Bharati"
-    ],
-    "correct": 0,
-    "hint": "He was a novelist from Bengal who wrote Anandamath."
-  },
-  {
     "id": "indian_gk-108",
     "category": "indian_gk",
     "difficulty": "medium",
@@ -168,90 +154,6 @@
     "hint": "It was sung at the Indian National Congress session of that year."
   },
   {
-    "id": "indian_gk-113",
-    "category": "indian_gk",
-    "difficulty": "easy",
-    "text": "Which Indian city is known as the Pink City?",
-    "options": [
-      "Jodhpur",
-      "Udaipur",
-      "Jaipur",
-      "Bikaner"
-    ],
-    "correct": 2,
-    "hint": "Its old buildings were painted pink in 1876."
-  },
-  {
-    "id": "indian_gk-114",
-    "category": "indian_gk",
-    "difficulty": "easy",
-    "text": "Which state's name means 'land of five rivers'?",
-    "options": [
-      "Punjab",
-      "Haryana",
-      "Gujarat",
-      "Rajasthan"
-    ],
-    "correct": 0,
-    "hint": "The name comes from the Persian words for five waters."
-  },
-  {
-    "id": "indian_gk-115",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "Which is the largest Indian state by area?",
-    "options": [
-      "Madhya Pradesh",
-      "Maharashtra",
-      "Rajasthan",
-      "Uttar Pradesh"
-    ],
-    "correct": 2,
-    "hint": "It is famous for the Thar Desert."
-  },
-  {
-    "id": "indian_gk-116",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "Which is the smallest Indian state by area?",
-    "options": [
-      "Sikkim",
-      "Goa",
-      "Tripura",
-      "Mizoram"
-    ],
-    "correct": 1,
-    "hint": "It is on the west coast and is known for its beaches."
-  },
-  {
-    "id": "indian_gk-117",
-    "category": "indian_gk",
-    "difficulty": "hard",
-    "text": "Which is the highest peak in India?",
-    "options": [
-      "Nanda Devi",
-      "K2",
-      "Kangchenjunga",
-      "Anamudi"
-    ],
-    "correct": 2,
-    "hint": "It lies on the border of Sikkim and Nepal."
-  },
-  {
-    "id": "indian_gk-118",
-    "category": "indian_gk",
-    "difficulty": "hard",
-    "text": "Which river is called the Dakshin Ganga?",
-    "options": [
-      "Krishna",
-      "Godavari",
-      "Kaveri",
-      "Tapi"
-    ],
-    "correct": 1,
-    "hint": "It is the longest river of peninsular India."
-  },
-  {
     "id": "indian_gk-119",
     "category": "indian_gk",
     "difficulty": "easy",
@@ -278,62 +180,6 @@
     ],
     "correct": 1,
     "hint": "She took office in 2007."
-  },
-  {
-    "id": "indian_gk-121",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "Who was the first Indian citizen to travel to space?",
-    "options": [
-      "Kalpana Chawla",
-      "Rakesh Sharma",
-      "Sunita Williams",
-      "Yuri Gagarin"
-    ],
-    "correct": 1,
-    "hint": "He flew on a Soviet mission in 1984."
-  },
-  {
-    "id": "indian_gk-122",
-    "category": "indian_gk",
-    "difficulty": "easy",
-    "text": "Which ISRO mission made India's first soft landing near the Moon's south pole?",
-    "options": [
-      "Mangalyaan",
-      "Chandrayaan-2",
-      "Chandrayaan-3",
-      "Aditya-L1"
-    ],
-    "correct": 2,
-    "hint": "It landed on 23 August 2023."
-  },
-  {
-    "id": "indian_gk-123",
-    "category": "indian_gk",
-    "difficulty": "easy",
-    "text": "Which ISRO mission reached Mars orbit in 2014?",
-    "options": [
-      "Chandrayaan-1",
-      "Mangalyaan",
-      "Aditya-L1",
-      "Gaganyaan"
-    ],
-    "correct": 1,
-    "hint": "It was India's first mission to Mars."
-  },
-  {
-    "id": "indian_gk-124",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "Who was the chairman of the Drafting Committee of the Indian Constitution?",
-    "options": [
-      "Rajendra Prasad",
-      "B. R. Ambedkar",
-      "Jawaharlal Nehru",
-      "Sardar Patel"
-    ],
-    "correct": 1,
-    "hint": "He is called the Father of the Indian Constitution."
   },
   {
     "id": "indian_gk-125",
@@ -392,90 +238,6 @@
     "hint": "Four languages were added in 2003."
   },
   {
-    "id": "indian_gk-129",
-    "category": "indian_gk",
-    "difficulty": "easy",
-    "text": "Which state has the largest population in India?",
-    "options": [
-      "Maharashtra",
-      "Bihar",
-      "Uttar Pradesh",
-      "West Bengal"
-    ],
-    "correct": 2,
-    "hint": "Its capital is Lucknow."
-  },
-  {
-    "id": "indian_gk-131",
-    "category": "indian_gk",
-    "difficulty": "easy",
-    "text": "What is India's highest civilian award?",
-    "options": [
-      "Padma Vibhushan",
-      "Bharat Ratna",
-      "Param Vir Chakra",
-      "Padma Shri"
-    ],
-    "correct": 1,
-    "hint": "It is given for exceptional service to the nation."
-  },
-  {
-    "id": "indian_gk-132",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "What is India's highest award for bravery in the face of the enemy?",
-    "options": [
-      "Ashoka Chakra",
-      "Param Vir Chakra",
-      "Vir Chakra",
-      "Kirti Chakra"
-    ],
-    "correct": 1,
-    "hint": "Its name means the wheel of supreme valour."
-  },
-  {
-    "id": "indian_gk-133",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "Which award is India's highest literary honour?",
-    "options": [
-      "Sahitya Akademi Award",
-      "Jnanpith Award",
-      "Saraswati Samman",
-      "Padma Bhushan"
-    ],
-    "correct": 1,
-    "hint": "It is given by the Bharatiya Jnanpith trust."
-  },
-  {
-    "id": "indian_gk-134",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "Which award is India's highest honour for cinema?",
-    "options": [
-      "Filmfare Award",
-      "Dadasaheb Phalke Award",
-      "Padma Shri",
-      "Sangeet Natak Akademi Award"
-    ],
-    "correct": 1,
-    "hint": "It is named after the maker of India's first full-length feature film."
-  },
-  {
-    "id": "indian_gk-135",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "In which year was the rupee symbol ₹ adopted?",
-    "options": [
-      "2000",
-      "2010",
-      "1991",
-      "2015"
-    ],
-    "correct": 1,
-    "hint": "It was designed by D. Udaya Kumar."
-  },
-  {
     "id": "indian_gk-136",
     "category": "indian_gk",
     "difficulty": "easy",
@@ -488,20 +250,6 @@
     ],
     "correct": 0,
     "hint": "It lies on the banks of the Brahmaputra."
-  },
-  {
-    "id": "indian_gk-138",
-    "category": "indian_gk",
-    "difficulty": "easy",
-    "text": "Which mountain range runs along the western coast of India?",
-    "options": [
-      "Aravalli",
-      "Western Ghats",
-      "Vindhya",
-      "Satpura"
-    ],
-    "correct": 1,
-    "hint": "It is a UNESCO World Heritage Site."
   },
   {
     "id": "indian_gk-139",
@@ -518,34 +266,6 @@
     "hint": "The line passes near Mirzapur in Uttar Pradesh."
   },
   {
-    "id": "indian_gk-140",
-    "category": "indian_gk",
-    "difficulty": "easy",
-    "text": "Bharatanatyam is a classical dance form from which state?",
-    "options": [
-      "Kerala",
-      "Odisha",
-      "Tamil Nadu",
-      "Manipur"
-    ],
-    "correct": 2,
-    "hint": "It is one of the oldest classical dance forms of India."
-  },
-  {
-    "id": "indian_gk-141",
-    "category": "indian_gk",
-    "difficulty": "easy",
-    "text": "Kathakali, known for elaborate make-up and costumes, comes from which state?",
-    "options": [
-      "Kerala",
-      "Karnataka",
-      "Assam",
-      "Bihar"
-    ],
-    "correct": 0,
-    "hint": "Its dancers wear large, painted face masks."
-  },
-  {
     "id": "indian_gk-142",
     "category": "indian_gk",
     "difficulty": "medium",
@@ -558,20 +278,6 @@
     ],
     "correct": 0,
     "hint": "It is named after a village in Krishna district."
-  },
-  {
-    "id": "indian_gk-143",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "Who wrote the Ramcharitmanas?",
-    "options": [
-      "Kabir",
-      "Tulsidas",
-      "Surdas",
-      "Mirabai"
-    ],
-    "correct": 1,
-    "hint": "It is written in Awadhi and retells the story of Rama."
   },
   {
     "id": "indian_gk-144",
@@ -672,20 +378,6 @@
     "hint": "Devotees offer prayers at rivers and ponds at sunrise and sunset."
   },
   {
-    "id": "indian_gk-151",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "How many seats in the Lok Sabha are filled by direct election?",
-    "options": [
-      "545",
-      "543",
-      "552",
-      "250"
-    ],
-    "correct": 1,
-    "hint": "The Rajya Sabha has a maximum of 250 members."
-  },
-  {
     "id": "indian_gk-152",
     "category": "indian_gk",
     "difficulty": "medium",
@@ -770,20 +462,6 @@
     "hint": "He is known as the Milkman of India."
   },
   {
-    "id": "indian_gk-158",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "Which Indian won the Nobel Prize in Physics in 1930?",
-    "options": [
-      "S. Chandrasekhar",
-      "C. V. Raman",
-      "Har Gobind Khorana",
-      "Amartya Sen"
-    ],
-    "correct": 1,
-    "hint": "The effect of light scattering is named after him."
-  },
-  {
     "id": "indian_gk-160",
     "category": "indian_gk",
     "difficulty": "medium",
@@ -796,20 +474,6 @@
     ],
     "correct": 0,
     "hint": "She worked with the poor in Kolkata."
-  },
-  {
-    "id": "indian_gk-161",
-    "category": "indian_gk",
-    "difficulty": "medium",
-    "text": "Which Indian poet won the Nobel Prize in Literature in 1913?",
-    "options": [
-      "Sarojini Naidu",
-      "Rabindranath Tagore",
-      "Mulk Raj Anand",
-      "Bankim Chandra Chatterjee"
-    ],
-    "correct": 1,
-    "hint": "He wrote Gitanjali."
   },
   {
     "id": "indian_gk-162",

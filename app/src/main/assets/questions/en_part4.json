@@ -143,12 +143,12 @@
     "id": "odisha_gk-111",
     "category": "odisha_gk",
     "difficulty": "medium",
-    "text": "Similipal, a tiger reserve in Mayurbhanj, is in which Odisha national park group?",
+    "text": "Similipal, a famous tiger reserve, is in which Odisha district?",
     "options": [
-      "Similipal",
-      "Bhitarkanika",
-      "Nandankanan",
-      "Chandaka"
+      "Mayurbhanj",
+      "Ganjam",
+      "Koraput",
+      "Sundargarh"
     ],
     "correct": 0,
     "hint": "It has the Joranda and Barehipani waterfalls."
@@ -292,20 +292,6 @@
     ],
     "correct": 0,
     "hint": "He was a king of Kalinga and his inscriptions are found in the Udayagiri and Khandagiri caves."
-  },
-  {
-    "id": "odisha_gk-122",
-    "category": "odisha_gk",
-    "difficulty": "easy",
-    "text": "Odissi is which type of dance?",
-    "options": [
-      "Classical dance of Odisha",
-      "Folk dance of Assam",
-      "Martial art of Kerala",
-      "Folk dance of Punjab"
-    ],
-    "correct": 0,
-    "hint": "It is one of India's eight classical dance forms."
   },
   {
     "id": "odisha_gk-123",
@@ -921,7 +907,7 @@
       "Hindi"
     ],
     "correct": 0,
-    "hint": "It was given the status of a Classical Language in 2014."
+    "hint": "Most people in the state speak it at home, and it is written in its own script."
   },
   {
     "id": "odisha_gk-167",
@@ -994,20 +980,6 @@
     "hint": "The deities are bathed in water on this full moon day."
   },
   {
-    "id": "odisha_gk-172",
-    "category": "odisha_gk",
-    "difficulty": "medium",
-    "text": "Konark is a town in which Odisha district?",
-    "options": [
-      "Puri",
-      "Khordha",
-      "Angul",
-      "Keonjhar"
-    ],
-    "correct": 0,
-    "hint": "It is near the Bay of Bengal."
-  },
-  {
     "id": "odisha_gk-173",
     "category": "odisha_gk",
     "difficulty": "hard",
@@ -1034,20 +1006,6 @@
     ],
     "correct": 1,
     "hint": "It is a bird with bright blue wings seen in open fields and on wires."
-  },
-  {
-    "id": "odisha_gk-175",
-    "category": "odisha_gk",
-    "difficulty": "medium",
-    "text": "Dhauli, where Ashoka's rock edicts are carved, is near which Odisha city?",
-    "options": [
-      "Puri",
-      "Bhubaneswar",
-      "Cuttack",
-      "Konark"
-    ],
-    "correct": 1,
-    "hint": "The edicts were carved after the Kalinga War."
   },
   {
     "id": "odisha_gk-176",

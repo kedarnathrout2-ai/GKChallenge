@@ -428,10 +428,10 @@
       "Kanyakumari",
       "Rameswaram",
       "Point Calimere",
-      "Cape Comorin"
+      "Kovalam"
     ],
     "correct": 0,
-    "hint": "Cape Comorin is another name for the same place."
+    "hint": "The Arabian Sea, the Bay of Bengal and the Indian Ocean meet at its shore."
   },
   {
     "id": "geography-105",
@@ -714,20 +714,6 @@
     "hint": "It is the capital of Karnataka."
   },
   {
-    "id": "geography-125",
-    "category": "geography",
-    "difficulty": "medium",
-    "text": "Which Indian state is famous for the one-horned rhinoceros in Kaziranga National Park?",
-    "options": [
-      "Assam",
-      "Odisha",
-      "Kerala",
-      "Gujarat"
-    ],
-    "correct": 0,
-    "hint": "Kaziranga lies along the Brahmaputra river."
-  },
-  {
     "id": "indian_constitution-101",
     "category": "indian_constitution",
     "difficulty": "easy",
@@ -818,7 +804,7 @@
     "text": "Who elects the President of India?",
     "options": [
       "Electoral college",
-      "Lok Sabha members only",
+      "Lok Sabha members",
       "Citizens by direct vote",
       "Prime Minister and Cabinet"
     ],
@@ -837,7 +823,7 @@
       "Supreme Court"
     ],
     "correct": 0,
-    "hint": "A Money Bill is introduced only in the Lok Sabha."
+    "hint": "Money Bills deal with taxes and government spending."
   },
   {
     "id": "indian_constitution-109",
@@ -894,20 +880,6 @@
     ],
     "correct": 0,
     "hint": "It was passed in 2016."
-  },
-  {
-    "id": "indian_constitution-113",
-    "category": "indian_constitution",
-    "difficulty": "hard",
-    "text": "Who was the first President of the Constituent Assembly?",
-    "options": [
-      "Rajendra Prasad",
-      "B. R. Ambedkar",
-      "Jawaharlal Nehru",
-      "Sardar Patel"
-    ],
-    "correct": 0,
-    "hint": "He later became the first President of India."
   },
   {
     "id": "indian_constitution-114",
@@ -1456,34 +1428,6 @@
     "hint": "It is the only planet known to support life."
   },
   {
-    "id": "space_universe-103",
-    "category": "space_universe",
-    "difficulty": "medium",
-    "text": "Which planet is the hottest in the Solar System?",
-    "options": [
-      "Venus",
-      "Mercury",
-      "Mars",
-      "Jupiter"
-    ],
-    "correct": 0,
-    "hint": "Its thick atmosphere traps heat."
-  },
-  {
-    "id": "space_universe-104",
-    "category": "space_universe",
-    "difficulty": "medium",
-    "text": "Who was the first Indian woman to go to space?",
-    "options": [
-      "Kalpana Chawla",
-      "Sunita Williams",
-      "Rakesh Sharma",
-      "Tessy Thomas"
-    ],
-    "correct": 0,
-    "hint": "She flew on the Space Shuttle Columbia in 1997."
-  },
-  {
     "id": "space_universe-105",
     "category": "space_universe",
     "difficulty": "medium",
@@ -1562,24 +1506,10 @@
       "Light year",
       "Kilogram",
       "Newton",
-      "Parsec only"
+      "Kelvin"
     ],
     "correct": 0,
     "hint": "It is the distance light travels in one year."
-  },
-  {
-    "id": "space_universe-111",
-    "category": "space_universe",
-    "difficulty": "easy",
-    "text": "Which is the closest star to the Earth other than the Sun?",
-    "options": [
-      "Proxima Centauri",
-      "Sirius",
-      "Vega",
-      "Polaris"
-    ],
-    "correct": 0,
-    "hint": "It is part of the Alpha Centauri system."
   },
   {
     "id": "space_universe-112",
@@ -1966,7 +1896,7 @@
     "text": "What does the term 'bug' mean in computer programming?",
     "options": [
       "An error in a program",
-      "A virus only",
+      "A virus",
       "A hardware upgrade",
       "A type of monitor"
     ],
