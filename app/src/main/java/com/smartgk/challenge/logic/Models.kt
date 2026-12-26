@@ -86,5 +86,9 @@ data class Rewards(
     val bestScore: Int,
     val levelBefore: Int,
     val levelAfter: Int,
-    val dailyRewarded: Boolean
+    val dailyRewarded: Boolean,
+    /** Trophies unlocked by this quiz (paid now). */
+    val newTrophies: List<Trophy> = emptyList(),
+    /** Virtual coins paid for those trophies. */
+    val trophyCoins: Int = 0
 )

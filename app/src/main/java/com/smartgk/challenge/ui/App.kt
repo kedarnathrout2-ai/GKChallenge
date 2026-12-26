@@ -69,6 +69,10 @@ import com.smartgk.challenge.logic.QuizEngine
 import com.smartgk.challenge.logic.QuizSummary
 import com.smartgk.challenge.logic.Rewards
 import com.smartgk.challenge.logic.Scoring
+import com.smartgk.challenge.logic.Trophies
+import com.smartgk.challenge.logic.Trophy
+import com.smartgk.challenge.logic.TrophyClaim
+import com.smartgk.challenge.logic.TrophyStats
 import kotlinx.coroutines.delay
 import java.time.LocalDate
 import java.util.Locale
@@ -96,6 +100,7 @@ private sealed class Screen {
     data object Leaderboard : Screen()
     data object Progress : Screen()
     data object Settings : Screen()
+    data object Trophies : Screen()
     data class Topics(val mode: Mode) : Screen()
     data class Quiz(val mode: Mode, val category: String?, val questions: List<Question>) : Screen()
     data class Results(val summary: QuizSummary, val rewards: Rewards) : Screen()
@@ -148,7 +153,9 @@ private fun finishQuiz(prefs: Prefs, s: QuizSummary): Rewards {
     val xp = Scoring.xpForQuiz(s.correct, s.total)
     val coins = Scoring.coinsForQuiz(s.correct, s.total)
     prefs.xp = prefs.xp + xp
-    prefs.coins = prefs.coins + coins
+    prefs.addCoins(coins)
+    if (Trophies.isWin(s.correct, s.total)) prefs.wins = prefs.wins + 1
+    for ((category, n) in s.categoryCorrect) prefs.addCategoryCorrect(category, n)
 
     val previousBest = prefs.bestFor(s.mode)
     val newBest = s.score > previousBest
@@ -163,6 +170,7 @@ private fun finishQuiz(prefs: Prefs, s: QuizSummary): Rewards {
     prefs.correctTotal = prefs.correctTotal + s.correct
     if (s.total > 0 && s.correct == s.total) prefs.perfects = prefs.perfects + 1
 
+    val paid = payTrophies(prefs)
     return Rewards(
         xp = xp,
         coins = coins,
@@ -170,8 +178,39 @@ private fun finishQuiz(prefs: Prefs, s: QuizSummary): Rewards {
         bestScore = maxOf(previousBest, s.score),
         levelBefore = levelBefore,
         levelAfter = Scoring.levelFor(prefs.xp),
-        dailyRewarded = false
+        dailyRewarded = false,
+        newTrophies = paid.newlyUnlocked,
+        trophyCoins = paid.coinsAwarded
     )
+}
+
+/** The real local numbers that trophies are measured from. */
+internal fun trophyStats(p: Prefs): TrophyStats = TrophyStats(
+    wins = p.wins,
+    correctTotal = p.correctTotal,
+    bestStreak = p.bestStreak,
+    level = Scoring.levelFor(p.xp),
+    categoryCorrect = p.categoryCorrect(),
+    perfects = p.perfects,
+    coinsEarned = p.coinsEarned
+)
+
+/**
+ * Pays every trophy that is unlocked but not yet paid, once each. Paying coins can unlock coin
+ * trophies, so this repeats until nothing new is unlocked. Returns everything paid in this call.
+ */
+internal fun payTrophies(p: Prefs): TrophyClaim {
+    val paidNow = ArrayList<Trophy>()
+    var coinsNow = 0
+    while (true) {
+        val claim = Trophies.newlyUnlocked(trophyStats(p), p.trophiesPaid)
+        if (claim.newlyUnlocked.isEmpty()) break
+        p.trophiesPaid = p.trophiesPaid + claim.newlyUnlocked.map { it.id }
+        p.addCoins(claim.coinsAwarded)
+        paidNow.addAll(claim.newlyUnlocked)
+        coinsNow += claim.coinsAwarded
+    }
+    return TrophyClaim(paidNow, coinsNow)
 }
 
 /** Adds the daily bonus once per day. Returns false if it was already claimed today. */
@@ -179,8 +218,9 @@ private fun claimBonus(prefs: Prefs): Boolean {
     val today = LocalDate.now()
     val last = prefs.lastBonus?.let { LocalDate.parse(it) }
     if (!Scoring.canClaimDailyBonus(last, today)) return false
-    prefs.coins = prefs.coins + Scoring.DAILY_BONUS_COINS
+    prefs.addCoins(Scoring.DAILY_BONUS_COINS)
     prefs.lastBonus = today.toString()
+    payTrophies(prefs)
     return true
 }
 
@@ -198,7 +238,7 @@ private fun modeLabel(m: Mode): Int = when (m) {
     Mode.OFFLINE -> R.string.mode_offline
 }
 
-private fun categoryLabel(id: String): Int = when (id) {
+internal fun categoryLabel(id: String): Int = when (id) {
     "indian_gk" -> R.string.cat_indian_gk
     "odisha_gk" -> R.string.cat_odisha_gk
     "world_gk" -> R.string.cat_world_gk
@@ -276,6 +316,10 @@ fun App() {
                 )
                 Screen.Leaderboard -> LeaderboardScreen(prefs) { screen = Screen.Home }
                 Screen.Progress -> ProgressScreen(snap) { screen = Screen.Home }
+                Screen.Trophies -> TrophiesScreen(prefs) {
+                    snap = Snap.of(prefs)
+                    screen = Screen.Home
+                }
                 Screen.Settings -> SettingsScreen(
                     lang = lang,
                     themeChoice = themeChoice,
@@ -331,7 +375,7 @@ fun App() {
 }
 
 @Composable
-private fun Page(content: @Composable () -> Unit) {
+internal fun Page(content: @Composable () -> Unit) {
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -344,12 +388,12 @@ private fun Page(content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun Title(text: String) {
+internal fun Title(text: String) {
     Text(text, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
 }
 
 @Composable
-private fun BackRow(title: String, onBack: () -> Unit) {
+internal fun BackRow(title: String, onBack: () -> Unit) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         TextButton(onClick = onBack) { Text(stringResource(R.string.back)) }
         Title(title)
@@ -399,6 +443,9 @@ private fun HomeScreen(
             }
         }
         Text(stringResource(R.string.mode_note), style = MaterialTheme.typography.bodySmall)
+        OutlinedButton(onClick = { onNav(Screen.Trophies) }, modifier = Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.trophies_title))
+        }
         OutlinedButton(onClick = { onNav(Screen.Leaderboard) }, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(R.string.nav_leaderboard))
         }
@@ -681,6 +728,9 @@ private fun ResultsScreen(s: QuizSummary, r: Rewards, onAgain: () -> Unit, onHom
             }
             Text(stringResource(R.string.best_line, r.bestScore))
             Text(stringResource(R.string.level_line, r.levelAfter))
+            if (r.newTrophies.isNotEmpty()) {
+                CelebrationCard(TrophyClaim(r.newTrophies, r.trophyCoins))
+            }
             Button(onClick = onAgain, modifier = Modifier.fillMaxWidth()) {
                 Text(stringResource(R.string.play_again))
             }

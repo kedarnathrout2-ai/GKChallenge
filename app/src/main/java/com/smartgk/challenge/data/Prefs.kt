@@ -3,6 +3,7 @@ package com.smartgk.challenge.data
 import android.content.Context
 import android.content.SharedPreferences
 import com.smartgk.challenge.logic.Mode
+import com.smartgk.challenge.logic.MissionCounts
 
 /** Local progress and settings, kept only on this phone (SharedPreferences). Nothing is sent anywhere. */
 class Prefs(context: Context) {
@@ -140,6 +141,106 @@ class Prefs(context: Context) {
         set(value) {
             sp.edit().putStringSet("trophies_paid", value.toSet()).apply()
         }
+
+    /** True after the opening screens (language, level, challenge) are done once. */
+    var onboarded: Boolean
+        get() = sp.getBoolean("onboarded", false)
+        set(value) {
+            sp.edit().putBoolean("onboarded", value).apply()
+        }
+
+    /** Opening step to show after a restart: 0 splash, 1 welcome, 2 language, 3 level, 4 challenge. */
+    var onboardStep: Int
+        get() = sp.getInt("onboard_step", 0)
+        set(value) {
+            sp.edit().putInt("onboard_step", value).apply()
+        }
+
+    /** Level chosen on the opening screen, as a PlayLevel key. */
+    var levelChoice: String?
+        get() = sp.getString("level_choice", null)
+        set(value) {
+            sp.edit().putString("level_choice", value).apply()
+        }
+
+    /** Questions per Play Now round. 0 means Unlimited. */
+    var challengeChoice: Int
+        get() = sp.getInt("challenge_choice", 10)
+        set(value) {
+            sp.edit().putInt("challenge_choice", value).apply()
+        }
+
+    /** ISO date on which the Daily Surprise question was answered. */
+    var surpriseDate: String?
+        get() = sp.getString("surprise_date", null)
+        set(value) {
+            sp.edit().putString("surprise_date", value).apply()
+        }
+
+    /** ISO date of the last spin of the wheel. */
+    var lastSpin: String?
+        get() = sp.getString("last_spin", null)
+        set(value) {
+            sp.edit().putString("last_spin", value).apply()
+        }
+
+    /** ISO dates on which at least one quiz was finished (for the quiz calendar). */
+    var playedDates: Set<String>
+        get() = sp.getStringSet("played_dates", emptySet())?.toSet() ?: emptySet()
+        set(value) {
+            sp.edit().putStringSet("played_dates", value.toSet()).apply()
+        }
+
+    /** Accent colour theme id that is currently selected. */
+    var accent: String
+        get() = sp.getString("accent", "blue") ?: "blue"
+        set(value) {
+            sp.edit().putString("accent", value).apply()
+        }
+
+    /** Accent themes the member has bought with virtual coins. */
+    var themesOwned: Set<String>
+        get() = sp.getStringSet("themes_owned", emptySet())?.toSet() ?: emptySet()
+        set(value) {
+            sp.edit().putStringSet("themes_owned", value.toSet()).apply()
+        }
+
+    /** Mission counters for [dayKey] only; a new day starts from zero. */
+    fun dayCounts(dayKey: String): MissionCounts = countsFor("mis_day", dayKey)
+
+    fun addDayCounts(dayKey: String, add: MissionCounts) = addCounts("mis_day", dayKey, add)
+
+    /** Mission counters for [weekKey] only; a new week starts from zero. */
+    fun weekCounts(weekKey: String): MissionCounts = countsFor("mis_week", weekKey)
+
+    fun addWeekCounts(weekKey: String, add: MissionCounts) = addCounts("mis_week", weekKey, add)
+
+    /** Mission reward keys ("id:period") that have been paid. */
+    var missionsPaid: Set<String>
+        get() = sp.getStringSet("missions_paid", emptySet())?.toSet() ?: emptySet()
+        set(value) {
+            sp.edit().putStringSet("missions_paid", value.toSet()).apply()
+        }
+
+    private fun countsFor(prefix: String, key: String): MissionCounts {
+        if (sp.getString(prefix, null) != key) return MissionCounts()
+        return MissionCounts(
+            quizzes = sp.getInt("$prefix.quizzes", 0),
+            correct = sp.getInt("$prefix.correct", 0),
+            perfects = sp.getInt("$prefix.perfects", 0)
+        )
+    }
+
+    private fun addCounts(prefix: String, key: String, add: MissionCounts) {
+        val now = countsFor(prefix, key)
+        sp.edit()
+            .putString(prefix, key)
+            .putInt("$prefix.quizzes", now.quizzes + add.quizzes)
+            .putInt("$prefix.correct", now.correct + add.correct)
+            .putInt("$prefix.perfects", now.perfects + add.perfects)
+            .apply()
+    }
+
 
     fun bestFor(mode: Mode): Int = sp.getInt("best_${mode.name}", 0)
 

@@ -90,4 +90,34 @@ object Scoring {
         val chosen = sorted.shuffled(Random(seed)).take(mode.count)
         return chosen.sortedBy { it.difficulty.rank }
     }
+
+    /**
+     * Questions for Play Now. The chosen level comes first; if it has too few questions, the nearest
+     * levels fill the rest, so the requested count is really delivered whenever the bank is big enough.
+     * [count] null means every question in the bank (Unlimited).
+     */
+    fun selectForPlay(pool: List<Question>, level: PlayLevel, count: Int?, randomSeed: Long): List<Question> {
+        val target = count ?: pool.size
+        val rng = Random(randomSeed)
+        val picked = ArrayList<Question>()
+        for (tier in level.tiers) {
+            if (picked.size >= target) break
+            val group = pool.filter { it.difficulty == tier }.sortedBy { it.id }.shuffled(rng)
+            picked.addAll(group.take(target - picked.size))
+        }
+        return picked.sortedBy { it.difficulty.rank }
+    }
+}
+
+/** The four levels on the opening screen. [tiers] lists the difficulties to use, in order of preference. */
+enum class PlayLevel(val key: String, val tiers: List<Difficulty>) {
+    BEGINNER("beginner", listOf(Difficulty.EASY, Difficulty.MEDIUM, Difficulty.HARD, Difficulty.EXPERT)),
+    MEDIUM("medium", listOf(Difficulty.MEDIUM, Difficulty.EASY, Difficulty.HARD, Difficulty.EXPERT)),
+    EXPERT("expert", listOf(Difficulty.HARD, Difficulty.EXPERT, Difficulty.MEDIUM, Difficulty.EASY)),
+    GENIUS("genius", listOf(Difficulty.EXPERT, Difficulty.HARD, Difficulty.MEDIUM, Difficulty.EASY));
+
+    companion object {
+        /** Unknown or missing keys fall back to Medium. */
+        fun fromKey(key: String?): PlayLevel = entries.firstOrNull { it.key == key } ?: MEDIUM
+    }
 }
