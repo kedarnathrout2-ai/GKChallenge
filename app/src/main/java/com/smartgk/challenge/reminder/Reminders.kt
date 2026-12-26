@@ -11,6 +11,7 @@ import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
+import androidx.work.ListenableWorker
 import androidx.work.OneTimeWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.Worker
@@ -81,12 +82,12 @@ object Reminders {
 
 /** Runs at the reminder time, shows the note, then books the next day's reminder. */
 class ReminderWorker(context: Context, params: WorkerParameters) : Worker(context, params) {
-    override fun doWork(): Result {
+    override fun doWork(): ListenableWorker.Result {
         val prefs = Prefs(applicationContext)
         if (prefs.reminderOn) {
             Reminders.show(applicationContext)
             Reminders.schedule(applicationContext, prefs)
         }
-        return Result.success()
+        return ListenableWorker.Result.success()
     }
 }
