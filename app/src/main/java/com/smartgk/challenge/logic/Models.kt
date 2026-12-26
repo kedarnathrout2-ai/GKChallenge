@@ -27,13 +27,13 @@ data class Question(
     val translated: Boolean = false
 )
 
-/** The 16 GK categories. The id is stored in the question bank; names live in string resources. */
+/** The 16 GK categories, in the order shown to the member. Names live in string resources. */
 object Categories {
     val all: List<String> = listOf(
-        "indian_history", "world_history", "indian_geography", "world_geography",
-        "indian_polity", "economy", "science", "physics_chemistry",
-        "biology_health", "space", "computers_tech", "sports",
-        "literature", "art_culture", "awards", "famous_firsts"
+        "indian_gk", "odisha_gk", "world_gk", "science",
+        "history", "geography", "indian_constitution", "sports",
+        "technology", "space_universe", "animals_nature", "computer_gk",
+        "mathematics", "current_affairs", "famous_personalities", "gk_kids"
     )
 }
 
@@ -70,7 +70,9 @@ data class QuizSummary(
     val correct: Int,
     val wrong: Int,
     val skipped: Int,
-    val total: Int
+    val total: Int,
+    /** Correct answers in this quiz, per category id (used for category trophies). */
+    val categoryCorrect: Map<String, Int> = emptyMap()
 ) {
     val answered: Int get() = correct + wrong
     val score: Int get() = com.smartgk.challenge.logic.Scoring.pointsFor(correct)

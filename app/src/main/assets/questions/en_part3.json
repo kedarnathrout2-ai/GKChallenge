@@ -1,0 +1,856 @@
+[
+  {
+    "id": "indian_gk-101",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which animal is the national animal of India?",
+    "options": [
+      "Lion",
+      "Bengal Tiger",
+      "Elephant",
+      "Leopard"
+    ],
+    "correct": 1,
+    "hint": "It is a big striped cat found in the Sundarbans and many forests."
+  },
+  {
+    "id": "indian_gk-102",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which bird is the national bird of India?",
+    "options": [
+      "Crow",
+      "Peacock",
+      "Parrot",
+      "Sparrow"
+    ],
+    "correct": 1,
+    "hint": "It is known for its colourful feathers and its dance in the rain."
+  },
+  {
+    "id": "indian_gk-103",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which flower is the national flower of India?",
+    "options": [
+      "Rose",
+      "Lotus",
+      "Jasmine",
+      "Marigold"
+    ],
+    "correct": 1,
+    "hint": "It grows in ponds and is a symbol of purity in Indian culture."
+  },
+  {
+    "id": "indian_gk-104",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which fruit is the national fruit of India?",
+    "options": [
+      "Banana",
+      "Jackfruit",
+      "Mango",
+      "Apple"
+    ],
+    "correct": 2,
+    "hint": "It is called the king of fruits."
+  },
+  {
+    "id": "indian_gk-105",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which river is the national river of India?",
+    "options": [
+      "Yamuna",
+      "Godavari",
+      "Ganga",
+      "Narmada"
+    ],
+    "correct": 2,
+    "hint": "It begins at the Gangotri glacier in the Himalayas."
+  },
+  {
+    "id": "indian_gk-106",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Which tree is the national tree of India?",
+    "options": [
+      "Peepal",
+      "Banyan",
+      "Neem",
+      "Mango"
+    ],
+    "correct": 1,
+    "hint": "Its aerial roots grow down and become new trunks."
+  },
+  {
+    "id": "indian_gk-107",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Who wrote the national song 'Vande Mataram'?",
+    "options": [
+      "Bankim Chandra Chatterjee",
+      "Rabindranath Tagore",
+      "Sarojini Naidu",
+      "Subramania Bharati"
+    ],
+    "correct": 0,
+    "hint": "He was a novelist from Bengal who wrote Anandamath."
+  },
+  {
+    "id": "indian_gk-108",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "What is the motto written below the National Emblem of India?",
+    "options": [
+      "Satyameva Jayate",
+      "Ahimsa Paramo Dharma",
+      "Dharmo Rakshati Rakshitah",
+      "Vasudhaiva Kutumbakam"
+    ],
+    "correct": 0,
+    "hint": "It comes from the Mundaka Upanishad and means truth alone triumphs."
+  },
+  {
+    "id": "indian_gk-109",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "How many spokes does the Ashoka Chakra in the national flag have?",
+    "options": [
+      "16",
+      "24",
+      "32",
+      "12"
+    ],
+    "correct": 1,
+    "hint": "It is shown in the navy blue wheel at the centre of the flag."
+  },
+  {
+    "id": "indian_gk-110",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which colour is at the top of the Indian national flag?",
+    "options": [
+      "Green",
+      "Saffron",
+      "White",
+      "Navy blue"
+    ],
+    "correct": 1,
+    "hint": "It is the same colour as the top stripe."
+  },
+  {
+    "id": "indian_gk-111",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Who designed the Indian national flag?",
+    "options": [
+      "Pingali Venkayya",
+      "Sardar Patel",
+      "Bhagat Singh",
+      "Lala Lajpat Rai"
+    ],
+    "correct": 0,
+    "hint": "He was a freedom fighter from Andhra Pradesh."
+  },
+  {
+    "id": "indian_gk-112",
+    "category": "indian_gk",
+    "difficulty": "hard",
+    "text": "In which city was 'Jana Gana Mana' first sung in December 1911?",
+    "options": [
+      "Mumbai",
+      "Kolkata",
+      "Delhi",
+      "Chennai"
+    ],
+    "correct": 1,
+    "hint": "It was sung at the Indian National Congress session of that year."
+  },
+  {
+    "id": "indian_gk-113",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which Indian city is known as the Pink City?",
+    "options": [
+      "Jodhpur",
+      "Udaipur",
+      "Jaipur",
+      "Bikaner"
+    ],
+    "correct": 2,
+    "hint": "Its old buildings were painted pink in 1876."
+  },
+  {
+    "id": "indian_gk-114",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which state's name means 'land of five rivers'?",
+    "options": [
+      "Punjab",
+      "Haryana",
+      "Gujarat",
+      "Rajasthan"
+    ],
+    "correct": 0,
+    "hint": "The name comes from the Persian words for five waters."
+  },
+  {
+    "id": "indian_gk-115",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Which is the largest Indian state by area?",
+    "options": [
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Rajasthan",
+      "Uttar Pradesh"
+    ],
+    "correct": 2,
+    "hint": "It is famous for the Thar Desert."
+  },
+  {
+    "id": "indian_gk-116",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Which is the smallest Indian state by area?",
+    "options": [
+      "Sikkim",
+      "Goa",
+      "Tripura",
+      "Mizoram"
+    ],
+    "correct": 1,
+    "hint": "It is on the west coast and is known for its beaches."
+  },
+  {
+    "id": "indian_gk-117",
+    "category": "indian_gk",
+    "difficulty": "hard",
+    "text": "Which is the highest peak in India?",
+    "options": [
+      "Nanda Devi",
+      "K2",
+      "Kangchenjunga",
+      "Anamudi"
+    ],
+    "correct": 2,
+    "hint": "It lies on the border of Sikkim and Nepal."
+  },
+  {
+    "id": "indian_gk-118",
+    "category": "indian_gk",
+    "difficulty": "hard",
+    "text": "Which river is called the Dakshin Ganga?",
+    "options": [
+      "Krishna",
+      "Godavari",
+      "Kaveri",
+      "Tapi"
+    ],
+    "correct": 1,
+    "hint": "It is the longest river of peninsular India."
+  },
+  {
+    "id": "indian_gk-119",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Who lives in Rashtrapati Bhavan in New Delhi?",
+    "options": [
+      "Prime Minister",
+      "President",
+      "Chief Justice",
+      "Vice President"
+    ],
+    "correct": 1,
+    "hint": "It is the official residence of the head of state."
+  },
+  {
+    "id": "indian_gk-120",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Who was the first woman President of India?",
+    "options": [
+      "Indira Gandhi",
+      "Pratibha Patil",
+      "Sushma Swaraj",
+      "Meira Kumar"
+    ],
+    "correct": 1,
+    "hint": "She took office in 2007."
+  },
+  {
+    "id": "indian_gk-121",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Who was the first Indian citizen to travel to space?",
+    "options": [
+      "Kalpana Chawla",
+      "Rakesh Sharma",
+      "Sunita Williams",
+      "Yuri Gagarin"
+    ],
+    "correct": 1,
+    "hint": "He flew on a Soviet mission in 1984."
+  },
+  {
+    "id": "indian_gk-122",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which ISRO mission made India's first soft landing near the Moon's south pole?",
+    "options": [
+      "Mangalyaan",
+      "Chandrayaan-2",
+      "Chandrayaan-3",
+      "Aditya-L1"
+    ],
+    "correct": 2,
+    "hint": "It landed on 23 August 2023."
+  },
+  {
+    "id": "indian_gk-123",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which ISRO mission reached Mars orbit in 2014?",
+    "options": [
+      "Chandrayaan-1",
+      "Mangalyaan",
+      "Aditya-L1",
+      "Gaganyaan"
+    ],
+    "correct": 1,
+    "hint": "It was India's first mission to Mars."
+  },
+  {
+    "id": "indian_gk-124",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Who was the chairman of the Drafting Committee of the Indian Constitution?",
+    "options": [
+      "Rajendra Prasad",
+      "B. R. Ambedkar",
+      "Jawaharlal Nehru",
+      "Sardar Patel"
+    ],
+    "correct": 1,
+    "hint": "He is called the Father of the Indian Constitution."
+  },
+  {
+    "id": "indian_gk-125",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "On which date is Republic Day celebrated in India?",
+    "options": [
+      "15 August",
+      "26 January",
+      "2 October",
+      "26 November"
+    ],
+    "correct": 1,
+    "hint": "The Constitution came into force on this date in 1950."
+  },
+  {
+    "id": "indian_gk-126",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "On which date is Gandhi Jayanti celebrated?",
+    "options": [
+      "30 January",
+      "2 October",
+      "14 November",
+      "5 September"
+    ],
+    "correct": 1,
+    "hint": "It is the birthday of Mahatma Gandhi."
+  },
+  {
+    "id": "indian_gk-127",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "In which script is Hindi written?",
+    "options": [
+      "Gurmukhi",
+      "Devanagari",
+      "Tamil",
+      "Bengali"
+    ],
+    "correct": 1,
+    "hint": "It is also used for Marathi and Sanskrit."
+  },
+  {
+    "id": "indian_gk-128",
+    "category": "indian_gk",
+    "difficulty": "hard",
+    "text": "How many languages are listed in the Eighth Schedule of the Constitution?",
+    "options": [
+      "18",
+      "22",
+      "24",
+      "14"
+    ],
+    "correct": 1,
+    "hint": "Four languages were added in 2003."
+  },
+  {
+    "id": "indian_gk-129",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which state has the largest population in India?",
+    "options": [
+      "Maharashtra",
+      "Bihar",
+      "Uttar Pradesh",
+      "West Bengal"
+    ],
+    "correct": 2,
+    "hint": "Its capital is Lucknow."
+  },
+  {
+    "id": "indian_gk-131",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "What is India's highest civilian award?",
+    "options": [
+      "Padma Vibhushan",
+      "Bharat Ratna",
+      "Param Vir Chakra",
+      "Padma Shri"
+    ],
+    "correct": 1,
+    "hint": "It is given for exceptional service to the nation."
+  },
+  {
+    "id": "indian_gk-132",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "What is India's highest award for bravery in the face of the enemy?",
+    "options": [
+      "Ashoka Chakra",
+      "Param Vir Chakra",
+      "Vir Chakra",
+      "Kirti Chakra"
+    ],
+    "correct": 1,
+    "hint": "Its name means the wheel of supreme valour."
+  },
+  {
+    "id": "indian_gk-133",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Which award is India's highest literary honour?",
+    "options": [
+      "Sahitya Akademi Award",
+      "Jnanpith Award",
+      "Saraswati Samman",
+      "Padma Bhushan"
+    ],
+    "correct": 1,
+    "hint": "It is given by the Bharatiya Jnanpith trust."
+  },
+  {
+    "id": "indian_gk-134",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Which award is India's highest honour for cinema?",
+    "options": [
+      "Filmfare Award",
+      "Dadasaheb Phalke Award",
+      "Padma Shri",
+      "Sangeet Natak Akademi Award"
+    ],
+    "correct": 1,
+    "hint": "It is named after the maker of India's first full-length feature film."
+  },
+  {
+    "id": "indian_gk-135",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "In which year was the rupee symbol ₹ adopted?",
+    "options": [
+      "2000",
+      "2010",
+      "1991",
+      "2015"
+    ],
+    "correct": 1,
+    "hint": "It was designed by D. Udaya Kumar."
+  },
+  {
+    "id": "indian_gk-136",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Kaziranga National Park, famous for the one-horned rhinoceros, is in which state?",
+    "options": [
+      "Assam",
+      "Meghalaya",
+      "Sikkim",
+      "Arunachal Pradesh"
+    ],
+    "correct": 0,
+    "hint": "It lies on the banks of the Brahmaputra."
+  },
+  {
+    "id": "indian_gk-138",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which mountain range runs along the western coast of India?",
+    "options": [
+      "Aravalli",
+      "Western Ghats",
+      "Vindhya",
+      "Satpura"
+    ],
+    "correct": 1,
+    "hint": "It is a UNESCO World Heritage Site."
+  },
+  {
+    "id": "indian_gk-139",
+    "category": "indian_gk",
+    "difficulty": "hard",
+    "text": "Indian Standard Time is based on which meridian?",
+    "options": [
+      "77.5 degrees E",
+      "82.5 degrees E",
+      "68.5 degrees E",
+      "88.5 degrees E"
+    ],
+    "correct": 1,
+    "hint": "The line passes near Mirzapur in Uttar Pradesh."
+  },
+  {
+    "id": "indian_gk-140",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Bharatanatyam is a classical dance form from which state?",
+    "options": [
+      "Kerala",
+      "Odisha",
+      "Tamil Nadu",
+      "Manipur"
+    ],
+    "correct": 2,
+    "hint": "It is one of the oldest classical dance forms of India."
+  },
+  {
+    "id": "indian_gk-141",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Kathakali, known for elaborate make-up and costumes, comes from which state?",
+    "options": [
+      "Kerala",
+      "Karnataka",
+      "Assam",
+      "Bihar"
+    ],
+    "correct": 0,
+    "hint": "Its dancers wear large, painted face masks."
+  },
+  {
+    "id": "indian_gk-142",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Kuchipudi, a classical dance, comes from which state?",
+    "options": [
+      "Andhra Pradesh",
+      "Karnataka",
+      "Gujarat",
+      "Punjab"
+    ],
+    "correct": 0,
+    "hint": "It is named after a village in Krishna district."
+  },
+  {
+    "id": "indian_gk-143",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Who wrote the Ramcharitmanas?",
+    "options": [
+      "Kabir",
+      "Tulsidas",
+      "Surdas",
+      "Mirabai"
+    ],
+    "correct": 1,
+    "hint": "It is written in Awadhi and retells the story of Rama."
+  },
+  {
+    "id": "indian_gk-144",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Who wrote the Arthashastra?",
+    "options": [
+      "Kalidasa",
+      "Kautilya",
+      "Panini",
+      "Charaka"
+    ],
+    "correct": 1,
+    "hint": "It is a famous ancient text on statecraft."
+  },
+  {
+    "id": "indian_gk-145",
+    "category": "indian_gk",
+    "difficulty": "hard",
+    "text": "Who wrote the poem 'Sare Jahan Se Achha'?",
+    "options": [
+      "Muhammad Iqbal",
+      "Bankim Chandra",
+      "Premchand",
+      "Faiz Ahmed Faiz"
+    ],
+    "correct": 0,
+    "hint": "He was a poet born in Sialkot, now in Pakistan."
+  },
+  {
+    "id": "indian_gk-146",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Bihu is the main harvest festival of which state?",
+    "options": [
+      "Bihar",
+      "Assam",
+      "Gujarat",
+      "Tamil Nadu"
+    ],
+    "correct": 1,
+    "hint": "It is celebrated in April."
+  },
+  {
+    "id": "indian_gk-147",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Pongal is mainly celebrated in which state?",
+    "options": [
+      "Tamil Nadu",
+      "Kerala",
+      "Punjab",
+      "Assam"
+    ],
+    "correct": 0,
+    "hint": "It is a harvest festival that lasts several days."
+  },
+  {
+    "id": "indian_gk-148",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which state celebrates Onam as its main festival?",
+    "options": [
+      "Karnataka",
+      "Kerala",
+      "Odisha",
+      "Goa"
+    ],
+    "correct": 1,
+    "hint": "It marks the return of King Mahabali."
+  },
+  {
+    "id": "indian_gk-149",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "The Hornbill Festival is held in which state?",
+    "options": [
+      "Nagaland",
+      "Mizoram",
+      "Meghalaya",
+      "Sikkim"
+    ],
+    "correct": 0,
+    "hint": "It is called the festival of festivals."
+  },
+  {
+    "id": "indian_gk-150",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Chhath Puja, which honours the Sun god, is most associated with which state?",
+    "options": [
+      "Bihar",
+      "Gujarat",
+      "Kerala",
+      "Haryana"
+    ],
+    "correct": 0,
+    "hint": "Devotees offer prayers at rivers and ponds at sunrise and sunset."
+  },
+  {
+    "id": "indian_gk-151",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "How many seats in the Lok Sabha are filled by direct election?",
+    "options": [
+      "545",
+      "543",
+      "552",
+      "250"
+    ],
+    "correct": 1,
+    "hint": "The Rajya Sabha has a maximum of 250 members."
+  },
+  {
+    "id": "indian_gk-152",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Who is the ex-officio Chairman of the Rajya Sabha?",
+    "options": [
+      "Speaker",
+      "Vice President",
+      "Prime Minister",
+      "Chief Justice"
+    ],
+    "correct": 1,
+    "hint": "The Vice President of India holds this role by office."
+  },
+  {
+    "id": "indian_gk-153",
+    "category": "indian_gk",
+    "difficulty": "hard",
+    "text": "Who was the first woman Speaker of the Lok Sabha?",
+    "options": [
+      "Sumitra Mahajan",
+      "Meira Kumar",
+      "Sushma Swaraj",
+      "Najma Heptulla"
+    ],
+    "correct": 1,
+    "hint": "She was the daughter of a freedom fighter and minister, Jagjivan Ram."
+  },
+  {
+    "id": "indian_gk-154",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "Which scientist is known as the Missile Man of India?",
+    "options": [
+      "Vikram Sarabhai",
+      "A. P. J. Abdul Kalam",
+      "Homi Bhabha",
+      "Satish Dhawan"
+    ],
+    "correct": 1,
+    "hint": "He later became the eleventh President of India."
+  },
+  {
+    "id": "indian_gk-155",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Who is known as the Father of the Indian Space Programme?",
+    "options": [
+      "Homi Bhabha",
+      "Vikram Sarabhai",
+      "Satish Dhawan",
+      "C. V. Raman"
+    ],
+    "correct": 1,
+    "hint": "The Vikram Sarabhai Space Centre is named after him."
+  },
+  {
+    "id": "indian_gk-156",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Who is called the Father of the Green Revolution in India?",
+    "options": [
+      "M. S. Swaminathan",
+      "Verghese Kurien",
+      "Homi Bhabha",
+      "Raja Ramanna"
+    ],
+    "correct": 0,
+    "hint": "He worked on high-yield wheat and rice varieties."
+  },
+  {
+    "id": "indian_gk-157",
+    "category": "indian_gk",
+    "difficulty": "hard",
+    "text": "Operation Flood, linked to the White Revolution, was led by which person?",
+    "options": [
+      "Verghese Kurien",
+      "M. S. Swaminathan",
+      "Vikram Sarabhai",
+      "Ratan Tata"
+    ],
+    "correct": 0,
+    "hint": "He is known as the Milkman of India."
+  },
+  {
+    "id": "indian_gk-158",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Which Indian won the Nobel Prize in Physics in 1930?",
+    "options": [
+      "S. Chandrasekhar",
+      "C. V. Raman",
+      "Har Gobind Khorana",
+      "Amartya Sen"
+    ],
+    "correct": 1,
+    "hint": "The effect of light scattering is named after him."
+  },
+  {
+    "id": "indian_gk-160",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Which Nobel Peace Prize winner founded the Missionaries of Charity?",
+    "options": [
+      "Mother Teresa",
+      "Kailash Satyarthi",
+      "Rabindranath Tagore",
+      "Amartya Sen"
+    ],
+    "correct": 0,
+    "hint": "She worked with the poor in Kolkata."
+  },
+  {
+    "id": "indian_gk-161",
+    "category": "indian_gk",
+    "difficulty": "medium",
+    "text": "Which Indian poet won the Nobel Prize in Literature in 1913?",
+    "options": [
+      "Sarojini Naidu",
+      "Rabindranath Tagore",
+      "Mulk Raj Anand",
+      "Bankim Chandra Chatterjee"
+    ],
+    "correct": 1,
+    "hint": "He wrote Gitanjali."
+  },
+  {
+    "id": "indian_gk-162",
+    "category": "indian_gk",
+    "difficulty": "hard",
+    "text": "In which year did India's first passenger train run?",
+    "options": [
+      "1853",
+      "1870",
+      "1901",
+      "1947"
+    ],
+    "correct": 0,
+    "hint": "It ran from Bombay to Thane, about 34 km."
+  },
+  {
+    "id": "indian_gk-163",
+    "category": "indian_gk",
+    "difficulty": "hard",
+    "text": "Which is the smallest union territory of India by area?",
+    "options": [
+      "Puducherry",
+      "Chandigarh",
+      "Lakshadweep",
+      "Daman and Diu"
+    ],
+    "correct": 2,
+    "hint": "It is an island group in the Arabian Sea."
+  },
+  {
+    "id": "indian_gk-165",
+    "category": "indian_gk",
+    "difficulty": "easy",
+    "text": "The Qutub Minar is located in which city?",
+    "options": [
+      "Agra",
+      "Delhi",
+      "Jaipur",
+      "Lucknow"
+    ],
+    "correct": 1,
+    "hint": "It was started by Qutb al-Din Aibak."
+  }
+]

@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "animals_nature-101",
+    "category": "animals_nature",
+    "difficulty": "easy",
+    "text": "Which is the largest land animal?",
+    "options": [
+      "African elephant",
+      "Giraffe",
+      "Hippopotamus",
+      "Rhinoceros"
+    ],
+    "correct": 0,
+    "hint": "It can weigh more than six tonnes."
+  },
+  {
+    "id": "animals_nature-102",
+    "category": "animals_nature",
+    "difficulty": "easy",
+    "text": "Which is the fastest land animal?",
+    "options": [
+      "Cheetah",
+      "Lion",
+      "Horse",
+      "Antelope"
+    ],
+    "correct": 0,
+    "hint": "It can run at more than 100 km per hour in short bursts."
+  },
+  {
+    "id": "animals_nature-103",
+    "category": "animals_nature",
+    "difficulty": "easy",
+    "text": "Which is the largest animal on Earth?",
+    "options": [
+      "Blue whale",
+      "African elephant",
+      "Giant squid",
+      "Whale shark"
+    ],
+    "correct": 0,
+    "hint": "It can be longer than 25 metres."
+  },
+  {
+    "id": "animals_nature-104",
+    "category": "animals_nature",
+    "difficulty": "easy",
+    "text": "Which bird cannot fly and lives mostly in the Southern Hemisphere?",
+    "options": [
+      "Penguin",
+      "Eagle",
+      "Parrot",
+      "Owl"
+    ],
+    "correct": 0,
+    "hint": "Many species live on ice and in cold seas."
+  },
+  {
+    "id": "animals_nature-105",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which mammal is known for laying eggs?",
+    "options": [
+      "Platypus",
+      "Bat",
+      "Dolphin",
+      "Kangaroo"
+    ],
+    "correct": 0,
+    "hint": "It is found in Australia and has a duck-like bill."
+  },
+  {
+    "id": "animals_nature-106",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which animal has three hearts?",
+    "options": [
+      "Octopus",
+      "Shark",
+      "Frog",
+      "Dolphin"
+    ],
+    "correct": 0,
+    "hint": "Two hearts pump blood to the gills and one to the body."
+  },
+  {
+    "id": "animals_nature-107",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which animal has the longest neck?",
+    "options": [
+      "Giraffe",
+      "Ostrich",
+      "Camel",
+      "Swan"
+    ],
+    "correct": 0,
+    "hint": "It uses its neck to reach leaves high in trees."
+  },
+  {
+    "id": "animals_nature-108",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which is the fastest bird in a dive?",
+    "options": [
+      "Peregrine falcon",
+      "Eagle",
+      "Vulture",
+      "Owl"
+    ],
+    "correct": 0,
+    "hint": "It can dive at more than 300 km per hour."
+  },
+  {
+    "id": "animals_nature-109",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which plant traps insects?",
+    "options": [
+      "Venus flytrap",
+      "Tulsi",
+      "Neem",
+      "Cactus"
+    ],
+    "correct": 0,
+    "hint": "It is native to the Carolinas in the United States."
+  },
+  {
+    "id": "animals_nature-110",
+    "category": "animals_nature",
+    "difficulty": "easy",
+    "text": "Which gas do plants release during photosynthesis?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "correct": 0,
+    "hint": "Plants take in carbon dioxide and give out this gas."
+  },
+  {
+    "id": "animals_nature-111",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which flower is the largest single flower in the world?",
+    "options": [
+      "Rafflesia",
+      "Lotus",
+      "Sunflower",
+      "Water lily"
+    ],
+    "correct": 0,
+    "hint": "It has a strong smell and grows as a parasite on vines."
+  },
+  {
+    "id": "animals_nature-112",
+    "category": "animals_nature",
+    "difficulty": "easy",
+    "text": "Which animal is called the ship of the desert?",
+    "options": [
+      "Camel",
+      "Horse",
+      "Donkey",
+      "Yak"
+    ],
+    "correct": 0,
+    "hint": "It can store fat in its hump."
+  },
+  {
+    "id": "animals_nature-113",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "How do honeybees tell other bees where flowers are?",
+    "options": [
+      "By dancing",
+      "By singing",
+      "By changing colour",
+      "By flying high"
+    ],
+    "correct": 0,
+    "hint": "This is called the waggle dance."
+  },
+  {
+    "id": "animals_nature-114",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which is the tallest tree species in the world?",
+    "options": [
+      "Coast redwood",
+      "Banyan",
+      "Teak",
+      "Deodar"
+    ],
+    "correct": 0,
+    "hint": "Some trees in California are over 100 metres tall."
+  },
+  {
+    "id": "animals_nature-115",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which country's national bird is the kiwi?",
+    "options": [
+      "New Zealand",
+      "Australia",
+      "South Africa",
+      "Canada"
+    ],
+    "correct": 0,
+    "hint": "The kiwi is a flightless bird with long beak."
+  },
+  {
+    "id": "animals_nature-116",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which is the largest fish in the world?",
+    "options": [
+      "Whale shark",
+      "Great white shark",
+      "Tuna",
+      "Sturgeon"
+    ],
+    "correct": 0,
+    "hint": "It feeds on plankton and is a gentle giant."
+  },
+  {
+    "id": "animals_nature-117",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which animal is famous for changing its colour to match its surroundings?",
+    "options": [
+      "Chameleon",
+      "Crocodile",
+      "Snake",
+      "Tortoise"
+    ],
+    "correct": 0,
+    "hint": "It uses special cells in its skin to change colour."
+  },
+  {
+    "id": "animals_nature-118",
+    "category": "animals_nature",
+    "difficulty": "hard",
+    "text": "Which is the only mammal capable of true flight?",
+    "options": [
+      "Bat",
+      "Flying squirrel",
+      "Sugar glider",
+      "Flying lemur"
+    ],
+    "correct": 0,
+    "hint": "Its wings are formed by thin skin stretched over long fingers."
+  },
+  {
+    "id": "animals_nature-119",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which animal is called the king of the jungle?",
+    "options": [
+      "Lion",
+      "Tiger",
+      "Leopard",
+      "Elephant"
+    ],
+    "correct": 0,
+    "hint": "This name is an old tradition, though lions live mostly in grasslands."
+  },
+  {
+    "id": "animals_nature-120",
+    "category": "animals_nature",
+    "difficulty": "hard",
+    "text": "Which animal has the highest blood pressure among animals?",
+    "options": [
+      "Giraffe",
+      "Blue whale",
+      "Elephant",
+      "Kangaroo"
+    ],
+    "correct": 0,
+    "hint": "It needs a strong heart to pump blood up to its brain."
+  },
+  {
+    "id": "animals_nature-121",
+    "category": "animals_nature",
+    "difficulty": "easy",
+    "text": "Which animal is famous for its ability to build dams?",
+    "options": [
+      "Beaver",
+      "Otter",
+      "Rabbit",
+      "Badger"
+    ],
+    "correct": 0,
+    "hint": "It cuts trees with its strong teeth."
+  },
+  {
+    "id": "animals_nature-122",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which bird is famous for building huge nests in trees and being the national bird of the United States?",
+    "options": [
+      "Bald eagle",
+      "Peacock",
+      "Crow",
+      "Owl"
+    ],
+    "correct": 0,
+    "hint": "Its nests can weigh more than a tonne."
+  },
+  {
+    "id": "animals_nature-123",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "What do pandas mainly eat?",
+    "options": [
+      "Bamboo",
+      "Fish",
+      "Insects",
+      "Meat"
+    ],
+    "correct": 0,
+    "hint": "They spend most of the day eating it."
+  },
+  {
+    "id": "animals_nature-124",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which is the tallest living bird?",
+    "options": [
+      "Ostrich",
+      "Emu",
+      "Penguin",
+      "Eagle"
+    ],
+    "correct": 0,
+    "hint": "It cannot fly but can run very fast."
+  },
+  {
+    "id": "animals_nature-125",
+    "category": "animals_nature",
+    "difficulty": "medium",
+    "text": "Which amphibian is famous for regrowing lost limbs and is native to Mexico?",
+    "options": [
+      "Axolotl",
+      "Toad",
+      "Frog",
+      "Caecilian"
+    ],
+    "correct": 0,
+    "hint": "It is also called the Mexican walking fish."
+  },
+  {
+    "id": "technology-101",
+    "category": "technology",
+    "difficulty": "easy",
+    "text": "What does LED stand for?",
+    "options": [
+      "Light Emitting Diode",
+      "Liquid Electric Display",
+      "Low Energy Device",
+      "Light Electric Dial"
+    ],
+    "correct": 0,
+    "hint": "It is used in TV screens and light bulbs."
+  },
+  {
+    "id": "technology-102",
+    "category": "technology",
+    "difficulty": "easy",
+    "text": "What does ATM stand for?",
+    "options": [
+      "Automated Teller Machine",
+      "Automatic Transfer Money",
+      "Any Time Money",
+      "Automated Trade Module"
+    ],
+    "correct": 0,
+    "hint": "You can withdraw cash from it."
+  },
+  {
+    "id": "technology-103",
+    "category": "technology",
+    "difficulty": "easy",
+    "text": "What does AI stand for?",
+    "options": [
+      "Artificial Intelligence",
+      "Automatic Information",
+      "Advanced Internet",
+      "Applied Interface"
+    ],
+    "correct": 0,
+    "hint": "It allows machines to learn and make decisions."
+  },
+  {
+    "id": "technology-104",
+    "category": "technology",
+    "difficulty": "easy",
+    "text": "What does 5G stand for in mobile networks?",
+    "options": [
+      "Fifth Generation",
+      "Five Gigabyte",
+      "Fast Gateway",
+      "Fifth Global"
+    ],
+    "correct": 0,
+    "hint": "It is the newer generation of mobile networks after 4G."
+  },
+  {
+    "id": "technology-105",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "Which material is used to make optical fibres?",
+    "options": [
+      "Silica glass",
+      "Copper",
+      "Aluminium",
+      "Plastic only"
+    ],
+    "correct": 0,
+    "hint": "It carries light signals over long distances."
+  },
+  {
+    "id": "technology-106",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "Which metal is the best conductor of electricity?",
+    "options": [
+      "Silver",
+      "Copper",
+      "Gold",
+      "Aluminium"
+    ],
+    "correct": 0,
+    "hint": "Copper is used in wires because it is cheaper."
+  },
+  {
+    "id": "technology-107",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "Which element is the main material used in computer chips?",
+    "options": [
+      "Silicon",
+      "Carbon",
+      "Iron",
+      "Nitrogen"
+    ],
+    "correct": 0,
+    "hint": "It is a semiconductor."
+  },
+  {
+    "id": "technology-108",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "Which system helps find a location using satellites?",
+    "options": [
+      "GPS",
+      "GSM",
+      "Wi-Fi",
+      "FM"
+    ],
+    "correct": 0,
+    "hint": "It is run by the United States, and other countries have similar systems."
+  },
+  {
+    "id": "technology-109",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "Which Indian Government programme was launched in 2015 to make services digital?",
+    "options": [
+      "Digital India",
+      "Smart India",
+      "Startup India",
+      "Skill India"
+    ],
+    "correct": 0,
+    "hint": "It was launched on 1 July 2015."
+  },
+  {
+    "id": "technology-110",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "Which system lets people make instant payments by phone in India?",
+    "options": [
+      "UPI",
+      "RTGS",
+      "NEFT",
+      "IMPS only"
+    ],
+    "correct": 0,
+    "hint": "It is run by the National Payments Corporation of India."
+  },
+  {
+    "id": "technology-111",
+    "category": "technology",
+    "difficulty": "hard",
+    "text": "Who invented the telephone?",
+    "options": [
+      "Alexander Graham Bell",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Guglielmo Marconi"
+    ],
+    "correct": 0,
+    "hint": "He was granted the first US patent for it in 1876."
+  },
+  {
+    "id": "technology-112",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "Which gas is used in fire extinguishers as CO2?",
+    "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Hydrogen",
+      "Nitrogen only"
+    ],
+    "correct": 0,
+    "hint": "It is heavier than air and smothers flames."
+  },
+  {
+    "id": "technology-113",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "Which technology lets phones recognise a fingerprint to unlock?",
+    "options": [
+      "Biometric sensor",
+      "Infrared remote",
+      "Barcode reader",
+      "Magnetic strip"
+    ],
+    "correct": 0,
+    "hint": "It is a form of biometric security."
+  },
+  {
+    "id": "technology-114",
+    "category": "technology",
+    "difficulty": "hard",
+    "text": "What is the main use of a router in a home network?",
+    "options": [
+      "Connects devices to the internet and to each other",
+      "Stores files",
+      "Prints documents",
+      "Charges phones"
+    ],
+    "correct": 0,
+    "hint": "It sends data packets between devices."
+  },
+  {
+    "id": "technology-115",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "What does NFC stand for?",
+    "options": [
+      "Near Field Communication",
+      "New Friend Connection",
+      "Network File Control",
+      "Native Function Call"
+    ],
+    "correct": 0,
+    "hint": "It is used for contactless payments."
+  },
+  {
+    "id": "technology-116",
+    "category": "technology",
+    "difficulty": "easy",
+    "text": "What does Wi-Fi help you do?",
+    "options": [
+      "Connect to the internet without cables",
+      "Charge a battery",
+      "Print a photo",
+      "Take a picture"
+    ],
+    "correct": 0,
+    "hint": "It uses radio waves to connect devices."
+  },
+  {
+    "id": "technology-117",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "Which is the main programming language used for building Android apps today?",
+    "options": [
+      "Kotlin",
+      "COBOL",
+      "Fortran",
+      "Pascal"
+    ],
+    "correct": 0,
+    "hint": "It is an official language for Android development."
+  },
+  {
+    "id": "technology-118",
+    "category": "technology",
+    "difficulty": "easy",
+    "text": "What does SIM stand for?",
+    "options": [
+      "Subscriber Identity Module",
+      "Simple Internet Machine",
+      "System Information Map",
+      "Secure Interface Module"
+    ],
+    "correct": 0,
+    "hint": "It holds your mobile number and network details."
+  },
+  {
+    "id": "technology-119",
+    "category": "technology",
+    "difficulty": "easy",
+    "text": "What does QR stand for in a QR code?",
+    "options": [
+      "Quick Response",
+      "Quality Retrieval",
+      "Quick Reader",
+      "Query Record"
+    ],
+    "correct": 0,
+    "hint": "It stores information in a pattern of black and white squares."
+  },
+  {
+    "id": "technology-120",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "Which kind of waves does Bluetooth use to connect nearby devices?",
+    "options": [
+      "Radio waves",
+      "Sound waves",
+      "X-rays",
+      "Ultrasound"
+    ],
+    "correct": 0,
+    "hint": "It is a short-range wireless technology."
+  },
+  {
+    "id": "technology-121",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "What does EMI stand for in a loan?",
+    "options": [
+      "Equated Monthly Instalment",
+      "Electronic Money Interface",
+      "Equal Monthly Income",
+      "Extra Monthly Interest"
+    ],
+    "correct": 0,
+    "hint": "It is the fixed amount paid each month to repay a loan."
+  },
+  {
+    "id": "technology-122",
+    "category": "technology",
+    "difficulty": "medium",
+    "text": "What does IoT stand for?",
+    "options": [
+      "Internet of Things",
+      "Internal Operating Tool",
+      "Interactive Online Terminal",
+      "Input Output Transfer"
+    ],
+    "correct": 0,
+    "hint": "It connects everyday objects to the internet."
+  },
+  {
+    "id": "technology-123",
+    "category": "technology",
+    "difficulty": "easy",
+    "text": "What does LCD stand for?",
+    "options": [
+      "Liquid Crystal Display",
+      "Light Current Device",
+      "Low Cost Display",
+      "Linear Computer Data"
+    ],
+    "correct": 0,
+    "hint": "Many TV and calculator screens use this technology."
+  },
+  {
+    "id": "technology-124",
+    "category": "technology",
+    "difficulty": "easy",
+    "text": "What does OTP stand for in online payments?",
+    "options": [
+      "One Time Password",
+      "Online Transfer Process",
+      "Open Transaction Protocol",
+      "Official Tax Payment"
+    ],
+    "correct": 0,
+    "hint": "It is a code sent to confirm a login or payment."
+  },
+  {
+    "id": "technology-125",
+    "category": "technology",
+    "difficulty": "easy",
+    "text": "What does PIN stand for in banking?",
+    "options": [
+      "Personal Identification Number",
+      "Private Internet Network",
+      "Primary Input Node",
+      "Payment Initiation Notice"
+    ],
+    "correct": 0,
+    "hint": "You enter it at an ATM to withdraw cash."
+  },
+  {
+    "id": "mathematics-101",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is the approximate value of pi?",
+    "options": [
+      "3.14",
+      "2.71",
+      "1.62",
+      "3.41"
+    ],
+    "correct": 0,
+    "hint": "It is the ratio of a circle's circumference to its diameter."
+  },
+  {
+    "id": "mathematics-102",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is the sum of the angles of a triangle?",
+    "options": [
+      "180 degrees",
+      "90 degrees",
+      "360 degrees",
+      "270 degrees"
+    ],
+    "correct": 0,
+    "hint": "This is true for every triangle."
+  },
+  {
+    "id": "mathematics-103",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is the square root of 144?",
+    "options": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "correct": 0,
+    "hint": "12 multiplied by 12 equals 144."
+  },
+  {
+    "id": "mathematics-104",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is 2 to the power 10?",
+    "options": [
+      "1024",
+      "512",
+      "100",
+      "2048"
+    ],
+    "correct": 0,
+    "hint": "It is written as 2 multiplied by itself 10 times."
+  },
+  {
+    "id": "mathematics-105",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is the smallest prime number?",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "3"
+    ],
+    "correct": 0,
+    "hint": "It is the only even prime number."
+  },
+  {
+    "id": "mathematics-106",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is the LCM of 4 and 6?",
+    "options": [
+      "12",
+      "24",
+      "6",
+      "10"
+    ],
+    "correct": 0,
+    "hint": "It is the smallest number divisible by both."
+  },
+  {
+    "id": "mathematics-107",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is the HCF of 12 and 18?",
+    "options": [
+      "6",
+      "3",
+      "9",
+      "12"
+    ],
+    "correct": 0,
+    "hint": "It is the largest number that divides both exactly."
+  },
+  {
+    "id": "mathematics-108",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "How many sides does a hexagon have?",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "8"
+    ],
+    "correct": 0,
+    "hint": "A hexagon is a six-sided polygon."
+  },
+  {
+    "id": "mathematics-109",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is the Roman numeral for 50?",
+    "options": [
+      "L",
+      "C",
+      "D",
+      "X"
+    ],
+    "correct": 0,
+    "hint": "C is 100 and D is 500."
+  },
+  {
+    "id": "mathematics-110",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "How many degrees is a right angle?",
+    "options": [
+      "90",
+      "45",
+      "180",
+      "360"
+    ],
+    "correct": 0,
+    "hint": "It is one quarter of a full turn."
+  },
+  {
+    "id": "mathematics-111",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "text": "In a right-angled triangle, what is the square of the hypotenuse equal to?",
+    "options": [
+      "Sum of the squares of the other two sides",
+      "Product of the sides",
+      "Difference of the sides",
+      "Sum of the sides"
+    ],
+    "correct": 0,
+    "hint": "This is the Pythagoras theorem."
+  },
+  {
+    "id": "mathematics-112",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "How many metres are there in one kilometre?",
+    "options": [
+      "1000",
+      "100",
+      "10",
+      "10000"
+    ],
+    "correct": 0,
+    "hint": "Kilo means thousand."
+  },
+  {
+    "id": "mathematics-113",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "How many degrees are there in a full circle?",
+    "options": [
+      "360",
+      "180",
+      "90",
+      "100"
+    ],
+    "correct": 0,
+    "hint": "A full circle is made of four right angles."
+  },
+  {
+    "id": "mathematics-114",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "text": "Which number is neither positive nor negative?",
+    "options": [
+      "Zero",
+      "One",
+      "Minus one",
+      "Half"
+    ],
+    "correct": 0,
+    "hint": "It is the number between positive and negative numbers."
+  },
+  {
+    "id": "mathematics-115",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is 7 multiplied by 8?",
+    "options": [
+      "56",
+      "54",
+      "63",
+      "48"
+    ],
+    "correct": 0,
+    "hint": "It is one of the basic times tables."
+  },
+  {
+    "id": "mathematics-116",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "text": "What is the formula for the area of a circle?",
+    "options": [
+      "Pi times r squared",
+      "2 times pi times r",
+      "Pi times d",
+      "Length times width"
+    ],
+    "correct": 0,
+    "hint": "Here r is the radius of the circle."
+  },
+  {
+    "id": "mathematics-117",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "text": "How many edges does a cube have?",
+    "options": [
+      "12",
+      "8",
+      "6",
+      "10"
+    ],
+    "correct": 0,
+    "hint": "A cube has 8 corners and 6 faces."
+  },
+  {
+    "id": "mathematics-118",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is 15 percent of 200?",
+    "options": [
+      "30",
+      "20",
+      "25",
+      "35"
+    ],
+    "correct": 0,
+    "hint": "Ten percent of 200 is 20, and a half of that is 10."
+  },
+  {
+    "id": "mathematics-119",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is the next prime number after 7?",
+    "options": [
+      "11",
+      "9",
+      "8",
+      "10"
+    ],
+    "correct": 0,
+    "hint": "9 is divisible by 3."
+  },
+  {
+    "id": "mathematics-120",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "text": "What is the sum of the first ten natural numbers?",
+    "options": [
+      "55",
+      "45",
+      "50",
+      "60"
+    ],
+    "correct": 0,
+    "hint": "Use the formula n times n plus one divided by two."
+  },
+  {
+    "id": "mathematics-121",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "text": "How many sides does a decagon have?",
+    "options": [
+      "10",
+      "8",
+      "12",
+      "9"
+    ],
+    "correct": 0,
+    "hint": "Deca means ten."
+  },
+  {
+    "id": "mathematics-122",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "text": "What is the next number in the Fibonacci sequence 1, 1, 2, 3, 5?",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "correct": 0,
+    "hint": "Each number is the sum of the two before it."
+  },
+  {
+    "id": "mathematics-123",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "What is 15 multiplied by 15?",
+    "options": [
+      "225",
+      "200",
+      "250",
+      "210"
+    ],
+    "correct": 0,
+    "hint": "It is also the square of 15."
+  },
+  {
+    "id": "mathematics-124",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "text": "Which quadrilateral has all sides equal and all angles right angles?",
+    "options": [
+      "Square",
+      "Rhombus",
+      "Trapezium",
+      "Kite"
+    ],
+    "correct": 0,
+    "hint": "It is a special kind of rectangle."
+  },
+  {
+    "id": "mathematics-125",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "text": "Which ancient Indian mathematician wrote the book Aryabhatiya?",
+    "options": [
+      "Aryabhata",
+      "Brahmagupta",
+      "Bhaskara II",
+      "Varahamihira"
+    ],
+    "correct": 0,
+    "hint": "He lived in the 5th century and studied astronomy and maths."
+  },
+  {
+    "id": "gk_kids-101",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "What colour do you get when you mix blue and yellow?",
+    "options": [
+      "Green",
+      "Purple",
+      "Orange",
+      "Brown"
+    ],
+    "correct": 0,
+    "hint": "Blue and yellow paint make green, like the leaves of a tree."
+  },
+  {
+    "id": "gk_kids-102",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "How many legs does a spider have?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "10"
+    ],
+    "correct": 0,
+    "hint": "Insects have six legs, but spiders are not insects."
+  },
+  {
+    "id": "gk_kids-103",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which animal says moo?",
+    "options": [
+      "Cow",
+      "Dog",
+      "Goat",
+      "Lion"
+    ],
+    "correct": 0,
+    "hint": "It gives us milk."
+  },
+  {
+    "id": "gk_kids-104",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which day comes after Monday?",
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Friday",
+      "Wednesday"
+    ],
+    "correct": 0,
+    "hint": "It is the second day of the week."
+  },
+  {
+    "id": "gk_kids-105",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "How many days are there in a week?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct": 0,
+    "hint": "Saturday and Sunday are the weekend days."
+  },
+  {
+    "id": "gk_kids-106",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which fruit has its seeds on the outside?",
+    "options": [
+      "Strawberry",
+      "Mango",
+      "Banana",
+      "Grapes"
+    ],
+    "correct": 0,
+    "hint": "Its tiny seeds are on its skin."
+  },
+  {
+    "id": "gk_kids-107",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "How many colours are there in a rainbow?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "9"
+    ],
+    "correct": 0,
+    "hint": "The colours are violet, indigo, blue, green, yellow, orange and red."
+  },
+  {
+    "id": "gk_kids-108",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which animal has a long trunk?",
+    "options": [
+      "Elephant",
+      "Giraffe",
+      "Horse",
+      "Rhinoceros"
+    ],
+    "correct": 0,
+    "hint": "It uses the trunk to drink water and pick up food."
+  },
+  {
+    "id": "gk_kids-109",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "On which planet do we live?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Venus",
+      "Jupiter"
+    ],
+    "correct": 0,
+    "hint": "It is the third planet from the Sun."
+  },
+  {
+    "id": "gk_kids-110",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "How many continents are there on Earth?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct": 0,
+    "hint": "Asia is the largest of them."
+  },
+  {
+    "id": "gk_kids-111",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "What colour is the sky on a clear day?",
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Black"
+    ],
+    "correct": 0,
+    "hint": "Sunlight scattering makes the sky look blue."
+  },
+  {
+    "id": "gk_kids-112",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which sea animal has eight arms?",
+    "options": [
+      "Octopus",
+      "Starfish",
+      "Jellyfish",
+      "Crab"
+    ],
+    "correct": 0,
+    "hint": "It can change its colour."
+  },
+  {
+    "id": "gk_kids-113",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which is the smallest bird in the world?",
+    "options": [
+      "Bee hummingbird",
+      "Sparrow",
+      "Crow",
+      "Owl"
+    ],
+    "correct": 0,
+    "hint": "It is found in Cuba and is about the size of a bee."
+  },
+  {
+    "id": "gk_kids-114",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "What do bees make?",
+    "options": [
+      "Honey",
+      "Milk",
+      "Butter",
+      "Cheese"
+    ],
+    "correct": 0,
+    "hint": "Bees collect nectar from flowers to make it."
+  },
+  {
+    "id": "gk_kids-115",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "How many wheels does a bicycle have?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correct": 0,
+    "hint": "It is a two-wheeled vehicle that you pedal."
+  },
+  {
+    "id": "gk_kids-116",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which festival is known as the festival of lights in India?",
+    "options": [
+      "Diwali",
+      "Holi",
+      "Onam",
+      "Pongal"
+    ],
+    "correct": 0,
+    "hint": "People light diyas and burst crackers on this day."
+  },
+  {
+    "id": "gk_kids-117",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "How many days are there in a leap year?",
+    "options": [
+      "366",
+      "365",
+      "360",
+      "364"
+    ],
+    "correct": 0,
+    "hint": "February has 29 days in a leap year."
+  },
+  {
+    "id": "gk_kids-118",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which animal gives us wool?",
+    "options": [
+      "Sheep",
+      "Hen",
+      "Camel",
+      "Duck"
+    ],
+    "correct": 0,
+    "hint": "Its fleece is cut and turned into warm clothes."
+  },
+  {
+    "id": "gk_kids-119",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "How many fingers do you have on both hands together?",
+    "options": [
+      "10",
+      "8",
+      "12",
+      "9"
+    ],
+    "correct": 0,
+    "hint": "Each hand has five fingers."
+  },
+  {
+    "id": "gk_kids-120",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "What is the opposite of hot?",
+    "options": [
+      "Cold",
+      "Warm",
+      "Bright",
+      "Heavy"
+    ],
+    "correct": 0,
+    "hint": "Ice is cold."
+  },
+  {
+    "id": "gk_kids-121",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "What does a caterpillar turn into?",
+    "options": [
+      "Butterfly",
+      "Frog",
+      "Lizard",
+      "Snake"
+    ],
+    "correct": 0,
+    "hint": "It changes inside a cocoon or chrysalis."
+  },
+  {
+    "id": "gk_kids-122",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which season comes after summer in India?",
+    "options": [
+      "Monsoon",
+      "Winter",
+      "Spring only",
+      "Autumn only"
+    ],
+    "correct": 0,
+    "hint": "Rain falls heavily in this season."
+  },
+  {
+    "id": "gk_kids-123",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which tool do we use to see small objects bigger?",
+    "options": [
+      "Magnifying glass",
+      "Telescope",
+      "Mirror",
+      "Prism"
+    ],
+    "correct": 0,
+    "hint": "It has a curved piece of glass."
+  },
+  {
+    "id": "gk_kids-124",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "How many sides does a triangle have?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 0,
+    "hint": "A triangle has three corners and three sides."
+  },
+  {
+    "id": "gk_kids-125",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "text": "Which animal has black and white stripes?",
+    "options": [
+      "Zebra",
+      "Horse",
+      "Donkey",
+      "Deer"
+    ],
+    "correct": 0,
+    "hint": "Each zebra has its own pattern of stripes."
+  }
+]

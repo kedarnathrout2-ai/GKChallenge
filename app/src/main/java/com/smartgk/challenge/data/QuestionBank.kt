@@ -1,42 +1,57 @@
 package com.smartgk.challenge.data
 
 import android.content.Context
-import com.smartgk.challenge.logic.Difficulty
 import com.smartgk.challenge.logic.Question
-import org.json.JSONArray
-import org.json.JSONObject
+import com.smartgk.challenge.logic.Translations
 
-/** Loads the bundled offline question files from assets. Files are checked by QuestionValidator in unit tests. */
+/**
+ * Loads the bundled offline questions. Every assets/questions/en_*.json file is English and is loaded.
+ * For another language, tr_<lang>.json (same ids) replaces text, options and hint where it is usable.
+ * Results are cached per language, so changing the language in Settings gives the new language.
+ */
 object QuestionBank {
-    private val files = listOf("questions/en_part1.json", "questions/en_part2.json")
+    private const val DIR = "questions"
 
-    @Volatile
-    private var cache: List<Question>? = null
+    private val cache = HashMap<String, List<Question>>()
 
-    fun load(context: Context): List<Question> {
-        cache?.let { return it }
-        val out = ArrayList<Question>()
-        for (file in files) {
-            val text = context.assets.open(file).bufferedReader(Charsets.UTF_8).use { it.readText() }
-            val array = JSONArray(text)
-            for (i in 0 until array.length()) {
-                out.add(parse(array.getJSONObject(i)))
-            }
+    @Synchronized
+    fun load(context: Context, lang: String): List<Question> {
+        val key = lang.ifBlank { "en" }
+        cache[key]?.let { return it }
+        val english = englishFiles(context).flatMap { name ->
+            Translations.parseQuestions(readAsset(context, "$DIR/$name"))
         }
-        cache = out
-        return out
+        val translations = if (key == "en") {
+            emptyMap()
+        } else {
+            val name = "$DIR/tr_$key.json"
+            if (exists(context, name)) Translations.parseTranslations(readAsset(context, name)) else emptyMap()
+        }
+        val result = Translations.overlay(english, translations)
+        cache[key] = result
+        return result
     }
 
-    fun parse(o: JSONObject): Question {
-        val options = o.getJSONArray("options")
-        return Question(
-            id = o.getString("id"),
-            category = o.getString("category"),
-            difficulty = Difficulty.fromKey(o.getString("difficulty")) ?: Difficulty.EASY,
-            text = o.getString("text"),
-            options = (0 until options.length()).map { options.getString(it) },
-            correctIndex = o.getInt("correct"),
-            hint = o.getString("hint")
-        )
-    }
+    /** Names of the English files, sorted, e.g. en_part1.json. */
+    fun englishFiles(context: Context): List<String> =
+        (context.assets.list(DIR) ?: emptyArray())
+            .filter { it.startsWith("en_") && it.endsWith(".json") }
+            .sorted()
+
+    /** Language codes that have a translation file in the app (for the status and tests). */
+    fun translationFiles(context: Context): List<String> =
+        (context.assets.list(DIR) ?: emptyArray())
+            .filter { it.startsWith("tr_") && it.endsWith(".json") }
+            .sorted()
+
+    private fun readAsset(context: Context, path: String): String =
+        context.assets.open(path).bufferedReader(Charsets.UTF_8).use { it.readText() }
+
+    private fun exists(context: Context, path: String): Boolean =
+        try {
+            context.assets.open(path).close()
+            true
+        } catch (e: Exception) {
+            false
+        }
 }

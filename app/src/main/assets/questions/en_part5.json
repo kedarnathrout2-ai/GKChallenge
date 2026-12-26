@@ -1,0 +1,2158 @@
+[
+  {
+    "id": "history-101",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "In which year was the Battle of Plassey fought?",
+    "options": [
+      "1757",
+      "1764",
+      "1857",
+      "1761"
+    ],
+    "correct": 0,
+    "hint": "Robert Clive led the East India Company's forces to victory."
+  },
+  {
+    "id": "history-102",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "The Battle of Buxar was fought in which year?",
+    "options": [
+      "1757",
+      "1764",
+      "1799",
+      "1826"
+    ],
+    "correct": 1,
+    "hint": "It was fought against Mir Qasim, the Nawab of Bengal, and the Mughal emperor."
+  },
+  {
+    "id": "history-103",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "The Jallianwala Bagh massacre took place in which year?",
+    "options": [
+      "1905",
+      "1919",
+      "1921",
+      "1942"
+    ],
+    "correct": 1,
+    "hint": "It happened in Amritsar in the Punjab."
+  },
+  {
+    "id": "history-104",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "The Dandi March, also called the Salt Satyagraha, was led by whom?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Subhas Chandra Bose",
+      "Lala Lajpat Rai"
+    ],
+    "correct": 1,
+    "hint": "Gandhi walked to the sea at Dandi in Gujarat."
+  },
+  {
+    "id": "history-105",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "The Simon Commission, which had no Indian members, came to India in which year?",
+    "options": [
+      "1919",
+      "1928",
+      "1935",
+      "1942"
+    ],
+    "correct": 1,
+    "hint": "It was boycotted by Indian parties under the slogan 'Simon go back'."
+  },
+  {
+    "id": "history-106",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "The second battle of Panipat in 1556 was fought by which emperor?",
+    "options": [
+      "Babur",
+      "Akbar",
+      "Jahangir",
+      "Shah Jahan"
+    ],
+    "correct": 1,
+    "hint": "Akbar's forces defeated Hemu there."
+  },
+  {
+    "id": "history-107",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "Who founded the Maratha Empire?",
+    "options": [
+      "Shivaji",
+      "Peshwa Baji Rao",
+      "Sambhaji",
+      "Tarabai"
+    ],
+    "correct": 0,
+    "hint": "He established his kingdom with Raigad as its capital."
+  },
+  {
+    "id": "history-108",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "Hampi was the capital of which empire?",
+    "options": [
+      "Vijayanagara",
+      "Chola",
+      "Mughal",
+      "Maratha"
+    ],
+    "correct": 0,
+    "hint": "Its ruins are a UNESCO World Heritage Site in Karnataka."
+  },
+  {
+    "id": "history-109",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "The famous Nalanda University was located in which present-day state?",
+    "options": [
+      "Bihar",
+      "Uttar Pradesh",
+      "West Bengal",
+      "Odisha"
+    ],
+    "correct": 0,
+    "hint": "It was one of the oldest residential universities of the ancient world."
+  },
+  {
+    "id": "history-110",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "The partition of Bengal in 1905 was carried out by which Viceroy?",
+    "options": [
+      "Lord Curzon",
+      "Lord Minto",
+      "Lord Hardinge",
+      "Lord Irwin"
+    ],
+    "correct": 0,
+    "hint": "It caused a strong protest that led to the Swadeshi movement."
+  },
+  {
+    "id": "history-111",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "Vasco da Gama reached the Indian port of Calicut in which year?",
+    "options": [
+      "1498",
+      "1510",
+      "1600",
+      "1453"
+    ],
+    "correct": 0,
+    "hint": "He sailed from Portugal around the Cape of Good Hope."
+  },
+  {
+    "id": "history-112",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "Who was the first Governor-General of independent India?",
+    "options": [
+      "Lord Mountbatten",
+      "C. Rajagopalachari",
+      "Rajendra Prasad",
+      "Jawaharlal Nehru"
+    ],
+    "correct": 0,
+    "hint": "Rajagopalachari was the last Governor-General of India, after Lord Mountbatten."
+  },
+  {
+    "id": "history-113",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "Ajanta caves, famous for paintings and carvings, are in which state?",
+    "options": [
+      "Maharashtra",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Karnataka"
+    ],
+    "correct": 0,
+    "hint": "They are rock-cut Buddhist caves near Aurangabad."
+  },
+  {
+    "id": "history-114",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "The Indian revolutionary who was hanged in Lahore in 1931 along with Rajguru and Sukhdev was who?",
+    "options": [
+      "Bhagat Singh",
+      "Chandra Shekhar Azad",
+      "Udham Singh",
+      "Khudiram Bose"
+    ],
+    "correct": 0,
+    "hint": "He was hanged in Lahore Central Jail in 1931."
+  },
+  {
+    "id": "history-115",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "In which year was the Battle of Talikota fought?",
+    "options": [
+      "1565",
+      "1556",
+      "1600",
+      "1526"
+    ],
+    "correct": 0,
+    "hint": "The Deccan sultanates defeated the Vijayanagara army in this battle."
+  },
+  {
+    "id": "history-116",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "In which year was the Battle of Wandiwash fought between the British and the French?",
+    "options": [
+      "1760",
+      "1757",
+      "1764",
+      "1799"
+    ],
+    "correct": 0,
+    "hint": "The British victory there was a key defeat for the French in southern India."
+  },
+  {
+    "id": "history-117",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "Which ruler lost the Second Battle of Tarain in 1192?",
+    "options": [
+      "Prithviraj Chauhan",
+      "Jaichand",
+      "Rana Sanga",
+      "Bahlol Lodi"
+    ],
+    "correct": 0,
+    "hint": "He was defeated by Muhammad of Ghor."
+  },
+  {
+    "id": "history-118",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "Which city was the capital of Emperor Harsha?",
+    "options": [
+      "Kannauj",
+      "Pataliputra",
+      "Ujjain",
+      "Mathura"
+    ],
+    "correct": 0,
+    "hint": "Harsha ruled a large empire in northern India in the 7th century."
+  },
+  {
+    "id": "history-119",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "Which Harappan site in Gujarat had a large dockyard?",
+    "options": [
+      "Lothal",
+      "Mohenjo-daro",
+      "Kalibangan",
+      "Rakhigarhi"
+    ],
+    "correct": 0,
+    "hint": "It was an important port city of the Indus Valley Civilisation."
+  },
+  {
+    "id": "history-120",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "Which city was the capital of the Mauryan Empire?",
+    "options": [
+      "Pataliputra",
+      "Taxila",
+      "Ujjain",
+      "Kannauj"
+    ],
+    "correct": 0,
+    "hint": "It is near present-day Patna in Bihar."
+  },
+  {
+    "id": "history-121",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "Which famous Buddhist stupa is in Madhya Pradesh?",
+    "options": [
+      "Sanchi Stupa",
+      "Sarnath Stupa",
+      "Amaravati Stupa",
+      "Konark Stupa"
+    ],
+    "correct": 0,
+    "hint": "It is known for its carved gateways."
+  },
+  {
+    "id": "history-122",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "Which queen led the revolt at Jhansi in 1857?",
+    "options": [
+      "Rani Lakshmibai",
+      "Rani Velu Nachiyar",
+      "Begum Hazrat Mahal",
+      "Rani Durgavati"
+    ],
+    "correct": 0,
+    "hint": "She fought the British at Jhansi and died in 1858."
+  },
+  {
+    "id": "history-123",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "Which 1925 action was carried out against a government treasure train in Uttar Pradesh?",
+    "options": [
+      "Kakori train action",
+      "Chauri Chaura",
+      "Jallianwala Bagh",
+      "Dandi March"
+    ],
+    "correct": 0,
+    "hint": "Ram Prasad Bismil and his companions planned it."
+  },
+  {
+    "id": "history-124",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "In which year did Swami Vivekananda give his famous speech at the World's Parliament of Religions in Chicago?",
+    "options": [
+      "1893",
+      "1883",
+      "1903",
+      "1913"
+    ],
+    "correct": 0,
+    "hint": "The speech began with the words 'Sisters and brothers of America'."
+  },
+  {
+    "id": "history-125",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "Who said 'Swaraj is my birthright and I shall have it'?",
+    "options": [
+      "Bal Gangadhar Tilak",
+      "Lala Lajpat Rai",
+      "Gopal Krishna Gokhale",
+      "Bipin Chandra Pal"
+    ],
+    "correct": 0,
+    "hint": "He was known as Lokmanya."
+  },
+  {
+    "id": "history-126",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "Which Mughal emperor's tomb in Delhi was commissioned by his widow?",
+    "options": [
+      "Humayun",
+      "Akbar",
+      "Jahangir",
+      "Shah Jahan"
+    ],
+    "correct": 0,
+    "hint": "It was commissioned by his widow Haji Begum."
+  },
+  {
+    "id": "history-127",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "In which year did Gandhi return to India from South Africa?",
+    "options": [
+      "1915",
+      "1905",
+      "1920",
+      "1930"
+    ],
+    "correct": 0,
+    "hint": "He arrived in Bombay in January 1915."
+  },
+  {
+    "id": "geography-101",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Which is the capital of Sikkim?",
+    "options": [
+      "Gangtok",
+      "Shillong",
+      "Itanagar",
+      "Kohima"
+    ],
+    "correct": 0,
+    "hint": "It is the largest town in the state."
+  },
+  {
+    "id": "geography-102",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Which is the capital of Arunachal Pradesh?",
+    "options": [
+      "Itanagar",
+      "Shillong",
+      "Aizawl",
+      "Imphal"
+    ],
+    "correct": 0,
+    "hint": "Its name comes from a fort built there."
+  },
+  {
+    "id": "geography-103",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Which is the capital of Meghalaya?",
+    "options": [
+      "Shillong",
+      "Kohima",
+      "Gangtok",
+      "Agartala"
+    ],
+    "correct": 0,
+    "hint": "It is called the Scotland of the East."
+  },
+  {
+    "id": "geography-104",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "Which is the southernmost point of mainland India?",
+    "options": [
+      "Kanyakumari",
+      "Rameswaram",
+      "Point Calimere",
+      "Cape Comorin"
+    ],
+    "correct": 0,
+    "hint": "Cape Comorin is another name for the same place."
+  },
+  {
+    "id": "geography-105",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "The Narmada river rises from which place?",
+    "options": [
+      "Amarkantak",
+      "Nasik",
+      "Mahabaleshwar",
+      "Tirumala"
+    ],
+    "correct": 0,
+    "hint": "It flows west and reaches the Arabian Sea."
+  },
+  {
+    "id": "geography-106",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "Into which sea does the Narmada river flow?",
+    "options": [
+      "Arabian Sea",
+      "Bay of Bengal",
+      "Indian Ocean",
+      "Red Sea"
+    ],
+    "correct": 0,
+    "hint": "Its mouth is near Bharuch in Gujarat."
+  },
+  {
+    "id": "geography-107",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "The Yamuna river flows through which major city?",
+    "options": [
+      "Delhi",
+      "Kolkata",
+      "Chennai",
+      "Hyderabad"
+    ],
+    "correct": 0,
+    "hint": "Many of its banks are inside Delhi."
+  },
+  {
+    "id": "geography-108",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "The Sundarbans is the largest mangrove forest in India and lies in which state?",
+    "options": [
+      "West Bengal",
+      "Odisha",
+      "Kerala",
+      "Gujarat"
+    ],
+    "correct": 0,
+    "hint": "It is famous for the Royal Bengal tiger."
+  },
+  {
+    "id": "geography-109",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Which hill station is called the Queen of Hills?",
+    "options": [
+      "Mussoorie",
+      "Ooty",
+      "Shimla",
+      "Darjeeling"
+    ],
+    "correct": 0,
+    "hint": "It is in Uttarakhand."
+  },
+  {
+    "id": "geography-110",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Ooty is a hill station in which state?",
+    "options": [
+      "Tamil Nadu",
+      "Karnataka",
+      "Kerala",
+      "Andhra Pradesh"
+    ],
+    "correct": 0,
+    "hint": "It is in the Nilgiri Hills."
+  },
+  {
+    "id": "geography-111",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Kolkata is located on the banks of which river?",
+    "options": [
+      "Hooghly",
+      "Yamuna",
+      "Brahmaputra",
+      "Godavari"
+    ],
+    "correct": 0,
+    "hint": "The Hooghly is a distributary of the Ganga."
+  },
+  {
+    "id": "geography-112",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "Assam is the largest producer of which crop in India?",
+    "options": [
+      "Tea",
+      "Coffee",
+      "Rubber",
+      "Jute"
+    ],
+    "correct": 0,
+    "hint": "Assam tea is famous across the world."
+  },
+  {
+    "id": "geography-113",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Which state is known as the Spice Garden of India?",
+    "options": [
+      "Kerala",
+      "Goa",
+      "Tamil Nadu",
+      "Karnataka"
+    ],
+    "correct": 0,
+    "hint": "Pepper and cardamom are grown in its hills."
+  },
+  {
+    "id": "geography-114",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "The Andaman and Nicobar Islands have which capital?",
+    "options": [
+      "Port Blair",
+      "Kavaratti",
+      "Daman",
+      "Silvassa"
+    ],
+    "correct": 0,
+    "hint": "Port Blair is named after an English naval officer."
+  },
+  {
+    "id": "geography-115",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "Which mountain range separates India from China?",
+    "options": [
+      "Himalayas",
+      "Western Ghats",
+      "Aravalli",
+      "Vindhyas"
+    ],
+    "correct": 0,
+    "hint": "Mount Everest lies in this range."
+  },
+  {
+    "id": "geography-116",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "The Vindhya range mainly separates which two regions of India?",
+    "options": [
+      "North and South India",
+      "East and West India",
+      "Coast and desert",
+      "Hills and plains of Assam"
+    ],
+    "correct": 0,
+    "hint": "It runs across central India."
+  },
+  {
+    "id": "geography-117",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Which Indian city is on the banks of the Sabarmati river?",
+    "options": [
+      "Ahmedabad",
+      "Surat",
+      "Vadodara",
+      "Rajkot"
+    ],
+    "correct": 0,
+    "hint": "Gandhi's Sabarmati Ashram is in this city."
+  },
+  {
+    "id": "geography-118",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "Which is the highest peak in South India?",
+    "options": [
+      "Anai Mudi",
+      "Doddabetta",
+      "Mahendragiri",
+      "Kalsubai"
+    ],
+    "correct": 0,
+    "hint": "It is in the Anamalai Hills of Kerala."
+  },
+  {
+    "id": "geography-119",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "Which is the highest peak in Maharashtra?",
+    "options": [
+      "Kalsubai",
+      "Saptashrungi",
+      "Torna",
+      "Harishchandragad"
+    ],
+    "correct": 0,
+    "hint": "It is in the Western Ghats of Maharashtra."
+  },
+  {
+    "id": "geography-120",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "Which river is known as the Sorrow of Bengal?",
+    "options": [
+      "Damodar",
+      "Kosi",
+      "Hooghly",
+      "Teesta"
+    ],
+    "correct": 0,
+    "hint": "It was once prone to floods in West Bengal and Jharkhand."
+  },
+  {
+    "id": "geography-121",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Which is the capital of Nagaland?",
+    "options": [
+      "Kohima",
+      "Imphal",
+      "Aizawl",
+      "Agartala"
+    ],
+    "correct": 0,
+    "hint": "It is in the north-east of India."
+  },
+  {
+    "id": "geography-122",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Which is the capital of Mizoram?",
+    "options": [
+      "Aizawl",
+      "Imphal",
+      "Kohima",
+      "Agartala"
+    ],
+    "correct": 0,
+    "hint": "It is in the Mizoram hills."
+  },
+  {
+    "id": "geography-123",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Which is the capital of Tripura?",
+    "options": [
+      "Agartala",
+      "Aizawl",
+      "Imphal",
+      "Gangtok"
+    ],
+    "correct": 0,
+    "hint": "It is near the border with Bangladesh."
+  },
+  {
+    "id": "geography-124",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "Which Indian city is known as the Silicon Valley of India?",
+    "options": [
+      "Bengaluru",
+      "Hyderabad",
+      "Pune",
+      "Chennai"
+    ],
+    "correct": 0,
+    "hint": "It is the capital of Karnataka."
+  },
+  {
+    "id": "geography-125",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "Which Indian state is famous for the one-horned rhinoceros in Kaziranga National Park?",
+    "options": [
+      "Assam",
+      "Odisha",
+      "Kerala",
+      "Gujarat"
+    ],
+    "correct": 0,
+    "hint": "Kaziranga lies along the Brahmaputra river."
+  },
+  {
+    "id": "indian_constitution-101",
+    "category": "indian_constitution",
+    "difficulty": "easy",
+    "text": "Fundamental Rights are listed in which part of the Constitution?",
+    "options": [
+      "Part III",
+      "Part IV",
+      "Part IVA",
+      "Part V"
+    ],
+    "correct": 0,
+    "hint": "It covers rights such as equality and freedom."
+  },
+  {
+    "id": "indian_constitution-102",
+    "category": "indian_constitution",
+    "difficulty": "easy",
+    "text": "Directive Principles of State Policy are listed in which part?",
+    "options": [
+      "Part III",
+      "Part IV",
+      "Part IVA",
+      "Part X"
+    ],
+    "correct": 1,
+    "hint": "They guide the government but cannot be enforced in court."
+  },
+  {
+    "id": "indian_constitution-103",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "Article 14 of the Constitution guarantees what?",
+    "options": [
+      "Equality before law",
+      "Freedom of speech",
+      "Right to property",
+      "Right to vote"
+    ],
+    "correct": 0,
+    "hint": "It applies to all persons in India."
+  },
+  {
+    "id": "indian_constitution-104",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "What is the minimum age to contest a Lok Sabha election?",
+    "options": [
+      "25 years",
+      "21 years",
+      "30 years",
+      "35 years"
+    ],
+    "correct": 0,
+    "hint": "The minimum age to become President is 35."
+  },
+  {
+    "id": "indian_constitution-105",
+    "category": "indian_constitution",
+    "difficulty": "easy",
+    "text": "Which amendment reduced the voting age from 21 to 18?",
+    "options": [
+      "61st Amendment",
+      "42nd Amendment",
+      "73rd Amendment",
+      "86th Amendment"
+    ],
+    "correct": 0,
+    "hint": "It was passed in 1988."
+  },
+  {
+    "id": "indian_constitution-106",
+    "category": "indian_constitution",
+    "difficulty": "easy",
+    "text": "Who is the head of the Indian judiciary?",
+    "options": [
+      "Chief Justice of India",
+      "President",
+      "Prime Minister",
+      "Attorney General"
+    ],
+    "correct": 0,
+    "hint": "He or she heads the Supreme Court."
+  },
+  {
+    "id": "indian_constitution-107",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "Who elects the President of India?",
+    "options": [
+      "Electoral college",
+      "Lok Sabha members only",
+      "Citizens by direct vote",
+      "Prime Minister and Cabinet"
+    ],
+    "correct": 0,
+    "hint": "It includes elected members of Parliament and state legislatures."
+  },
+  {
+    "id": "indian_constitution-108",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "Which house of Parliament can introduce a Money Bill?",
+    "options": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Both houses",
+      "Supreme Court"
+    ],
+    "correct": 0,
+    "hint": "A Money Bill is introduced only in the Lok Sabha."
+  },
+  {
+    "id": "indian_constitution-109",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "What is the term of a member of the Rajya Sabha?",
+    "options": [
+      "6 years",
+      "5 years",
+      "4 years",
+      "3 years"
+    ],
+    "correct": 0,
+    "hint": "One third of its members retire every two years."
+  },
+  {
+    "id": "indian_constitution-110",
+    "category": "indian_constitution",
+    "difficulty": "hard",
+    "text": "Which article allows President's Rule in a state?",
+    "options": [
+      "Article 356",
+      "Article 352",
+      "Article 360",
+      "Article 370"
+    ],
+    "correct": 0,
+    "hint": "It is used when the state government cannot run as per the Constitution."
+  },
+  {
+    "id": "indian_constitution-111",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "Which amendment gave constitutional status to urban local bodies?",
+    "options": [
+      "74th Amendment",
+      "73rd Amendment",
+      "42nd Amendment",
+      "61st Amendment"
+    ],
+    "correct": 0,
+    "hint": "It covers municipalities."
+  },
+  {
+    "id": "indian_constitution-112",
+    "category": "indian_constitution",
+    "difficulty": "hard",
+    "text": "Which amendment introduced the Goods and Services Tax, GST?",
+    "options": [
+      "101st Amendment",
+      "86th Amendment",
+      "91st Amendment",
+      "99th Amendment"
+    ],
+    "correct": 0,
+    "hint": "It was passed in 2016."
+  },
+  {
+    "id": "indian_constitution-113",
+    "category": "indian_constitution",
+    "difficulty": "hard",
+    "text": "Who was the first President of the Constituent Assembly?",
+    "options": [
+      "Rajendra Prasad",
+      "B. R. Ambedkar",
+      "Jawaharlal Nehru",
+      "Sardar Patel"
+    ],
+    "correct": 0,
+    "hint": "He later became the first President of India."
+  },
+  {
+    "id": "indian_constitution-114",
+    "category": "indian_constitution",
+    "difficulty": "hard",
+    "text": "The anti-defection law is found in which schedule of the Constitution?",
+    "options": [
+      "Tenth Schedule",
+      "Eighth Schedule",
+      "Ninth Schedule",
+      "Twelfth Schedule"
+    ],
+    "correct": 0,
+    "hint": "It deals with members changing parties after election."
+  },
+  {
+    "id": "indian_constitution-115",
+    "category": "indian_constitution",
+    "difficulty": "hard",
+    "text": "Which Article of the Constitution provides for the Election Commission of India?",
+    "options": [
+      "Article 324",
+      "Article 370",
+      "Article 280",
+      "Article 148"
+    ],
+    "correct": 0,
+    "hint": "It gives the Commission control over elections to Parliament and the state legislatures."
+  },
+  {
+    "id": "indian_constitution-116",
+    "category": "indian_constitution",
+    "difficulty": "hard",
+    "text": "Which Article describes the procedure for amending the Constitution?",
+    "options": [
+      "Article 368",
+      "Article 356",
+      "Article 310",
+      "Article 141"
+    ],
+    "correct": 0,
+    "hint": "Parliament uses this Article to amend the Constitution."
+  },
+  {
+    "id": "indian_constitution-117",
+    "category": "indian_constitution",
+    "difficulty": "hard",
+    "text": "Which Article provides for a Council of Ministers to aid and advise the President?",
+    "options": [
+      "Article 74",
+      "Article 80",
+      "Article 110",
+      "Article 124"
+    ],
+    "correct": 0,
+    "hint": "The Council of Ministers is headed by the Prime Minister."
+  },
+  {
+    "id": "indian_constitution-118",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "How many members does the President nominate to the Rajya Sabha?",
+    "options": [
+      "12",
+      "10",
+      "14",
+      "15"
+    ],
+    "correct": 0,
+    "hint": "They are chosen for their knowledge of art, literature, science and social service."
+  },
+  {
+    "id": "indian_constitution-119",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "Which constitutional office audits the accounts of the Union and the states?",
+    "options": [
+      "Comptroller and Auditor General",
+      "Attorney General",
+      "Election Commissioner",
+      "Finance Secretary"
+    ],
+    "correct": 0,
+    "hint": "The office is created under Article 148."
+  },
+  {
+    "id": "indian_constitution-120",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "Who is the highest law officer of India, giving legal advice to the Government?",
+    "options": [
+      "Attorney General of India",
+      "Solicitor General",
+      "Chief Justice of India",
+      "Law Minister"
+    ],
+    "correct": 0,
+    "hint": "The office is created under Article 76."
+  },
+  {
+    "id": "indian_constitution-121",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "Which freedom is protected by Article 19(1)(a)?",
+    "options": [
+      "Freedom of speech and expression",
+      "Freedom of religion",
+      "Right to education",
+      "Right to vote"
+    ],
+    "correct": 0,
+    "hint": "Article 19 gives citizens six freedoms, and this is the first of them."
+  },
+  {
+    "id": "indian_constitution-122",
+    "category": "indian_constitution",
+    "difficulty": "hard",
+    "text": "Which Article guarantees freedom of conscience and the right to freely practise and propagate religion?",
+    "options": [
+      "Article 25",
+      "Article 21",
+      "Article 29",
+      "Article 32"
+    ],
+    "correct": 0,
+    "hint": "It is subject to public order, morality and health."
+  },
+  {
+    "id": "indian_constitution-123",
+    "category": "indian_constitution",
+    "difficulty": "medium",
+    "text": "Which Article provides for the establishment of the Supreme Court?",
+    "options": [
+      "Article 124",
+      "Article 226",
+      "Article 214",
+      "Article 136"
+    ],
+    "correct": 0,
+    "hint": "Under this Article the Supreme Court has a Chief Justice and other judges."
+  },
+  {
+    "id": "indian_constitution-124",
+    "category": "indian_constitution",
+    "difficulty": "hard",
+    "text": "Which Article provides for the Union Public Service Commission?",
+    "options": [
+      "Article 315",
+      "Article 324",
+      "Article 280",
+      "Article 148"
+    ],
+    "correct": 0,
+    "hint": "The Commission conducts exams such as the Civil Services Examination."
+  },
+  {
+    "id": "indian_constitution-125",
+    "category": "indian_constitution",
+    "difficulty": "hard",
+    "text": "Which Article empowers High Courts to issue writs?",
+    "options": [
+      "Article 226",
+      "Article 124",
+      "Article 136",
+      "Article 300"
+    ],
+    "correct": 0,
+    "hint": "High Courts can issue writs to enforce rights and for other purposes."
+  },
+  {
+    "id": "sports-101",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "Which country hosted the 2023 ICC Cricket World Cup?",
+    "options": [
+      "India",
+      "Australia",
+      "England",
+      "South Africa"
+    ],
+    "correct": 0,
+    "hint": "Matches were played in ten venues across the country."
+  },
+  {
+    "id": "sports-102",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "Who is known as the Wizard of Hockey?",
+    "options": [
+      "Dhyan Chand",
+      "Milkha Singh",
+      "Sachin Tendulkar",
+      "Prakash Padukone"
+    ],
+    "correct": 0,
+    "hint": "He won three Olympic gold medals in hockey."
+  },
+  {
+    "id": "sports-103",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "Abhinav Bindra won India's first individual Olympic gold in which sport?",
+    "options": [
+      "Shooting",
+      "Archery",
+      "Wrestling",
+      "Boxing"
+    ],
+    "correct": 0,
+    "hint": "He won the 10m air rifle event in Beijing 2008."
+  },
+  {
+    "id": "sports-104",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "How many international centuries did Sachin Tendulkar score?",
+    "options": [
+      "100",
+      "50",
+      "75",
+      "120"
+    ],
+    "correct": 0,
+    "hint": "He is known as the Master Blaster."
+  },
+  {
+    "id": "sports-105",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "PV Sindhu won a silver medal in badminton at which Olympics?",
+    "options": [
+      "Rio 2016",
+      "London 2012",
+      "Beijing 2008",
+      "Athens 2004"
+    ],
+    "correct": 0,
+    "hint": "She was the first Indian woman to win an Olympic silver in badminton."
+  },
+  {
+    "id": "sports-106",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "Mary Kom is a famous boxer from which state?",
+    "options": [
+      "Manipur",
+      "Assam",
+      "Sikkim",
+      "Tripura"
+    ],
+    "correct": 0,
+    "hint": "She won six World Amateur Boxing Championship titles."
+  },
+  {
+    "id": "sports-107",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "Which tournament is India's premier domestic first-class cricket competition?",
+    "options": [
+      "Ranji Trophy",
+      "Duleep Trophy",
+      "Vijay Hazare Trophy",
+      "Syed Mushtaq Ali Trophy"
+    ],
+    "correct": 0,
+    "hint": "It is named after an Indian prince who played cricket for England."
+  },
+  {
+    "id": "sports-108",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "The Indian Premier League started in which year?",
+    "options": [
+      "2008",
+      "2003",
+      "2010",
+      "2015"
+    ],
+    "correct": 0,
+    "hint": "It is a franchise T20 league held in India."
+  },
+  {
+    "id": "sports-109",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "Which team won the 2022 FIFA World Cup?",
+    "options": [
+      "Argentina",
+      "France",
+      "Brazil",
+      "Germany"
+    ],
+    "correct": 0,
+    "hint": "The final was played in Qatar."
+  },
+  {
+    "id": "sports-110",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "A standard cricket pitch is how many yards long?",
+    "options": [
+      "22",
+      "20",
+      "24",
+      "30"
+    ],
+    "correct": 0,
+    "hint": "It is the distance between the two sets of stumps."
+  },
+  {
+    "id": "sports-111",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "Sakshi Malik won a bronze medal at which Olympics?",
+    "options": [
+      "Rio 2016",
+      "London 2012",
+      "Tokyo 2020",
+      "Athens 2004"
+    ],
+    "correct": 0,
+    "hint": "She won in women's freestyle wrestling 58 kg."
+  },
+  {
+    "id": "sports-112",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "The Pro Kabaddi League began in which year?",
+    "options": [
+      "2014",
+      "2008",
+      "2010",
+      "2018"
+    ],
+    "correct": 0,
+    "hint": "Kabaddi is a contact sport played in teams of seven."
+  },
+  {
+    "id": "sports-113",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "Which sport uses a puck?",
+    "options": [
+      "Ice hockey",
+      "Field hockey",
+      "Polo",
+      "Lacrosse"
+    ],
+    "correct": 0,
+    "hint": "It is played on ice."
+  },
+  {
+    "id": "sports-114",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "The Davis Cup is awarded in which sport?",
+    "options": [
+      "Tennis",
+      "Golf",
+      "Cricket",
+      "Badminton"
+    ],
+    "correct": 0,
+    "hint": "It is the top international team competition in men's tennis."
+  },
+  {
+    "id": "sports-115",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "In which year was the first modern Olympic Games held?",
+    "options": [
+      "1896",
+      "1900",
+      "1912",
+      "1924"
+    ],
+    "correct": 0,
+    "hint": "They were held in Athens, Greece."
+  },
+  {
+    "id": "sports-116",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "Which captain lifted the 2011 Cricket World Cup trophy for India?",
+    "options": [
+      "MS Dhoni",
+      "Virat Kohli",
+      "Sourav Ganguly",
+      "Kapil Dev"
+    ],
+    "correct": 0,
+    "hint": "The final was played at the Wankhede Stadium in Mumbai."
+  },
+  {
+    "id": "sports-117",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "In which sport would you use a sabre or a foil?",
+    "options": [
+      "Fencing",
+      "Archery",
+      "Judo",
+      "Rowing"
+    ],
+    "correct": 0,
+    "hint": "Fencers score points by touching the opponent with the tip of the weapon."
+  },
+  {
+    "id": "sports-118",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "Who has scored the most runs in One Day International cricket?",
+    "options": [
+      "Sachin Tendulkar",
+      "Virat Kohli",
+      "Ricky Ponting",
+      "Kumar Sangakkara"
+    ],
+    "correct": 0,
+    "hint": "He scored more than 18,000 runs in ODIs."
+  },
+  {
+    "id": "sports-119",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "Which country won the first FIFA World Cup in 1930?",
+    "options": [
+      "Uruguay",
+      "Brazil",
+      "Italy",
+      "Argentina"
+    ],
+    "correct": 0,
+    "hint": "The tournament was held in Uruguay."
+  },
+  {
+    "id": "sports-120",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "In which sport is the Ryder Cup played?",
+    "options": [
+      "Golf",
+      "Tennis",
+      "Cricket",
+      "Polo"
+    ],
+    "correct": 0,
+    "hint": "Teams from Europe and the United States compete."
+  },
+  {
+    "id": "sports-121",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "The Tour de France is a famous race in which sport?",
+    "options": [
+      "Cycling",
+      "Rowing",
+      "Motor racing",
+      "Swimming"
+    ],
+    "correct": 0,
+    "hint": "It is a multi-stage race held mainly in France."
+  },
+  {
+    "id": "sports-122",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "How many rings are there in the Olympic symbol?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correct": 0,
+    "hint": "The rings stand for the five inhabited continents."
+  },
+  {
+    "id": "sports-123",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "How many players from one volleyball team are on the court at a time?",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "9"
+    ],
+    "correct": 0,
+    "hint": "Each side has six players on the court."
+  },
+  {
+    "id": "sports-124",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "In which sport did Sushil Kumar win Olympic medals?",
+    "options": [
+      "Wrestling",
+      "Boxing",
+      "Judo",
+      "Weightlifting"
+    ],
+    "correct": 0,
+    "hint": "He won medals at the Beijing and London Olympics."
+  },
+  {
+    "id": "sports-125",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "Which is the shortest format of international cricket?",
+    "options": [
+      "T20",
+      "ODI",
+      "Test",
+      "Super Over"
+    ],
+    "correct": 0,
+    "hint": "Each side bats for 20 overs in this format."
+  },
+  {
+    "id": "space_universe-101",
+    "category": "space_universe",
+    "difficulty": "easy",
+    "text": "Which is the planet closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correct": 0,
+    "hint": "It has very little atmosphere."
+  },
+  {
+    "id": "space_universe-102",
+    "category": "space_universe",
+    "difficulty": "easy",
+    "text": "Which is the third planet from the Sun?",
+    "options": [
+      "Earth",
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
+    "correct": 0,
+    "hint": "It is the only planet known to support life."
+  },
+  {
+    "id": "space_universe-103",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "Which planet is the hottest in the Solar System?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Mars",
+      "Jupiter"
+    ],
+    "correct": 0,
+    "hint": "Its thick atmosphere traps heat."
+  },
+  {
+    "id": "space_universe-104",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "Who was the first Indian woman to go to space?",
+    "options": [
+      "Kalpana Chawla",
+      "Sunita Williams",
+      "Rakesh Sharma",
+      "Tessy Thomas"
+    ],
+    "correct": 0,
+    "hint": "She flew on the Space Shuttle Columbia in 1997."
+  },
+  {
+    "id": "space_universe-105",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "Gaganyaan is India's programme for what?",
+    "options": [
+      "Human spaceflight",
+      "Mars landing",
+      "Solar study",
+      "Satellite launch"
+    ],
+    "correct": 0,
+    "hint": "It aims to send astronauts to low Earth orbit."
+  },
+  {
+    "id": "space_universe-106",
+    "category": "space_universe",
+    "difficulty": "hard",
+    "text": "The James Webb Space Telescope was launched in which year?",
+    "options": [
+      "2021",
+      "2010",
+      "2015",
+      "1998"
+    ],
+    "correct": 0,
+    "hint": "It was launched on Christmas Day, 25 December."
+  },
+  {
+    "id": "space_universe-107",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "Which planet has a day longer than its year?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Neptune"
+    ],
+    "correct": 0,
+    "hint": "It takes about 243 Earth days to spin once."
+  },
+  {
+    "id": "space_universe-108",
+    "category": "space_universe",
+    "difficulty": "easy",
+    "text": "What is a group of stars that forms a pattern in the sky called?",
+    "options": [
+      "Constellation",
+      "Comet",
+      "Nebula",
+      "Asteroid"
+    ],
+    "correct": 0,
+    "hint": "The Big Dipper is part of one."
+  },
+  {
+    "id": "space_universe-109",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "Pluto was reclassified as a dwarf planet in which year?",
+    "options": [
+      "2006",
+      "1995",
+      "2000",
+      "2012"
+    ],
+    "correct": 0,
+    "hint": "The International Astronomical Union made the decision."
+  },
+  {
+    "id": "space_universe-110",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "What is a unit of distance used in astronomy called?",
+    "options": [
+      "Light year",
+      "Kilogram",
+      "Newton",
+      "Parsec only"
+    ],
+    "correct": 0,
+    "hint": "It is the distance light travels in one year."
+  },
+  {
+    "id": "space_universe-111",
+    "category": "space_universe",
+    "difficulty": "easy",
+    "text": "Which is the closest star to the Earth other than the Sun?",
+    "options": [
+      "Proxima Centauri",
+      "Sirius",
+      "Vega",
+      "Polaris"
+    ],
+    "correct": 0,
+    "hint": "It is part of the Alpha Centauri system."
+  },
+  {
+    "id": "space_universe-112",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "Which planet is known as the Blue Planet?",
+    "options": [
+      "Earth",
+      "Neptune",
+      "Uranus",
+      "Mars"
+    ],
+    "correct": 0,
+    "hint": "Most of its surface is covered with water."
+  },
+  {
+    "id": "space_universe-113",
+    "category": "space_universe",
+    "difficulty": "easy",
+    "text": "Which galaxy is the nearest large spiral galaxy to the Milky Way?",
+    "options": [
+      "Andromeda",
+      "Triangulum",
+      "Large Magellanic Cloud",
+      "Whirlpool"
+    ],
+    "correct": 0,
+    "hint": "It is about 2.5 million light years away."
+  },
+  {
+    "id": "space_universe-114",
+    "category": "space_universe",
+    "difficulty": "easy",
+    "text": "Which planet has a giant storm called the Great Red Spot?",
+    "options": [
+      "Jupiter",
+      "Saturn",
+      "Mars",
+      "Neptune"
+    ],
+    "correct": 0,
+    "hint": "The storm is larger than the Earth."
+  },
+  {
+    "id": "space_universe-115",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "Which planet rotates on its side, with its axis tilted almost 98 degrees?",
+    "options": [
+      "Uranus",
+      "Neptune",
+      "Mars",
+      "Venus"
+    ],
+    "correct": 0,
+    "hint": "It is an ice giant with faint rings."
+  },
+  {
+    "id": "space_universe-116",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "Which is the brightest star in the night sky?",
+    "options": [
+      "Sirius",
+      "Vega",
+      "Polaris",
+      "Betelgeuse"
+    ],
+    "correct": 0,
+    "hint": "It is in the constellation Canis Major."
+  },
+  {
+    "id": "space_universe-117",
+    "category": "space_universe",
+    "difficulty": "easy",
+    "text": "Which planet is often called the Morning Star or Evening Star?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correct": 0,
+    "hint": "It is the brightest planet seen from Earth."
+  },
+  {
+    "id": "space_universe-118",
+    "category": "space_universe",
+    "difficulty": "easy",
+    "text": "What is the scientific study of stars, planets and galaxies called?",
+    "options": [
+      "Astronomy",
+      "Geology",
+      "Biology",
+      "Meteorology"
+    ],
+    "correct": 0,
+    "hint": "Astronomers use telescopes to study space."
+  },
+  {
+    "id": "space_universe-119",
+    "category": "space_universe",
+    "difficulty": "easy",
+    "text": "Which instrument is used to see distant objects in space?",
+    "options": [
+      "Telescope",
+      "Microscope",
+      "Stethoscope",
+      "Periscope"
+    ],
+    "correct": 0,
+    "hint": "Galileo used an early version to study the sky in 1609."
+  },
+  {
+    "id": "space_universe-120",
+    "category": "space_universe",
+    "difficulty": "easy",
+    "text": "What is a streak of light caused by a space rock burning up in the atmosphere called?",
+    "options": [
+      "Meteor",
+      "Comet",
+      "Asteroid",
+      "Nebula"
+    ],
+    "correct": 0,
+    "hint": "People often call it a shooting star."
+  },
+  {
+    "id": "space_universe-121",
+    "category": "space_universe",
+    "difficulty": "hard",
+    "text": "Which Indian satellite launched in 1975 was named after the mathematician and astronomer Aryabhata?",
+    "options": [
+      "Aryabhata",
+      "Bhaskara",
+      "Rohini",
+      "Insat"
+    ],
+    "correct": 0,
+    "hint": "India launched it from a Soviet cosmodrome in April 1975."
+  },
+  {
+    "id": "space_universe-122",
+    "category": "space_universe",
+    "difficulty": "hard",
+    "text": "Which is the largest object in the asteroid belt?",
+    "options": [
+      "Ceres",
+      "Vesta",
+      "Pallas",
+      "Hygiea"
+    ],
+    "correct": 0,
+    "hint": "It is also classified as a dwarf planet."
+  },
+  {
+    "id": "space_universe-123",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "Which spacecraft flew past Pluto in 2015?",
+    "options": [
+      "New Horizons",
+      "Voyager 1",
+      "Cassini",
+      "Juno"
+    ],
+    "correct": 0,
+    "hint": "NASA launched it in 2006."
+  },
+  {
+    "id": "space_universe-124",
+    "category": "space_universe",
+    "difficulty": "hard",
+    "text": "Which region around Earth shields it from the solar wind?",
+    "options": [
+      "Magnetosphere",
+      "Ionosphere",
+      "Stratosphere",
+      "Troposphere"
+    ],
+    "correct": 0,
+    "hint": "It is formed by Earth's magnetic field."
+  },
+  {
+    "id": "space_universe-125",
+    "category": "space_universe",
+    "difficulty": "hard",
+    "text": "Which layer of the atmosphere contains most of the ozone layer?",
+    "options": [
+      "Stratosphere",
+      "Troposphere",
+      "Mesosphere",
+      "Thermosphere"
+    ],
+    "correct": 0,
+    "hint": "It lies above the troposphere."
+  },
+  {
+    "id": "space_universe-126",
+    "category": "space_universe",
+    "difficulty": "medium",
+    "text": "Which planet has Olympus Mons, the tallest known volcano in the Solar System?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correct": 0,
+    "hint": "It is much taller than Mount Everest."
+  },
+  {
+    "id": "space_universe-127",
+    "category": "space_universe",
+    "difficulty": "hard",
+    "text": "Which is the largest moon in the Solar System?",
+    "options": [
+      "Ganymede",
+      "Titan",
+      "Europa",
+      "Callisto"
+    ],
+    "correct": 0,
+    "hint": "It is larger than the planet Mercury."
+  },
+  {
+    "id": "computer_gk-101",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What does URL stand for?",
+    "options": [
+      "Uniform Resource Locator",
+      "Universal Remote Link",
+      "Unified Resource Link",
+      "User Resource Location"
+    ],
+    "correct": 0,
+    "hint": "It is the address of a web page."
+  },
+  {
+    "id": "computer_gk-102",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What does PDF stand for?",
+    "options": [
+      "Portable Document Format",
+      "Printed Document File",
+      "Personal Data File",
+      "Paper Digital Format"
+    ],
+    "correct": 0,
+    "hint": "It was created by Adobe."
+  },
+  {
+    "id": "computer_gk-103",
+    "category": "computer_gk",
+    "difficulty": "hard",
+    "text": "Which programming language was created by Dennis Ritchie?",
+    "options": [
+      "C",
+      "Java",
+      "Python",
+      "BASIC"
+    ],
+    "correct": 0,
+    "hint": "He created it at Bell Labs in the early 1970s."
+  },
+  {
+    "id": "computer_gk-104",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What does GPU stand for?",
+    "options": [
+      "Graphics Processing Unit",
+      "General Program Unit",
+      "Graphic Power Utility",
+      "Global Processing Unit"
+    ],
+    "correct": 0,
+    "hint": "It handles images and video."
+  },
+  {
+    "id": "computer_gk-105",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What does ISP stand for in internet use?",
+    "options": [
+      "Internet Service Provider",
+      "Internal System Program",
+      "Instant Search Portal",
+      "Internet Security Protocol"
+    ],
+    "correct": 0,
+    "hint": "It gives you access to the internet."
+  },
+  {
+    "id": "computer_gk-106",
+    "category": "computer_gk",
+    "difficulty": "easy",
+    "text": "Which company was started by Larry Page and Sergey Brin?",
+    "options": [
+      "Google",
+      "Yahoo",
+      "Microsoft",
+      "Intel"
+    ],
+    "correct": 0,
+    "hint": "They started it as a research project at Stanford University."
+  },
+  {
+    "id": "computer_gk-107",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What does SSD stand for?",
+    "options": [
+      "Solid State Drive",
+      "Super Speed Disk",
+      "Secure System Device",
+      "Serial Storage Disk"
+    ],
+    "correct": 0,
+    "hint": "It has no moving parts."
+  },
+  {
+    "id": "computer_gk-108",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What is the usual file extension of a modern Microsoft Word document?",
+    "options": [
+      ".docx",
+      ".txt",
+      ".pdf",
+      ".xls"
+    ],
+    "correct": 0,
+    "hint": "The 'x' shows it uses the newer format."
+  },
+  {
+    "id": "computer_gk-109",
+    "category": "computer_gk",
+    "difficulty": "hard",
+    "text": "What does HTTP stand for?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "High Transfer Text Process",
+      "HyperText Transport Program",
+      "Home Text Transfer Protocol"
+    ],
+    "correct": 0,
+    "hint": "It is the protocol used to load web pages."
+  },
+  {
+    "id": "computer_gk-110",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "Which company created the Android operating system before Google bought it?",
+    "options": [
+      "Android Inc.",
+      "Samsung",
+      "Nokia",
+      "Sony"
+    ],
+    "correct": 0,
+    "hint": "Google bought the company in 2005."
+  },
+  {
+    "id": "computer_gk-111",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "Which language is named after the comedy group Monty Python?",
+    "options": [
+      "Python",
+      "Ruby",
+      "Perl",
+      "Swift"
+    ],
+    "correct": 0,
+    "hint": "Its creator, Guido van Rossum, was a fan of the show."
+  },
+  {
+    "id": "computer_gk-112",
+    "category": "computer_gk",
+    "difficulty": "hard",
+    "text": "What does the term 'bug' mean in computer programming?",
+    "options": [
+      "An error in a program",
+      "A virus only",
+      "A hardware upgrade",
+      "A type of monitor"
+    ],
+    "correct": 0,
+    "hint": "Debugging means finding and fixing these errors."
+  },
+  {
+    "id": "computer_gk-113",
+    "category": "computer_gk",
+    "difficulty": "easy",
+    "text": "What does DNS stand for?",
+    "options": [
+      "Domain Name System",
+      "Digital Network Service",
+      "Data Name Server",
+      "Dynamic Network Setting"
+    ],
+    "correct": 0,
+    "hint": "It turns website names into IP addresses."
+  },
+  {
+    "id": "computer_gk-114",
+    "category": "computer_gk",
+    "difficulty": "easy",
+    "text": "What does IP stand for in IP address?",
+    "options": [
+      "Internet Protocol",
+      "Internal Program",
+      "Interface Port",
+      "Internet Process"
+    ],
+    "correct": 0,
+    "hint": "It is the address that identifies a device on a network."
+  },
+  {
+    "id": "computer_gk-115",
+    "category": "computer_gk",
+    "difficulty": "easy",
+    "text": "What does LAN stand for?",
+    "options": [
+      "Local Area Network",
+      "Long Access Node",
+      "Layered Application Network",
+      "Linked Access Network"
+    ],
+    "correct": 0,
+    "hint": "It connects devices in a home, office or school."
+  },
+  {
+    "id": "computer_gk-116",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What does JPEG stand for?",
+    "options": [
+      "Joint Photographic Experts Group",
+      "Java Picture Exchange Graphic",
+      "Joint Pixel Encoding Group",
+      "Java Page Export Graphics"
+    ],
+    "correct": 0,
+    "hint": "It is a common format for photographs."
+  },
+  {
+    "id": "computer_gk-117",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What does GUI stand for?",
+    "options": [
+      "Graphical User Interface",
+      "General Utility Input",
+      "Global Unit Index",
+      "Guided Use Instruction"
+    ],
+    "correct": 0,
+    "hint": "Icons and windows are part of it."
+  },
+  {
+    "id": "computer_gk-118",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What does FTP stand for?",
+    "options": [
+      "File Transfer Protocol",
+      "Fast Text Process",
+      "Full Transfer Program",
+      "File Transmission Port"
+    ],
+    "correct": 0,
+    "hint": "It is used to upload and download files between computers."
+  },
+  {
+    "id": "computer_gk-119",
+    "category": "computer_gk",
+    "difficulty": "hard",
+    "text": "What does IDE stand for in programming?",
+    "options": [
+      "Integrated Development Environment",
+      "Internal Data Engine",
+      "Interactive Design Editor",
+      "Integrated Data Exchange"
+    ],
+    "correct": 0,
+    "hint": "Android Studio is an example."
+  },
+  {
+    "id": "computer_gk-120",
+    "category": "computer_gk",
+    "difficulty": "easy",
+    "text": "Which operating system is developed by Apple for its Mac computers?",
+    "options": [
+      "macOS",
+      "Windows",
+      "Android",
+      "Linux"
+    ],
+    "correct": 0,
+    "hint": "It is the system used on Apple's Mac computers."
+  },
+  {
+    "id": "computer_gk-121",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What does the word 'spam' mean in email?",
+    "options": [
+      "Unwanted bulk messages",
+      "Secret backup files",
+      "Fast delivery",
+      "Encrypted messages"
+    ],
+    "correct": 0,
+    "hint": "Such messages are often sent to many people at once."
+  },
+  {
+    "id": "computer_gk-122",
+    "category": "computer_gk",
+    "difficulty": "medium",
+    "text": "What does VPN stand for?",
+    "options": [
+      "Virtual Private Network",
+      "Visual Print Network",
+      "Verified Public Node",
+      "Virtual Program Node"
+    ],
+    "correct": 0,
+    "hint": "It creates a secure connection over the internet."
+  },
+  {
+    "id": "computer_gk-123",
+    "category": "computer_gk",
+    "difficulty": "hard",
+    "text": "What does BIOS stand for?",
+    "options": [
+      "Basic Input Output System",
+      "Binary Internal Operating Software",
+      "Basic Internet Operating Service",
+      "Boot Input Output Setup"
+    ],
+    "correct": 0,
+    "hint": "It starts the hardware when a computer is switched on."
+  },
+  {
+    "id": "computer_gk-124",
+    "category": "computer_gk",
+    "difficulty": "easy",
+    "text": "Which keyboard shortcut is used to paste on most computers?",
+    "options": [
+      "Ctrl + V",
+      "Ctrl + C",
+      "Ctrl + X",
+      "Ctrl + Z"
+    ],
+    "correct": 0,
+    "hint": "Ctrl + C copies and Ctrl + X cuts."
+  },
+  {
+    "id": "computer_gk-125",
+    "category": "computer_gk",
+    "difficulty": "easy",
+    "text": "What does OS stand for in computing?",
+    "options": [
+      "Operating System",
+      "Online Service",
+      "Output Stream",
+      "Optical Storage"
+    ],
+    "correct": 0,
+    "hint": "Windows, Android and iOS are examples."
+  }
+]

@@ -199,37 +199,47 @@ private fun modeLabel(m: Mode): Int = when (m) {
 }
 
 private fun categoryLabel(id: String): Int = when (id) {
-    "indian_history" -> R.string.cat_indian_history
-    "world_history" -> R.string.cat_world_history
-    "indian_geography" -> R.string.cat_indian_geography
-    "world_geography" -> R.string.cat_world_geography
-    "indian_polity" -> R.string.cat_indian_polity
-    "economy" -> R.string.cat_economy
+    "indian_gk" -> R.string.cat_indian_gk
+    "odisha_gk" -> R.string.cat_odisha_gk
+    "world_gk" -> R.string.cat_world_gk
     "science" -> R.string.cat_science
-    "physics_chemistry" -> R.string.cat_physics_chemistry
-    "biology_health" -> R.string.cat_biology_health
-    "space" -> R.string.cat_space
-    "computers_tech" -> R.string.cat_computers_tech
+    "history" -> R.string.cat_history
+    "geography" -> R.string.cat_geography
+    "indian_constitution" -> R.string.cat_indian_constitution
     "sports" -> R.string.cat_sports
-    "literature" -> R.string.cat_literature
-    "art_culture" -> R.string.cat_art_culture
-    "awards" -> R.string.cat_awards
-    "famous_firsts" -> R.string.cat_famous_firsts
+    "technology" -> R.string.cat_technology
+    "space_universe" -> R.string.cat_space_universe
+    "animals_nature" -> R.string.cat_animals_nature
+    "computer_gk" -> R.string.cat_computer_gk
+    "mathematics" -> R.string.cat_mathematics
+    "current_affairs" -> R.string.cat_current_affairs
+    "famous_personalities" -> R.string.cat_famous_personalities
+    "gk_kids" -> R.string.cat_gk_kids
     else -> R.string.app_name
+}
+
+/** Locale used for read-aloud, so the voice matches the chosen language. */
+private fun speechLocale(lang: String): Locale = when (lang) {
+    "hi" -> Locale("hi", "IN")
+    "or" -> Locale("or", "IN")
+    "bn" -> Locale("bn", "IN")
+    "te" -> Locale("te", "IN")
+    "ta" -> Locale("ta", "IN")
+    else -> Locale.ENGLISH
 }
 
 @Composable
 fun App() {
     val context = LocalContext.current
     val prefs = remember { Prefs(context) }
-    val bank = remember { QuestionBank.load(context) }
+    val lang = prefs.language ?: "en"
+    val bank = remember(lang) { QuestionBank.load(context, lang) }
     var themeChoice by remember { mutableIntStateOf(prefs.theme) }
     var soundOn by remember { mutableStateOf(prefs.sound) }
     var snap by remember { mutableStateOf(Snap.of(prefs)) }
     var screen by remember {
         mutableStateOf<Screen>(if (prefs.language == null) Screen.Language else Screen.Home)
     }
-    val lang = prefs.language ?: "en"
     val dark = when (themeChoice) {
         1 -> false
         2 -> true
@@ -591,7 +601,7 @@ private fun QuizScreen(
                     append(q.text)
                     q.options.forEachIndexed { i, o -> append(". ${'A' + i}, $o") }
                 }
-                ttsCode = speaker.speak(text, Locale.ENGLISH)
+                ttsCode = speaker.speak(text, speechLocale(lang))
             },
             modifier = Modifier.fillMaxWidth()
         ) { Text(stringResource(R.string.read_aloud)) }

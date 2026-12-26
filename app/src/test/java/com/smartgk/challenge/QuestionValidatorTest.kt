@@ -17,17 +17,22 @@ class QuestionValidatorTest {
         return f
     }
 
-    private fun loadAll(): List<Pair<String, Any>> {
-        val files = listOf("en_part1.json", "en_part2.json")
-        return files.flatMap { name ->
+    private fun englishFileNames(): List<String> =
+        File("src/main/assets/questions").listFiles()!!
+            .map { it.name }
+            .filter { it.startsWith("en_") && it.endsWith(".json") }
+            .sorted()
+
+    private fun loadAll(): List<Pair<String, Any>> =
+        englishFileNames().flatMap { name ->
             val arr = JSONArray(assetFile(name).readText(Charsets.UTF_8))
             (0 until arr.length()).map { name to arr.get(it) }
         }
-    }
 
     @Test
     fun eachFileIsValid() {
-        for (name in listOf("en_part1.json", "en_part2.json")) {
+        assertTrue("No English files found", englishFileNames().isNotEmpty())
+        for (name in englishFileNames()) {
             val problems = QuestionValidator.validate(assetFile(name).readText(Charsets.UTF_8), name)
             assertEquals("Problems in $name: $problems", emptyList<String>(), problems)
         }

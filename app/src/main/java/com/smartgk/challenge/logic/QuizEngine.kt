@@ -49,6 +49,7 @@ class QuizEngine(
         private set
 
     private val guard = AnswerGuard()
+    private val correctPerCategory = HashMap<String, Int>()
     private var hiddenForCurrent: Set<Int> = emptySet()
     private var hintOpenForCurrent = false
     private var fiftyUsed = false
@@ -72,7 +73,12 @@ class QuizEngine(
         val q = current ?: return AnswerResult.Ignored
         if (!guard.tryLock()) return AnswerResult.Ignored
         val ok = choice != null && choice == q.correctIndex
-        if (ok) correct++ else wrong++
+        if (ok) {
+            correct++
+            correctPerCategory[q.category] = (correctPerCategory[q.category] ?: 0) + 1
+        } else {
+            wrong++
+        }
         val result = AnswerResult.Recorded(correct = ok, timedOut = choice == null, correctIndex = q.correctIndex)
         lastResult = result
         return result
@@ -125,12 +131,16 @@ class QuizEngine(
         lastResult = null
     }
 
+    /** Correct answers so far, per category id. */
+    val correctByCategory: Map<String, Int> get() = correctPerCategory.toMap()
+
     fun summary(mode: Mode, category: String?): QuizSummary = QuizSummary(
         mode = mode,
         category = category,
         correct = correct,
         wrong = wrong,
         skipped = skipped,
-        total = total
+        total = total,
+        categoryCorrect = correctByCategory
     )
 }
