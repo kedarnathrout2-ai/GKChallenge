@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mission_title">ଦୈନିକ ମିଶନ୍</string>
+    <string name="mission_play">ଆଜି ୧ଟି କୁଇଜ୍ ସମାପ୍ତ କରନ୍ତୁ</string>
+    <string name="mission_correct">ଆଜି ୧୦ଟି ଠିକ୍ ଉତ୍ତର ଦିଅନ୍ତୁ</string>
+    <string name="mission_perfect">ଆଜି ଗୋଟିଏ ପରଫେକ୍ଟ କୁଇଜ୍ ଖେଳନ୍ତୁ</string>
+    <string name="mission_play_week">ଏ ସପ୍ତାହରେ ୫ଟି କୁଇଜ୍ ସମାପ୍ତ କରନ୍ତୁ</string>
+    <string name="mission_correct_week">ଏ ସପ୍ତାହରେ ୫୦ଟି ଠିକ୍ ଉତ୍ତର ଦିଅନ୍ତୁ</string>
+    <string name="mission_progress">%1$d / %2$d</string>
+    <string name="mission_reward">+%1$d ମୁଦ୍ରା</string>
+    <string name="mission_done">ସମ୍ପୂର୍ଣ୍ଣ</string>
+    <string name="mission_note">ଏହି ଫୋନ୍‌ରେ ମିଶନ୍ କେବଳ ଆପଣଙ୍କ ପ୍ରକୃତ କୁଇଜ୍ ଗଣେ। ମୁଦ୍ରା ଭର୍ଚୁଆଲ୍।</string>
+    <string name="calendar_title">ମୋ କ୍ୟାଲେଣ୍ଡର୍</string>
+    <string name="calendar_prev">ଆଗର</string>
+    <string name="calendar_next">ପରବର୍ତ୍ତୀ</string>
+    <string name="calendar_count">ଏ ମାସରେ ଆପଣ ଖେଳିଥିବା ଦିନ: %1$d</string>
+    <string name="calendar_note">ଅତି କମରେ ଗୋଟିଏ କୁଇଜ୍ ସମାପ୍ତ କଲେ ସେ ଦିନର ରଙ୍ଗ ବଦଳେ।</string>
+    <string name="dash_calendar_sub">ଆପଣ ଖେଳିଥିବା ଦିନଗୁଡ଼ିକ ଦେଖନ୍ତୁ</string>
+    <string name="setting_colour">ରଙ୍ଗ ଥିମ୍</string>
+    <string name="colour_blue">ଇଲେକ୍ଟ୍ରିକ୍ ନୀଳ</string>
+    <string name="colour_gold">ରଏଲ୍ ସୁନା</string>
+    <string name="colour_emerald">ମରକତ</string>
+    <string name="colour_rose">ଗୋଲାପୀ</string>
+    <string name="colour_in_use">ବ୍ୟବହାରରେ ଅଛି</string>
+    <string name="colour_use">ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="colour_buy">%1$d ମୁଦ୍ରାରେ କିଣନ୍ତୁ</string>
+    <string name="colour_need">%1$d ମୁଦ୍ରା ଦରକାର</string>
+    <string name="colour_note">ଥିମ୍ ପାଇଁ କେବଳ ଭର୍ଚୁଆଲ୍ ମୁଦ୍ରା ଲାଗେ।</string>
+</resources>

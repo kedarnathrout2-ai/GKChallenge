@@ -98,6 +98,32 @@ object Missions {
 /** Mission counters: quizzes finished, correct answers and perfect quizzes in the period. */
 data class MissionCounts(val quizzes: Int = 0, val correct: Int = 0, val perfects: Int = 0)
 
+/** Counters added by one finished quiz. */
+fun resultCounts(correct: Int, total: Int): MissionCounts = MissionCounts(
+    quizzes = 1,
+    correct = correct,
+    perfects = if (total > 0 && correct == total) 1 else 0
+)
+
+/** Which missions are done but not paid yet, and the coins to pay for them. */
+object MissionPayout {
+    data class Claim(val keys: Set<String>, val coins: Int)
+
+    fun claim(today: LocalDate, day: MissionCounts, week: MissionCounts, paid: Set<String>): Claim {
+        val keys = LinkedHashSet<String>()
+        var coins = 0
+        val checks = Missions.daily.map { it to day } + Missions.weekly.map { it to week }
+        for ((m, counts) in checks) {
+            if (!Missions.isDone(m, counts)) continue
+            val key = Missions.paidKey(m, today)
+            if (key in paid) continue
+            keys.add(key)
+            coins += m.rewardCoins
+        }
+        return Claim(keys, coins)
+    }
+}
+
 /** Spin the wheel once a day for virtual coins. */
 object SpinWheel {
     val segments: List<Int> = listOf(0, 5, 10, 15, 20, 25, 50, 100)

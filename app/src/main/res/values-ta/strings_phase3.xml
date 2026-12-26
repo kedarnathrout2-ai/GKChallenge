@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mission_title">தினசரி பணிகள்</string>
+    <string name="mission_play">இன்று 1 வினாடி வினா முடியுங்கள்</string>
+    <string name="mission_correct">இன்று 10 சரியான விடைகள் பெறுங்கள்</string>
+    <string name="mission_perfect">இன்று ஒரு முழுமையான வினாடி வினா விளையாடுங்கள்</string>
+    <string name="mission_play_week">இந்த வாரம் 5 வினாடி வினாக்கள் முடியுங்கள்</string>
+    <string name="mission_correct_week">இந்த வாரம் 50 சரியான விடைகள் பெறுங்கள்</string>
+    <string name="mission_progress">%1$d / %2$d</string>
+    <string name="mission_reward">+%1$d நாணயங்கள்</string>
+    <string name="mission_done">முடிந்தது</string>
+    <string name="mission_note">பணிகள் இந்தத் தொலைபேசியில் உங்கள் உண்மையான வினாடி வினாக்களை மட்டுமே எண்ணும். நாணயங்கள் மெய்நிகர்.</string>
+    <string name="calendar_title">என் நாட்காட்டி</string>
+    <string name="calendar_prev">முந்தைய</string>
+    <string name="calendar_next">அடுத்த</string>
+    <string name="calendar_count">இந்த மாதம் நீங்கள் விளையாடிய நாட்கள்: %1$d</string>
+    <string name="calendar_note">குறைந்தது ஒரு வினாடி வினா முடித்தால் அந்த நாளின் நிறம் மாறும்.</string>
+    <string name="dash_calendar_sub">நீங்கள் விளையாடிய நாட்களைப் பாருங்கள்</string>
+    <string name="setting_colour">வண்ணத் தீம்</string>
+    <string name="colour_blue">மின் நீலம்</string>
+    <string name="colour_gold">ராயல் தங்கம்</string>
+    <string name="colour_emerald">மரகதம்</string>
+    <string name="colour_rose">ரோஜா</string>
+    <string name="colour_in_use">பயன்பாட்டில் உள்ளது</string>
+    <string name="colour_use">பயன்படுத்து</string>
+    <string name="colour_buy">%1$d நாணயங்களுக்கு வாங்கு</string>
+    <string name="colour_need">%1$d நாணயங்கள் தேவை</string>
+    <string name="colour_note">தீம்களுக்கு மெய்நிகர் நாணயங்கள் மட்டுமே செலவாகும்.</string>
+</resources>

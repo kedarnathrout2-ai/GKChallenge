@@ -7,7 +7,9 @@ import com.smartgk.challenge.logic.DailySurprise
 import com.smartgk.challenge.logic.Mission
 import com.smartgk.challenge.logic.MissionCounts
 import com.smartgk.challenge.logic.MissionKind
+import com.smartgk.challenge.logic.MissionPayout
 import com.smartgk.challenge.logic.Missions
+import com.smartgk.challenge.logic.resultCounts
 import com.smartgk.challenge.logic.Question
 import com.smartgk.challenge.logic.QuizCalendar
 import com.smartgk.challenge.logic.SpinWheel
@@ -224,5 +226,47 @@ class FeaturesTest {
         val a = Missions.paidKey(m, LocalDate.of(2026, 8, 1))
         val b = Missions.paidKey(m, LocalDate.of(2026, 8, 2))
         assertFalse(a == b)
+    }
+
+    @Test
+    fun resultCountsMarksPerfectOnlyWhenAllRight() {
+        assertEquals(MissionCounts(1, 10, 1), resultCounts(10, 10))
+        assertEquals(MissionCounts(1, 7, 0), resultCounts(7, 10))
+        assertEquals(MissionCounts(1, 0, 0), resultCounts(0, 0))
+    }
+
+    @Test
+    fun missionPayoutPaysEachDoneMissionOnce() {
+        val today = LocalDate.of(2026, 8, 1)
+        val day = MissionCounts(quizzes = 1, correct = 10, perfects = 1)
+        val week = MissionCounts(quizzes = 1, correct = 10, perfects = 1)
+        val first = MissionPayout.claim(today, day, week, emptySet())
+        // Daily: play 10 + correct 15 + perfect 20. Weekly: none done yet.
+        assertEquals(45, first.coins)
+        assertEquals(3, first.keys.size)
+        // Paying again with the same keys gives nothing.
+        val second = MissionPayout.claim(today, day, week, first.keys)
+        assertEquals(0, second.coins)
+    }
+
+    @Test
+    fun missionPayoutWeeklyRewardsAndNewDayCountsAgain() {
+        val monday = LocalDate.of(2026, 8, 3)
+        val week = MissionCounts(quizzes = 5, correct = 50, perfects = 0)
+        val claim = MissionPayout.claim(monday, MissionCounts(), week, emptySet())
+        // Weekly: play 50 + correct 80.
+        assertEquals(130, claim.coins)
+        // Yesterday's paid keys do not block today's daily missions.
+        val yesterday = LocalDate.of(2026, 8, 2)
+        val paidYesterday = MissionPayout.claim(yesterday, MissionCounts(1, 10, 1), MissionCounts(), emptySet()).keys
+        val todayClaim = MissionPayout.claim(monday, MissionCounts(1, 10, 1), MissionCounts(), paidYesterday)
+        assertEquals(45, todayClaim.coins)
+    }
+
+    @Test
+    fun missionPayoutNothingWhenNothingDone() {
+        val claim = MissionPayout.claim(LocalDate.of(2026, 8, 1), MissionCounts(), MissionCounts(), emptySet())
+        assertEquals(0, claim.coins)
+        assertTrue(claim.keys.isEmpty())
     }
 }

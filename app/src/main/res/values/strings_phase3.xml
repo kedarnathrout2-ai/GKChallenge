@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mission_title">Daily missions</string>
+    <string name="mission_play">Finish 1 quiz today</string>
+    <string name="mission_correct">Get 10 right answers today</string>
+    <string name="mission_perfect">Get a perfect quiz today</string>
+    <string name="mission_play_week">Finish 5 quizzes this week</string>
+    <string name="mission_correct_week">Get 50 right answers this week</string>
+    <string name="mission_progress">%1$d / %2$d</string>
+    <string name="mission_reward">+%1$d coins</string>
+    <string name="mission_done">Done</string>
+    <string name="mission_note">Missions count only your real quizzes on this phone. Coins are virtual.</string>
+    <string name="calendar_title">My calendar</string>
+    <string name="calendar_prev">Previous</string>
+    <string name="calendar_next">Next</string>
+    <string name="calendar_count">Days you played this month: %1$d</string>
+    <string name="calendar_note">A day turns colour when you finish at least one quiz.</string>
+    <string name="dash_calendar_sub">See the days you played</string>
+    <string name="setting_colour">Colour theme</string>
+    <string name="colour_blue">Electric blue</string>
+    <string name="colour_gold">Royal gold</string>
+    <string name="colour_emerald">Emerald</string>
+    <string name="colour_rose">Rose</string>
+    <string name="colour_in_use">In use</string>
+    <string name="colour_use">Use</string>
+    <string name="colour_buy">Buy for %1$d coins</string>
+    <string name="colour_need">Need %1$d coins</string>
+    <string name="colour_note">Themes cost virtual coins only.</string>
+</resources>

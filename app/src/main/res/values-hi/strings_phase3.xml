@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mission_title">रोज़ के मिशन</string>
+    <string name="mission_play">आज 1 क्विज़ पूरी करें</string>
+    <string name="mission_correct">आज 10 सही जवाब दें</string>
+    <string name="mission_perfect">आज एक परफेक्ट क्विज़ खेलें</string>
+    <string name="mission_play_week">इस हफ़्ते 5 क्विज़ पूरी करें</string>
+    <string name="mission_correct_week">इस हफ़्ते 50 सही जवाब दें</string>
+    <string name="mission_progress">%1$d / %2$d</string>
+    <string name="mission_reward">+%1$d सिक्के</string>
+    <string name="mission_done">पूरा हुआ</string>
+    <string name="mission_note">मिशन केवल इस फ़ोन पर आपकी असली क्विज़ गिनते हैं। सिक्के वर्चुअल हैं।</string>
+    <string name="calendar_title">मेरा कैलेंडर</string>
+    <string name="calendar_prev">पिछला</string>
+    <string name="calendar_next">अगला</string>
+    <string name="calendar_count">इस महीने आपने खेले दिन: %1$d</string>
+    <string name="calendar_note">जिस दिन आप कम से कम एक क्विज़ पूरी करते हैं, उसका रंग बदल जाता है।</string>
+    <string name="dash_calendar_sub">वे दिन देखें जब आप खेले</string>
+    <string name="setting_colour">रंग थीम</string>
+    <string name="colour_blue">इलेक्ट्रिक ब्लू</string>
+    <string name="colour_gold">रॉयल गोल्ड</string>
+    <string name="colour_emerald">एमराल्ड</string>
+    <string name="colour_rose">गुलाबी</string>
+    <string name="colour_in_use">इस्तेमाल में</string>
+    <string name="colour_use">उपयोग करें</string>
+    <string name="colour_buy">%1$d सिक्कों में खरीदें</string>
+    <string name="colour_need">%1$d सिक्के चाहिए</string>
+    <string name="colour_note">थीम केवल वर्चुअल सिक्कों से मिलती हैं।</string>
+</resources>

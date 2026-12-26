@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mission_title">দৈনিক মিশন</string>
+    <string name="mission_play">আজ ১টি কুইজ শেষ করুন</string>
+    <string name="mission_correct">আজ ১০টি সঠিক উত্তর দিন</string>
+    <string name="mission_perfect">আজ একটি নিখুঁত কুইজ খেলুন</string>
+    <string name="mission_play_week">এই সপ্তাহে ৫টি কুইজ শেষ করুন</string>
+    <string name="mission_correct_week">এই সপ্তাহে ৫০টি সঠিক উত্তর দিন</string>
+    <string name="mission_progress">%1$d / %2$d</string>
+    <string name="mission_reward">+%1$d কয়েন</string>
+    <string name="mission_done">সম্পন্ন</string>
+    <string name="mission_note">মিশন শুধু এই ফোনে আপনার আসল কুইজ গোনে। কয়েন ভার্চুয়াল।</string>
+    <string name="calendar_title">আমার ক্যালেন্ডার</string>
+    <string name="calendar_prev">আগের</string>
+    <string name="calendar_next">পরের</string>
+    <string name="calendar_count">এই মাসে আপনি খেলেছেন: %1$d দিন</string>
+    <string name="calendar_note">অন্তত একটি কুইজ শেষ করলে দিনটির রঙ বদলে যায়।</string>
+    <string name="dash_calendar_sub">যেদিন খেলেছেন সেই দিনগুলো দেখুন</string>
+    <string name="setting_colour">রঙের থিম</string>
+    <string name="colour_blue">ইলেকট্রিক ব্লু</string>
+    <string name="colour_gold">রয়্যাল গোল্ড</string>
+    <string name="colour_emerald">পান্না সবুজ</string>
+    <string name="colour_rose">গোলাপি</string>
+    <string name="colour_in_use">ব্যবহৃত হচ্ছে</string>
+    <string name="colour_use">ব্যবহার করুন</string>
+    <string name="colour_buy">%1$d কয়েনে কিনুন</string>
+    <string name="colour_need">%1$d কয়েন লাগবে</string>
+    <string name="colour_note">থিমের জন্য শুধু ভার্চুয়াল কয়েন লাগে।</string>
+</resources>

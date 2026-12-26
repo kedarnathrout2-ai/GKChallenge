@@ -77,16 +77,29 @@ import com.smartgk.challenge.logic.PlayLevel
 import com.smartgk.challenge.logic.Question
 import com.smartgk.challenge.logic.QuizEngine
 import com.smartgk.challenge.logic.QuizSummary
+import com.smartgk.challenge.logic.Mission
+import com.smartgk.challenge.logic.MissionPayout
+import com.smartgk.challenge.logic.Missions
+import com.smartgk.challenge.logic.QuizCalendar
 import com.smartgk.challenge.logic.Rewards
 import com.smartgk.challenge.logic.Scoring
+import com.smartgk.challenge.logic.Themes
 import com.smartgk.challenge.logic.Trophies
 import com.smartgk.challenge.logic.Trophy
 import com.smartgk.challenge.logic.TrophyClaim
 import com.smartgk.challenge.logic.TrophyStats
+import com.smartgk.challenge.logic.resultCounts
 import kotlinx.coroutines.delay
 import kotlin.math.sin
+import java.time.DayOfWeek
 import java.time.LocalDate
+import java.time.YearMonth
+import java.time.format.DateTimeFormatter
+import java.time.format.TextStyle
 import java.util.Locale
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
 
 private val GreenColor = Color(0xFF2E7D32)
 private val RedColor = Color(0xFFC62828)
@@ -115,6 +128,7 @@ private sealed class Screen {
     data object Battle : Screen()
     data object Spin : Screen()
     data object Surprise : Screen()
+    data object Calendar : Screen()
     data object Leaderboard : Screen()
     data object Progress : Screen()
     data object Settings : Screen()
@@ -188,6 +202,12 @@ private fun finishQuiz(prefs: Prefs, s: QuizSummary): Rewards {
     prefs.correctTotal = prefs.correctTotal + s.correct
     if (s.total > 0 && s.correct == s.total) prefs.perfects = prefs.perfects + 1
 
+    prefs.playedDates = prefs.playedDates + today.toString()
+    val one = resultCounts(s.correct, s.total)
+    prefs.addDayCounts(Missions.dayKey(today), one)
+    prefs.addWeekCounts(Missions.weekKey(today), one)
+    payMissions(prefs, today)
+
     val paid = payTrophies(prefs)
     return Rewards(
         xp = xp,
@@ -240,6 +260,30 @@ private fun claimBonus(prefs: Prefs): Boolean {
     prefs.lastBonus = today.toString()
     payTrophies(prefs)
     return true
+}
+
+/** Pays every mission that is done today or this week and not paid yet, once each. */
+internal fun payMissions(p: Prefs, today: LocalDate): Int {
+    val claim = MissionPayout.claim(
+        today,
+        p.dayCounts(Missions.dayKey(today)),
+        p.weekCounts(Missions.weekKey(today)),
+        p.missionsPaid
+    )
+    if (claim.keys.isEmpty()) return 0
+    p.missionsPaid = p.missionsPaid + claim.keys
+    p.addCoins(claim.coins)
+    return claim.coins
+}
+
+/** Light and dark primary colours for each accent theme. Blue is the default. */
+private data class AccentPalette(val dark: Color, val light: Color)
+
+private fun paletteFor(id: String): AccentPalette = when (id) {
+    "gold" -> AccentPalette(Color(0xFFFFC107), Color(0xFF8D6100))
+    "emerald" -> AccentPalette(Color(0xFF4DB6AC), Color(0xFF00695C))
+    "rose" -> AccentPalette(Color(0xFFF06292), Color(0xFFAD1457))
+    else -> AccentPalette(Color(0xFF64B5F6), Color(0xFF1565C0))
 }
 
 /** Where the app starts: the opening steps on first launch, the dashboard after that. */
@@ -327,6 +371,7 @@ fun App() {
     var themeChoice by remember { mutableIntStateOf(prefs.theme) }
     var soundOn by remember { mutableStateOf(prefs.sound) }
     var autoNextOn by remember { mutableStateOf(prefs.autoNext) }
+    var accentId by remember { mutableStateOf(prefs.accent) }
     var snap by remember { mutableStateOf(Snap.of(prefs)) }
     LaunchedEffect(Unit) {
         if (prefs.reminderOn) Reminders.schedule(context, prefs)
@@ -357,7 +402,9 @@ fun App() {
         screen = Screen.Quiz(mode, category, questions)
     }
 
-    MaterialTheme(colorScheme = if (dark) darkColorScheme() else lightColorScheme()) {
+    val palette = paletteFor(accentId)
+    val scheme = if (dark) darkColorScheme(primary = palette.dark) else lightColorScheme(primary = palette.light)
+    MaterialTheme(colorScheme = scheme) {
         Surface(modifier = Modifier.fillMaxSize()) {
             BackHandler(enabled = screen !is Screen.Home && !screen.isOpening()) {
                 screen = Screen.Home
@@ -431,6 +478,7 @@ fun App() {
                     },
                     onNav = { Sound.tap(soundOn); screen = it }
                 )
+                Screen.Calendar -> CalendarScreen(prefs, lang) { screen = Screen.Home }
                 Screen.Leaderboard -> LeaderboardScreen(prefs) { screen = Screen.Home }
                 Screen.Progress -> ProgressScreen(snap) { screen = Screen.Home }
                 Screen.Trophies -> TrophiesScreen(prefs) {
@@ -459,11 +507,20 @@ fun App() {
                         prefs.autoNext = it
                     },
                     prefs = prefs,
+                    accentId = accentId,
+                    onAccent = { id ->
+                        accentId = id
+                        prefs.accent = id
+                    },
                     onReset = {
                         prefs.resetProgress()
+                        accentId = prefs.accent
                         snap = Snap.of(prefs)
                     },
-                    onBack = { screen = Screen.Home }
+                    onBack = {
+                        snap = Snap.of(prefs)
+                        screen = Screen.Home
+                    }
                 )
                 is Screen.Topics -> TopicsScreen(
                     mode = s.mode,
@@ -646,6 +703,13 @@ private fun HomeScreen(
                 Text(stringResource(R.string.dash_spin_sub))
             }
         }
+        MissionsCard(prefs)
+        Card(onClick = { onNav(Screen.Calendar) }, modifier = Modifier.fillMaxWidth()) {
+            Column(modifier = Modifier.padding(16.dp)) {
+                Text(stringResource(R.string.calendar_title), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                Text(stringResource(R.string.dash_calendar_sub))
+            }
+        }
         Text(stringResource(R.string.dash_more_modes), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
         Mode.entries.filter { it != Mode.DAILY && it != Mode.SPEED && it != Mode.ENDLESS }.forEach { m ->
             Button(onClick = { onMode(m) }, modifier = Modifier.fillMaxWidth()) {
@@ -656,6 +720,131 @@ private fun HomeScreen(
         OutlinedButton(onClick = { onNav(Screen.Settings) }, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(R.string.nav_settings))
         }
+    }
+}
+
+@Composable
+private fun MissionsCard(prefs: Prefs) {
+    val today = LocalDate.now()
+    val day = prefs.dayCounts(Missions.dayKey(today))
+    val week = prefs.weekCounts(Missions.weekKey(today))
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(stringResource(R.string.mission_title), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+            Missions.daily.forEach { MissionRow(it, Missions.progress(it, day)) }
+            Missions.weekly.forEach { MissionRow(it, Missions.progress(it, week)) }
+            Text(stringResource(R.string.mission_note), style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
+@Composable
+private fun MissionRow(m: Mission, progress: Int) {
+    val done = progress >= m.target
+    Column(modifier = Modifier.fillMaxWidth()) {
+        Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Text(stringResource(missionLabel(m.id)), modifier = Modifier.weight(1f))
+            Text(
+                if (done) stringResource(R.string.mission_done)
+                else stringResource(R.string.mission_progress, progress, m.target),
+                fontWeight = FontWeight.Bold
+            )
+        }
+        LinearProgressIndicator(
+            progress = { progress / m.target.toFloat() },
+            modifier = Modifier.fillMaxWidth()
+        )
+        Text(stringResource(R.string.mission_reward, m.rewardCoins), style = MaterialTheme.typography.bodySmall)
+    }
+}
+
+private fun missionLabel(id: String): Int = when (id) {
+    "daily_play" -> R.string.mission_play
+    "daily_correct" -> R.string.mission_correct
+    "daily_perfect" -> R.string.mission_perfect
+    "weekly_play" -> R.string.mission_play_week
+    else -> R.string.mission_correct_week
+}
+
+private fun colourLabel(id: String): Int = when (id) {
+    "gold" -> R.string.colour_gold
+    "emerald" -> R.string.colour_emerald
+    "rose" -> R.string.colour_rose
+    else -> R.string.colour_blue
+}
+
+@Composable
+private fun CalendarScreen(prefs: Prefs, lang: String, onBack: () -> Unit) {
+    val locale = Locale.forLanguageTag(lang)
+    val thisMonth = YearMonth.now()
+    val today = LocalDate.now()
+    var month by remember { mutableStateOf(thisMonth) }
+    val played = prefs.playedDates
+    val monthTitle = month.format(DateTimeFormatter.ofPattern("LLLL yyyy", locale))
+    val cells = QuizCalendar.monthCells(month)
+    val padded = cells + List((7 - cells.size % 7) % 7) { null }
+    Page {
+        BackRow(stringResource(R.string.calendar_title), onBack)
+        Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            OutlinedButton(onClick = { month = month.minusMonths(1) }) {
+                Text(stringResource(R.string.calendar_prev))
+            }
+            Text(
+                monthTitle,
+                modifier = Modifier.weight(1f),
+                textAlign = TextAlign.Center,
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold
+            )
+            OutlinedButton(onClick = { month = month.plusMonths(1) }, enabled = month < thisMonth) {
+                Text(stringResource(R.string.calendar_next))
+            }
+        }
+        Text(
+            stringResource(R.string.calendar_count, QuizCalendar.playedInMonth(played, month)),
+            style = MaterialTheme.typography.bodyMedium
+        )
+        Row(modifier = Modifier.fillMaxWidth()) {
+            listOf(
+                DayOfWeek.MONDAY, DayOfWeek.TUESDAY, DayOfWeek.WEDNESDAY, DayOfWeek.THURSDAY,
+                DayOfWeek.FRIDAY, DayOfWeek.SATURDAY, DayOfWeek.SUNDAY
+            ).forEach { d ->
+                Text(
+                    d.getDisplayName(TextStyle.SHORT, locale),
+                    modifier = Modifier.weight(1f),
+                    textAlign = TextAlign.Center,
+                    style = MaterialTheme.typography.bodySmall
+                )
+            }
+        }
+        padded.chunked(7).forEach { week ->
+            Row(modifier = Modifier.fillMaxWidth()) {
+                week.forEach { cell ->
+                    Box(
+                        modifier = Modifier.weight(1f).aspectRatio(1f).padding(3.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        if (cell != null) {
+                            val isPlayed = cell.toString() in played
+                            val isToday = cell == today
+                            val bg = if (isPlayed) MaterialTheme.colorScheme.primary else Color.Transparent
+                            val fg = if (isPlayed) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface
+                            Box(
+                                modifier = Modifier.fillMaxSize().background(bg, CircleShape),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Text(
+                                    cell.dayOfMonth.toString(),
+                                    color = fg,
+                                    fontWeight = if (isToday) FontWeight.Bold else FontWeight.Normal
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        Text(stringResource(R.string.calendar_note), style = MaterialTheme.typography.bodySmall)
     }
 }
 
@@ -1072,6 +1261,8 @@ private fun SettingsScreen(
     autoNext: Boolean,
     onAutoNext: (Boolean) -> Unit,
     prefs: Prefs,
+    accentId: String,
+    onAccent: (String) -> Unit,
     onReset: () -> Unit,
     onBack: () -> Unit
 ) {
@@ -1106,6 +1297,37 @@ private fun SettingsScreen(
                 }
             }
         }
+
+        Text(stringResource(R.string.setting_colour), style = MaterialTheme.typography.titleMedium)
+        val owned = prefs.themesOwned
+        Themes.all.forEach { theme ->
+            val inUse = theme.id == Themes.find(accentId).id
+            val isOwned = Themes.isOwned(theme, owned)
+            Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Box(modifier = Modifier.size(22.dp).background(paletteFor(theme.id).light, CircleShape))
+                Spacer(modifier = Modifier.width(10.dp))
+                Text(stringResource(colourLabel(theme.id)), modifier = Modifier.weight(1f))
+                when {
+                    inUse -> Button(onClick = {}, enabled = false) {
+                        Text(stringResource(R.string.colour_in_use))
+                    }
+                    isOwned -> OutlinedButton(onClick = { onAccent(theme.id) }) {
+                        Text(stringResource(R.string.colour_use))
+                    }
+                    Themes.canBuy(theme, owned, prefs.coins) -> Button(onClick = {
+                        prefs.coins = prefs.coins - theme.price
+                        prefs.themesOwned = prefs.themesOwned + theme.id
+                        onAccent(theme.id)
+                    }) {
+                        Text(stringResource(R.string.colour_buy, theme.price))
+                    }
+                    else -> OutlinedButton(onClick = {}, enabled = false) {
+                        Text(stringResource(R.string.colour_need, theme.price))
+                    }
+                }
+            }
+        }
+        Text(stringResource(R.string.colour_note), style = MaterialTheme.typography.bodySmall)
 
         Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Text(stringResource(R.string.setting_sound), modifier = Modifier.weight(1f))
