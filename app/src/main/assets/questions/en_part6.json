@@ -414,7 +414,7 @@
       "Silica glass",
       "Copper",
       "Aluminium",
-      "Plastic only"
+      "Plastic"
     ],
     "correct": 0,
     "hint": "It carries light signals over long distances."
@@ -484,7 +484,7 @@
       "UPI",
       "RTGS",
       "NEFT",
-      "IMPS only"
+      "IMPS"
     ],
     "correct": 0,
     "hint": "It is run by the National Payments Corporation of India."
@@ -512,7 +512,7 @@
       "Carbon dioxide",
       "Oxygen",
       "Hydrogen",
-      "Nitrogen only"
+      "Nitrogen"
     ],
     "correct": 0,
     "hint": "It is heavier than air and smothers flames."
@@ -949,7 +949,7 @@
       "35"
     ],
     "correct": 0,
-    "hint": "Ten percent of 200 is 20, and a half of that is 10."
+    "hint": "Find 10 percent of 200, then add half of that amount."
   },
   {
     "id": "mathematics-119",
@@ -1263,15 +1263,15 @@
     "id": "gk_kids-116",
     "category": "gk_kids",
     "difficulty": "easy",
-    "text": "Which festival is known as the festival of lights in India?",
+    "text": "Kites fill the sky at this January festival in Gujarat, also called Uttarayan.",
     "options": [
-      "Diwali",
+      "Makar Sankranti",
       "Holi",
-      "Onam",
-      "Pongal"
+      "Diwali",
+      "Onam"
     ],
     "correct": 0,
-    "hint": "People light diyas and burst crackers on this day."
+    "hint": "It marks the sun's journey to the north."
   },
   {
     "id": "gk_kids-117",
@@ -1351,8 +1351,8 @@
     "options": [
       "Monsoon",
       "Winter",
-      "Spring only",
-      "Autumn only"
+      "Spring",
+      "Autumn"
     ],
     "correct": 0,
     "hint": "Rain falls heavily in this season."

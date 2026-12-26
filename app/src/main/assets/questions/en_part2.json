@@ -1,7 +1,7 @@
 [
   {
     "id": "biology_health-01",
-    "category":"science",
+    "category": "science",
     "difficulty": "easy",
     "text": "Which organ pumps blood through the body?",
     "options": [
@@ -14,22 +14,8 @@
     "hint": "It beats about 70 times a minute at rest."
   },
   {
-    "id": "biology_health-02",
-    "category":"science",
-    "difficulty": "easy",
-    "text": "Which vitamin is made in the skin when it is exposed to sunlight?",
-    "options": [
-      "Vitamin A",
-      "Vitamin C",
-      "Vitamin D",
-      "Vitamin K"
-    ],
-    "correct": 2,
-    "hint": "It is often called the sunshine vitamin."
-  },
-  {
     "id": "biology_health-03",
-    "category":"science",
+    "category": "science",
     "difficulty": "easy",
     "text": "How many chambers does a healthy human heart have?",
     "options": [
@@ -43,7 +29,7 @@
   },
   {
     "id": "biology_health-04",
-    "category":"science",
+    "category": "science",
     "difficulty": "easy",
     "text": "What is the basic unit of life?",
     "options": [
@@ -56,38 +42,10 @@
     "hint": "Every living organism is built from these."
   },
   {
-    "id": "biology_health-05",
-    "category":"science",
-    "difficulty": "easy",
-    "text": "Which blood cells mainly fight infection?",
-    "options": [
-      "Red blood cells",
-      "White blood cells",
-      "Platelets",
-      "Plasma"
-    ],
-    "correct": 1,
-    "hint": "They are also called leucocytes."
-  },
-  {
-    "id": "biology_health-06",
-    "category":"science",
-    "difficulty": "easy",
-    "text": "How many bones does an adult human body have?",
-    "options": [
-      "106",
-      "206",
-      "306",
-      "256"
-    ],
-    "correct": 1,
-    "hint": "Babies have more, because some bones fuse as they grow."
-  },
-  {
     "id": "biology_health-07",
-    "category":"science",
+    "category": "science",
     "difficulty": "easy",
-    "text": "Which gas do humans breathe out in the largest amount among these?",
+    "text": "Which gas made in our cells during respiration is breathed out as a waste product?",
     "options": [
       "Oxygen",
       "Nitrogen",
@@ -99,7 +57,7 @@
   },
   {
     "id": "biology_health-08",
-    "category":"science",
+    "category": "science",
     "difficulty": "medium",
     "text": "Which hormone, made in the pancreas, lowers blood sugar?",
     "options": [
@@ -113,7 +71,7 @@
   },
   {
     "id": "biology_health-09",
-    "category":"science",
+    "category": "science",
     "difficulty": "medium",
     "text": "Which disease is caused by a long lack of vitamin C?",
     "options": [
@@ -127,7 +85,7 @@
   },
   {
     "id": "biology_health-10",
-    "category":"science",
+    "category": "science",
     "difficulty": "medium",
     "text": "Which blood group is known as the universal donor for red blood cells?",
     "options": [
@@ -141,7 +99,7 @@
   },
   {
     "id": "biology_health-11",
-    "category":"science",
+    "category": "science",
     "difficulty": "medium",
     "text": "Which part of the brain mainly controls balance and coordination?",
     "options": [
@@ -155,7 +113,7 @@
   },
   {
     "id": "biology_health-12",
-    "category":"science",
+    "category": "science",
     "difficulty": "medium",
     "text": "Which organ produces bile?",
     "options": [
@@ -168,22 +126,8 @@
     "hint": "Bile is stored in the gallbladder."
   },
   {
-    "id": "biology_health-13",
-    "category":"science",
-    "difficulty": "medium",
-    "text": "Who discovered penicillin in 1928?",
-    "options": [
-      "Louis Pasteur",
-      "Alexander Fleming",
-      "Robert Koch",
-      "Joseph Lister"
-    ],
-    "correct": 1,
-    "hint": "He noticed a mould killing bacteria in a dish in London."
-  },
-  {
     "id": "biology_health-14",
-    "category":"science",
+    "category": "science",
     "difficulty": "medium",
     "text": "Which mineral is needed to make haemoglobin in red blood cells?",
     "options": [
@@ -197,7 +141,7 @@
   },
   {
     "id": "biology_health-15",
-    "category":"science",
+    "category": "science",
     "difficulty": "medium",
     "text": "Which is the largest organ of the human body?",
     "options": [
@@ -211,7 +155,7 @@
   },
   {
     "id": "biology_health-16",
-    "category":"science",
+    "category": "science",
     "difficulty": "hard",
     "text": "How many pairs of cranial nerves does the human body have?",
     "options": [
@@ -225,7 +169,7 @@
   },
   {
     "id": "biology_health-17",
-    "category":"science",
+    "category": "science",
     "difficulty": "hard",
     "text": "Which gland is often called the master gland of the body?",
     "options": [
@@ -239,7 +183,7 @@
   },
   {
     "id": "biology_health-18",
-    "category":"science",
+    "category": "science",
     "difficulty": "hard",
     "text": "Which English physician described the circulation of blood in 1628?",
     "options": [
@@ -253,7 +197,7 @@
   },
   {
     "id": "biology_health-19",
-    "category":"science",
+    "category": "science",
     "difficulty": "hard",
     "text": "Which bacterium causes tuberculosis?",
     "options": [
@@ -267,7 +211,7 @@
   },
   {
     "id": "biology_health-20",
-    "category":"science",
+    "category": "science",
     "difficulty": "hard",
     "text": "A shortage of which vitamin is a common cause of night blindness?",
     "options": [
@@ -281,7 +225,7 @@
   },
   {
     "id": "biology_health-21",
-    "category":"science",
+    "category": "science",
     "difficulty": "hard",
     "text": "Which part of the kidney nephron does the first filtering of blood?",
     "options": [
@@ -295,7 +239,7 @@
   },
   {
     "id": "biology_health-22",
-    "category":"science",
+    "category": "science",
     "difficulty": "expert",
     "text": "Which enzyme unwinds the DNA double helix during replication?",
     "options": [
@@ -309,7 +253,7 @@
   },
   {
     "id": "biology_health-23",
-    "category":"science",
+    "category": "science",
     "difficulty": "expert",
     "text": "Which hormone, made by the corpus luteum, keeps the uterine lining in early pregnancy?",
     "options": [
@@ -323,7 +267,7 @@
   },
   {
     "id": "biology_health-24",
-    "category":"science",
+    "category": "science",
     "difficulty": "expert",
     "text": "Which heart valve lies between the left atrium and the left ventricle?",
     "options": [
@@ -337,7 +281,7 @@
   },
   {
     "id": "biology_health-25",
-    "category":"science",
+    "category": "science",
     "difficulty": "expert",
     "text": "Which internal organ is best known for regrowing after part of it is removed?",
     "options": [
@@ -351,7 +295,7 @@
   },
   {
     "id": "space-01",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "easy",
     "text": "Which is the largest planet in the solar system?",
     "options": [
@@ -365,7 +309,7 @@
   },
   {
     "id": "space-02",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "easy",
     "text": "Which star is at the centre of our solar system?",
     "options": [
@@ -379,7 +323,7 @@
   },
   {
     "id": "space-03",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "easy",
     "text": "How many planets are there in our solar system?",
     "options": [
@@ -393,7 +337,7 @@
   },
   {
     "id": "space-04",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "easy",
     "text": "Which part of the Sun is visible as a pearly halo during a total solar eclipse?",
     "options": [
@@ -407,7 +351,7 @@
   },
   {
     "id": "space-05",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "easy",
     "text": "What is the natural satellite of Earth?",
     "options": [
@@ -421,7 +365,7 @@
   },
   {
     "id": "space-06",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "easy",
     "text": "Which planet has the most prominent ring system?",
     "options": [
@@ -435,7 +379,7 @@
   },
   {
     "id": "space-07",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "easy",
     "text": "Which Indian mission orbited Mars in 2014?",
     "options": [
@@ -449,7 +393,7 @@
   },
   {
     "id": "space-08",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "medium",
     "text": "Who was the first human to travel into space?",
     "options": [
@@ -463,7 +407,7 @@
   },
   {
     "id": "space-09",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "medium",
     "text": "Who was the first woman to travel into space?",
     "options": [
@@ -477,7 +421,7 @@
   },
   {
     "id": "space-10",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "medium",
     "text": "Who was the first Indian to travel into space?",
     "options": [
@@ -491,7 +435,7 @@
   },
   {
     "id": "space-11",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "medium",
     "text": "What is the name of India's first mission to study the Sun?",
     "options": [
@@ -505,7 +449,7 @@
   },
   {
     "id": "space-12",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "medium",
     "text": "Which is the hottest planet in the solar system?",
     "options": [
@@ -519,7 +463,7 @@
   },
   {
     "id": "space-13",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "medium",
     "text": "What is the name of the galaxy that contains our solar system?",
     "options": [
@@ -533,7 +477,7 @@
   },
   {
     "id": "space-14",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "medium",
     "text": "Which mission first put humans on the Moon?",
     "options": [
@@ -547,21 +491,21 @@
   },
   {
     "id": "space-15",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "medium",
     "text": "Which planet takes the longest to orbit the Sun?",
     "options": [
       "Uranus",
       "Saturn",
       "Neptune",
-      "Pluto"
+      "Mercury"
     ],
     "correct": 2,
     "hint": "One orbit takes about 165 Earth years."
   },
   {
     "id": "space-16",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "hard",
     "text": "Which is the largest moon of Saturn?",
     "options": [
@@ -574,22 +518,8 @@
     "hint": "It is bigger than the planet Mercury."
   },
   {
-    "id": "space-17",
-    "category":"space_universe",
-    "difficulty": "hard",
-    "text": "What is the approximate speed of light in vacuum?",
-    "options": [
-      "3 x 10^6 m/s",
-      "3 x 10^8 m/s",
-      "3 x 10^10 m/s",
-      "3 x 10^5 m/s"
-    ],
-    "correct": 1,
-    "hint": "Sunlight takes about 8 minutes to reach Earth."
-  },
-  {
     "id": "space-18",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "hard",
     "text": "Which Indian mission landed near the Moon's south polar region in 2023?",
     "options": [
@@ -603,7 +533,7 @@
   },
   {
     "id": "space-19",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "hard",
     "text": "Which space telescope was launched in 1990 and named after an American astronomer?",
     "options": [
@@ -617,21 +547,21 @@
   },
   {
     "id": "space-20",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "hard",
-    "text": "What is the name of the Sun's outer atmosphere seen during a total solar eclipse?",
+    "text": "Which layer of the Sun is its visible surface, giving off most of its light?",
     "options": [
       "Chromosphere",
       "Corona",
       "Photosphere",
       "Heliosphere"
     ],
-    "correct": 1,
-    "hint": "It looks like a pearly white halo around the dark Moon."
+    "correct": 2,
+    "hint": "Its temperature is about 5,500 degrees Celsius."
   },
   {
     "id": "space-21",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "hard",
     "text": "Roughly how many light years is one parsec?",
     "options": [
@@ -645,7 +575,7 @@
   },
   {
     "id": "space-22",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "expert",
     "text": "Which space agency ran the Hayabusa2 mission that returned samples from asteroid Ryugu?",
     "options": [
@@ -659,7 +589,7 @@
   },
   {
     "id": "space-23",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "expert",
     "text": "Which spacecraft, launched in 1977, has travelled farthest and entered interstellar space?",
     "options": [
@@ -673,7 +603,7 @@
   },
   {
     "id": "space-24",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "expert",
     "text": "Which star is the nearest known star to the Sun after the Sun itself?",
     "options": [
@@ -687,7 +617,7 @@
   },
   {
     "id": "space-25",
-    "category":"space_universe",
+    "category": "space_universe",
     "difficulty": "expert",
     "text": "Which was India's first mission to the Moon, launched in 2008?",
     "options": [
@@ -701,7 +631,7 @@
   },
   {
     "id": "computers_tech-01",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "easy",
     "text": "What does CPU stand for?",
     "options": [
@@ -715,7 +645,7 @@
   },
   {
     "id": "computers_tech-02",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "easy",
     "text": "What does RAM stand for?",
     "options": [
@@ -729,7 +659,7 @@
   },
   {
     "id": "computers_tech-03",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "easy",
     "text": "Which company developed the Windows operating system?",
     "options": [
@@ -743,7 +673,7 @@
   },
   {
     "id": "computers_tech-04",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "easy",
     "text": "What does HTML stand for?",
     "options": [
@@ -757,7 +687,7 @@
   },
   {
     "id": "computers_tech-05",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "easy",
     "text": "Which device is used to type text into a computer?",
     "options": [
@@ -771,7 +701,7 @@
   },
   {
     "id": "computers_tech-06",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "easy",
     "text": "What is the full form of USB?",
     "options": [
@@ -785,7 +715,7 @@
   },
   {
     "id": "computers_tech-07",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "easy",
     "text": "IISc, one of India's top science institutes, is located in which city?",
     "options": [
@@ -799,7 +729,7 @@
   },
   {
     "id": "computers_tech-08",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "medium",
     "text": "Who is known as the father of the World Wide Web?",
     "options": [
@@ -813,7 +743,7 @@
   },
   {
     "id": "computers_tech-09",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "medium",
     "text": "Which programming language was created by James Gosling at Sun Microsystems?",
     "options": [
@@ -827,7 +757,7 @@
   },
   {
     "id": "computers_tech-10",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "medium",
     "text": "What does ROM stand for?",
     "options": [
@@ -841,7 +771,7 @@
   },
   {
     "id": "computers_tech-11",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "medium",
     "text": "Which programmer started the Linux kernel and also created Git?",
     "options": [
@@ -855,7 +785,7 @@
   },
   {
     "id": "computers_tech-12",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "medium",
     "text": "Which number system do computers use internally?",
     "options": [
@@ -869,7 +799,7 @@
   },
   {
     "id": "computers_tech-13",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "medium",
     "text": "How many bits make up one byte?",
     "options": [
@@ -883,7 +813,7 @@
   },
   {
     "id": "computers_tech-14",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "medium",
     "text": "Which language is mainly used to style web pages?",
     "options": [
@@ -897,7 +827,7 @@
   },
   {
     "id": "computers_tech-15",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "medium",
     "text": "What does the term phishing mean in computer security?",
     "options": [
@@ -911,7 +841,7 @@
   },
   {
     "id": "computers_tech-16",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "hard",
     "text": "Which search method explores a graph level by level using a queue?",
     "options": [
@@ -925,7 +855,7 @@
   },
   {
     "id": "computers_tech-17",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "hard",
     "text": "What is the time complexity of binary search on a sorted array?",
     "options": [
@@ -939,7 +869,7 @@
   },
   {
     "id": "computers_tech-18",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "hard",
     "text": "Which protocol is used to send email from a client to a mail server?",
     "options": [
@@ -953,7 +883,7 @@
   },
   {
     "id": "computers_tech-19",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "hard",
     "text": "Which data structure follows last-in, first-out order?",
     "options": [
@@ -967,7 +897,7 @@
   },
   {
     "id": "computers_tech-20",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "hard",
     "text": "Which company released the Intel 4004 in 1971?",
     "options": [
@@ -981,7 +911,7 @@
   },
   {
     "id": "computers_tech-21",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "hard",
     "text": "What does SQL stand for?",
     "options": [
@@ -995,7 +925,7 @@
   },
   {
     "id": "computers_tech-22",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "expert",
     "text": "Which public-key encryption algorithm is named after its three inventors?",
     "options": [
@@ -1009,7 +939,7 @@
   },
   {
     "id": "computers_tech-23",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "expert",
     "text": "In which year was the first version of the Python language released?",
     "options": [
@@ -1023,7 +953,7 @@
   },
   {
     "id": "computers_tech-24",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "expert",
     "text": "Which sorting algorithm has worst-case time O(n log n) and is not stable?",
     "options": [
@@ -1037,7 +967,7 @@
   },
   {
     "id": "computers_tech-25",
-    "category":"computer_gk",
+    "category": "computer_gk",
     "difficulty": "expert",
     "text": "Which famous 1994 processor bug was about floating-point division?",
     "options": [
@@ -1051,7 +981,7 @@
   },
   {
     "id": "sports-01",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "easy",
     "text": "How many players from one football (soccer) team are on the field at a time?",
     "options": [
@@ -1065,7 +995,7 @@
   },
   {
     "id": "sports-02",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "easy",
     "text": "Where were the 2024 Summer Olympics held?",
     "options": [
@@ -1079,7 +1009,7 @@
   },
   {
     "id": "sports-03",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "easy",
     "text": "Which sport is played at Wimbledon?",
     "options": [
@@ -1093,7 +1023,7 @@
   },
   {
     "id": "sports-04",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "easy",
     "text": "How many players from one cricket team are on the field at a time?",
     "options": [
@@ -1107,7 +1037,7 @@
   },
   {
     "id": "sports-05",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "easy",
     "text": "Which sport uses the terms birdie and bogey?",
     "options": [
@@ -1121,7 +1051,7 @@
   },
   {
     "id": "sports-06",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "easy",
     "text": "In which sport is the Stanley Cup awarded?",
     "options": [
@@ -1135,7 +1065,7 @@
   },
   {
     "id": "sports-07",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "easy",
     "text": "Which racket sport is played with a shuttlecock?",
     "options": [
@@ -1149,7 +1079,7 @@
   },
   {
     "id": "sports-08",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "medium",
     "text": "Who was the first Indian woman to win an individual Olympic medal?",
     "options": [
@@ -1163,7 +1093,7 @@
   },
   {
     "id": "sports-09",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "medium",
     "text": "Which country has won the most FIFA World Cup titles?",
     "options": [
@@ -1177,7 +1107,7 @@
   },
   {
     "id": "sports-10",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "medium",
     "text": "Which Indian cricketer captained India to victory in the 1983 World Cup?",
     "options": [
@@ -1191,7 +1121,7 @@
   },
   {
     "id": "sports-11",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "medium",
     "text": "In which year did India win its first Cricket World Cup?",
     "options": [
@@ -1205,7 +1135,7 @@
   },
   {
     "id": "sports-12",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "medium",
     "text": "How many Grand Slam tennis tournaments are there each year?",
     "options": [
@@ -1219,7 +1149,7 @@
   },
   {
     "id": "sports-13",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "medium",
     "text": "Which country hosted the 2022 FIFA World Cup?",
     "options": [
@@ -1233,7 +1163,7 @@
   },
   {
     "id": "sports-14",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "medium",
     "text": "Which Indian athlete is known as the Flying Sikh?",
     "options": [
@@ -1247,7 +1177,7 @@
   },
   {
     "id": "sports-15",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "medium",
     "text": "Which sport was Dhyan Chand famous for?",
     "options": [
@@ -1261,7 +1191,7 @@
   },
   {
     "id": "sports-16",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "hard",
     "text": "Which country has won the most Olympic gold medals overall?",
     "options": [
@@ -1275,7 +1205,7 @@
   },
   {
     "id": "sports-17",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "hard",
     "text": "Which footballer has won the Ballon d'Or the most times?",
     "options": [
@@ -1289,7 +1219,7 @@
   },
   {
     "id": "sports-18",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "hard",
     "text": "Which sport made its Olympic debut at Paris 2024?",
     "options": [
@@ -1303,7 +1233,7 @@
   },
   {
     "id": "sports-19",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "hard",
     "text": "Which Indian athlete won the gold medal in men's javelin at the Tokyo Olympics?",
     "options": [
@@ -1317,7 +1247,7 @@
   },
   {
     "id": "sports-20",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "hard",
     "text": "How many players from one basketball team are on the court at a time?",
     "options": [
@@ -1331,7 +1261,7 @@
   },
   {
     "id": "sports-21",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "hard",
     "text": "Which Indian city hosted the 2010 Commonwealth Games?",
     "options": [
@@ -1345,7 +1275,7 @@
   },
   {
     "id": "sports-22",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "expert",
     "text": "Which bowler has taken the most wickets in Test cricket?",
     "options": [
@@ -1359,7 +1289,7 @@
   },
   {
     "id": "sports-23",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "expert",
     "text": "In which year were the first Asian Games held?",
     "options": [
@@ -1373,7 +1303,7 @@
   },
   {
     "id": "sports-24",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "expert",
     "text": "Which Indian chess player became the youngest World Chess Champion in 2024?",
     "options": [
@@ -1387,7 +1317,7 @@
   },
   {
     "id": "sports-25",
-    "category":"sports",
+    "category": "sports",
     "difficulty": "expert",
     "text": "Which athlete holds the men's 100 metres world record of 9.58 seconds?",
     "options": [
@@ -1401,7 +1331,7 @@
   },
   {
     "id": "literature-01",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who wrote the play Romeo and Juliet?",
     "options": [
@@ -1415,7 +1345,7 @@
   },
   {
     "id": "literature-02",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who wrote the Ramcharitmanas in Awadhi?",
     "options": [
@@ -1429,7 +1359,7 @@
   },
   {
     "id": "literature-03",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who wrote Gitanjali, for which he won the Nobel Prize in 1913?",
     "options": [
@@ -1443,7 +1373,7 @@
   },
   {
     "id": "literature-04",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who wrote the novel Pride and Prejudice?",
     "options": [
@@ -1457,7 +1387,7 @@
   },
   {
     "id": "literature-05",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Which epic is traditionally attributed to Valmiki?",
     "options": [
@@ -1471,7 +1401,7 @@
   },
   {
     "id": "literature-06",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who wrote the novel Frankenstein?",
     "options": [
@@ -1485,7 +1415,7 @@
   },
   {
     "id": "literature-07",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who wrote The Discovery of India?",
     "options": [
@@ -1499,7 +1429,7 @@
   },
   {
     "id": "literature-08",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who wrote the Hindi novel Godaan?",
     "options": [
@@ -1513,7 +1443,7 @@
   },
   {
     "id": "literature-09",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who wrote The God of Small Things, which won the Booker Prize in 1997?",
     "options": [
@@ -1527,7 +1457,7 @@
   },
   {
     "id": "literature-10",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Which Russian writer wrote War and Peace?",
     "options": [
@@ -1541,7 +1471,7 @@
   },
   {
     "id": "literature-11",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Which sage is traditionally credited with composing the Mahabharata?",
     "options": [
@@ -1555,7 +1485,7 @@
   },
   {
     "id": "literature-12",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who wrote the Sanskrit play Abhijnanashakuntalam?",
     "options": [
@@ -1569,7 +1499,7 @@
   },
   {
     "id": "literature-13",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who wrote the autobiography Wings of Fire?",
     "options": [
@@ -1583,7 +1513,7 @@
   },
   {
     "id": "literature-14",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who wrote One Hundred Years of Solitude?",
     "options": [
@@ -1597,7 +1527,7 @@
   },
   {
     "id": "literature-15",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who wrote the novel Anandamath, in which the song Vande Mataram appears?",
     "options": [
@@ -1611,7 +1541,7 @@
   },
   {
     "id": "literature-16",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Who wrote Midnight's Children, which won the Booker Prize in 1981?",
     "options": [
@@ -1625,7 +1555,7 @@
   },
   {
     "id": "literature-17",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Who wrote Malgudi Days, set in a fictional South Indian town?",
     "options": [
@@ -1639,7 +1569,7 @@
   },
   {
     "id": "literature-18",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Which Tamil poet wrote the Thirukkural?",
     "options": [
@@ -1653,7 +1583,7 @@
   },
   {
     "id": "literature-19",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Which Bengali novelist wrote Devdas?",
     "options": [
@@ -1667,7 +1597,7 @@
   },
   {
     "id": "literature-20",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Who wrote the 1958 novel Things Fall Apart?",
     "options": [
@@ -1681,7 +1611,7 @@
   },
   {
     "id": "literature-21",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Who wrote the novel Ulysses, published in 1922?",
     "options": [
@@ -1695,7 +1625,7 @@
   },
   {
     "id": "literature-22",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "expert",
     "text": "Which Urdu poet was known as Asadullah Khan before his pen name?",
     "options": [
@@ -1709,7 +1639,7 @@
   },
   {
     "id": "literature-23",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "expert",
     "text": "Who wrote the Hindi epic poem Kamayani, published in 1936?",
     "options": [
@@ -1723,7 +1653,7 @@
   },
   {
     "id": "literature-24",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "expert",
     "text": "Which ancient grammarian wrote the Ashtadhyayi?",
     "options": [
@@ -1737,7 +1667,7 @@
   },
   {
     "id": "literature-25",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "expert",
     "text": "Who wrote The Tale of Genji, often called one of the first novels?",
     "options": [
@@ -1751,7 +1681,7 @@
   },
   {
     "id": "art_culture-01",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "easy",
     "text": "Which classical dance form comes from Tamil Nadu?",
     "options": [
@@ -1765,7 +1695,7 @@
   },
   {
     "id": "art_culture-02",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "easy",
     "text": "Which festival of lights is celebrated by Hindus in autumn?",
     "options": [
@@ -1779,7 +1709,7 @@
   },
   {
     "id": "art_culture-03",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "easy",
     "text": "Which art of decorating floors and doorsteps with coloured powder is common during festivals?",
     "options": [
@@ -1793,7 +1723,7 @@
   },
   {
     "id": "art_culture-04",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "easy",
     "text": "Which Indian state is famous for Madhubani paintings?",
     "options": [
@@ -1807,7 +1737,7 @@
   },
   {
     "id": "art_culture-05",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "easy",
     "text": "Which classical dance comes from Odisha?",
     "options": [
@@ -1821,7 +1751,7 @@
   },
   {
     "id": "art_culture-06",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "easy",
     "text": "Which stringed instrument is famously played by Ravi Shankar?",
     "options": [
@@ -1835,7 +1765,7 @@
   },
   {
     "id": "art_culture-07",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "easy",
     "text": "Which spring festival is known as the festival of colours?",
     "options": [
@@ -1849,7 +1779,7 @@
   },
   {
     "id": "art_culture-08",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "medium",
     "text": "Which painter is known for oil paintings of Indian mythological scenes such as Shakuntala?",
     "options": [
@@ -1863,7 +1793,7 @@
   },
   {
     "id": "art_culture-09",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "medium",
     "text": "Warli painting belongs to which Indian state?",
     "options": [
@@ -1877,7 +1807,7 @@
   },
   {
     "id": "art_culture-10",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "medium",
     "text": "Which instrument is the main one used in South Indian Carnatic music and linked with Goddess Saraswati?",
     "options": [
@@ -1891,7 +1821,7 @@
   },
   {
     "id": "art_culture-11",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "medium",
     "text": "Which dance of Kerala uses elaborate face makeup and costumes?",
     "options": [
@@ -1905,7 +1835,7 @@
   },
   {
     "id": "art_culture-12",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "medium",
     "text": "Who painted The Last Supper?",
     "options": [
@@ -1919,7 +1849,7 @@
   },
   {
     "id": "art_culture-13",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "medium",
     "text": "Who painted The Starry Night?",
     "options": [
@@ -1933,7 +1863,7 @@
   },
   {
     "id": "art_culture-14",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "medium",
     "text": "Which classical dance of North India is linked to the stories of Krishna and takes its name from the word for story?",
     "options": [
@@ -1947,7 +1877,7 @@
   },
   {
     "id": "art_culture-15",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "medium",
     "text": "Who directed the 1955 film Pather Panchali?",
     "options": [
@@ -1961,7 +1891,7 @@
   },
   {
     "id": "art_culture-16",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "hard",
     "text": "Which painter, born in Budapest to an Indian father, is a pioneer of modern Indian art?",
     "options": [
@@ -1975,7 +1905,7 @@
   },
   {
     "id": "art_culture-17",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "hard",
     "text": "In which city is the Brihadeeswarar Temple, a UNESCO World Heritage Site, located?",
     "options": [
@@ -1989,7 +1919,7 @@
   },
   {
     "id": "art_culture-18",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "hard",
     "text": "Who composed the tune of the song Vande Mataram?",
     "options": [
@@ -2003,7 +1933,7 @@
   },
   {
     "id": "art_culture-19",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "hard",
     "text": "Which rock shelters with prehistoric paintings are located in Madhya Pradesh?",
     "options": [
@@ -2017,7 +1947,7 @@
   },
   {
     "id": "art_culture-20",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "hard",
     "text": "Which classical dance from Manipur is known for gentle, flowing movements?",
     "options": [
@@ -2031,7 +1961,7 @@
   },
   {
     "id": "art_culture-21",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "hard",
     "text": "Which festival of Assam is celebrated with the Bihu dance?",
     "options": [
@@ -2045,7 +1975,7 @@
   },
   {
     "id": "art_culture-22",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "expert",
     "text": "The Ajanta Caves are famous for which kind of art?",
     "options": [
@@ -2059,7 +1989,7 @@
   },
   {
     "id": "art_culture-23",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "expert",
     "text": "Who is traditionally credited with writing the Natya Shastra?",
     "options": [
@@ -2073,7 +2003,7 @@
   },
   {
     "id": "art_culture-24",
-    "category":"indian_gk",
+    "category": "indian_gk",
     "difficulty": "expert",
     "text": "Who founded the Bengal School of painting?",
     "options": [
@@ -2086,22 +2016,8 @@
     "hint": "He was a nephew of Rabindranath Tagore."
   },
   {
-    "id": "art_culture-25",
-    "category":"indian_gk",
-    "difficulty": "expert",
-    "text": "Which Mughal emperor commissioned the Taj Mahal?",
-    "options": [
-      "Akbar",
-      "Jahangir",
-      "Shah Jahan",
-      "Aurangzeb"
-    ],
-    "correct": 2,
-    "hint": "It was built as a tomb for his wife Mumtaz Mahal."
-  },
-  {
     "id": "awards-01",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "easy",
     "text": "What is the highest civilian award in India?",
     "options": [
@@ -2115,7 +2031,7 @@
   },
   {
     "id": "awards-02",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "easy",
     "text": "Which is India's highest military award for valour in the face of the enemy?",
     "options": [
@@ -2129,7 +2045,7 @@
   },
   {
     "id": "awards-03",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "easy",
     "text": "In which city are most Nobel Prizes presented, except the Peace Prize?",
     "options": [
@@ -2143,7 +2059,7 @@
   },
   {
     "id": "awards-04",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "easy",
     "text": "Which is India's highest literary award?",
     "options": [
@@ -2157,7 +2073,7 @@
   },
   {
     "id": "awards-05",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "easy",
     "text": "Which award is the highest honour for contribution to Indian cinema?",
     "options": [
@@ -2171,7 +2087,7 @@
   },
   {
     "id": "awards-06",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "easy",
     "text": "Which award is given every year by the Academy in Hollywood?",
     "options": [
@@ -2185,7 +2101,7 @@
   },
   {
     "id": "awards-07",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "easy",
     "text": "Which is India's highest award for gallantry in peacetime?",
     "options": [
@@ -2199,7 +2115,7 @@
   },
   {
     "id": "awards-08",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "medium",
     "text": "Who was the first Indian to win a Nobel Prize?",
     "options": [
@@ -2213,7 +2129,7 @@
   },
   {
     "id": "awards-09",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "medium",
     "text": "Which Indian scientist won the 1930 Nobel Prize in Physics for the Raman effect?",
     "options": [
@@ -2227,7 +2143,7 @@
   },
   {
     "id": "awards-10",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "medium",
     "text": "Which Indian economist won the Nobel Prize in Economics in 1998?",
     "options": [
@@ -2241,7 +2157,7 @@
   },
   {
     "id": "awards-11",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "medium",
     "text": "Which Indian-origin author won the Booker Prize in 2008 for The White Tiger?",
     "options": [
@@ -2255,7 +2171,7 @@
   },
   {
     "id": "awards-12",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "medium",
     "text": "Which Indian award is given to scientists for outstanding work and is named after a chemist?",
     "options": [
@@ -2269,7 +2185,7 @@
   },
   {
     "id": "awards-13",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "medium",
     "text": "Which prize is awarded every four years to mathematicians under 40?",
     "options": [
@@ -2283,7 +2199,7 @@
   },
   {
     "id": "awards-14",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "medium",
     "text": "The Nobel Prizes were created by the will of which inventor of dynamite?",
     "options": [
@@ -2297,7 +2213,7 @@
   },
   {
     "id": "awards-15",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "medium",
     "text": "Who was the first recipient of the Dadasaheb Phalke Award in 1969?",
     "options": [
@@ -2311,7 +2227,7 @@
   },
   {
     "id": "awards-16",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "hard",
     "text": "Which country gives the Ramon Magsaysay Award?",
     "options": [
@@ -2325,7 +2241,7 @@
   },
   {
     "id": "awards-17",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "hard",
     "text": "Which is India's second highest civilian honour, after Bharat Ratna?",
     "options": [
@@ -2339,7 +2255,7 @@
   },
   {
     "id": "awards-18",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "hard",
     "text": "Which Indian composer shared the 2009 Oscar for Best Original Score for Slumdog Millionaire?",
     "options": [
@@ -2353,7 +2269,7 @@
   },
   {
     "id": "awards-19",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "hard",
     "text": "Who was the first Indian to win an Academy Award?",
     "options": [
@@ -2367,7 +2283,7 @@
   },
   {
     "id": "awards-20",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "hard",
     "text": "What is India's highest honour for sports achievement, named after a hockey legend?",
     "options": [
@@ -2381,7 +2297,7 @@
   },
   {
     "id": "awards-21",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "hard",
     "text": "Which Indian-American scientist shared the 1983 Nobel Prize in Physics for work on stellar structure?",
     "options": [
@@ -2395,7 +2311,7 @@
   },
   {
     "id": "awards-22",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "expert",
     "text": "Which Indian scientist shared the 1968 Nobel Prize in Physiology or Medicine?",
     "options": [
@@ -2409,7 +2325,7 @@
   },
   {
     "id": "awards-23",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "expert",
     "text": "In which year did Kailash Satyarthi share the Nobel Peace Prize?",
     "options": [
@@ -2423,7 +2339,7 @@
   },
   {
     "id": "awards-24",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "expert",
     "text": "Which Indian-born economist shared the 2019 Nobel Prize in Economics with Esther Duflo and Michael Kremer?",
     "options": [
@@ -2437,7 +2353,7 @@
   },
   {
     "id": "awards-25",
-    "category":"current_affairs",
+    "category": "current_affairs",
     "difficulty": "expert",
     "text": "Which Indian filmmaker received an honorary Academy Award in 1992?",
     "options": [
@@ -2451,7 +2367,7 @@
   },
   {
     "id": "famous_firsts-01",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who was the first Prime Minister of Pakistan?",
     "options": [
@@ -2465,7 +2381,7 @@
   },
   {
     "id": "famous_firsts-02",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who was the first President of independent India?",
     "options": [
@@ -2479,7 +2395,7 @@
   },
   {
     "id": "famous_firsts-03",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who was the first Indian-born woman to go to space?",
     "options": [
@@ -2493,7 +2409,7 @@
   },
   {
     "id": "famous_firsts-04",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who was the first Indian woman to climb Mount Everest?",
     "options": [
@@ -2507,7 +2423,7 @@
   },
   {
     "id": "famous_firsts-05",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Who was the first Indian to win an individual Olympic gold medal?",
     "options": [
@@ -2521,7 +2437,7 @@
   },
   {
     "id": "famous_firsts-06",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Which was the first Indian feature film with sound?",
     "options": [
@@ -2535,7 +2451,7 @@
   },
   {
     "id": "famous_firsts-07",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "easy",
     "text": "Which was the first full-length Indian feature film, made in 1913?",
     "options": [
@@ -2549,7 +2465,7 @@
   },
   {
     "id": "famous_firsts-08",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who was the first Indian woman to win the Booker Prize?",
     "options": [
@@ -2563,7 +2479,7 @@
   },
   {
     "id": "famous_firsts-09",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Which Indian state was the first to be formed on a linguistic basis, in 1953?",
     "options": [
@@ -2577,7 +2493,7 @@
   },
   {
     "id": "famous_firsts-10",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who led the first Indian expedition to Antarctica in 1981?",
     "options": [
@@ -2591,7 +2507,7 @@
   },
   {
     "id": "famous_firsts-11",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who was the first Indian woman to win the Miss World title?",
     "options": [
@@ -2605,7 +2521,7 @@
   },
   {
     "id": "famous_firsts-12",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Which Indian athlete won two silver medals at the 1900 Paris Olympics?",
     "options": [
@@ -2619,7 +2535,7 @@
   },
   {
     "id": "famous_firsts-13",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who was the first Chief Justice of independent India?",
     "options": [
@@ -2633,7 +2549,7 @@
   },
   {
     "id": "famous_firsts-14",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who was the first Indian woman to become Governor of an Indian state?",
     "options": [
@@ -2647,7 +2563,7 @@
   },
   {
     "id": "famous_firsts-15",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "medium",
     "text": "Who was the first woman to become Prime Minister of India?",
     "options": [
@@ -2661,7 +2577,7 @@
   },
   {
     "id": "famous_firsts-16",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Who was the first Indian to swim across the English Channel, in 1958?",
     "options": [
@@ -2675,7 +2591,7 @@
   },
   {
     "id": "famous_firsts-17",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Who was the first woman to become Chief Minister of an Indian state?",
     "options": [
@@ -2689,7 +2605,7 @@
   },
   {
     "id": "famous_firsts-18",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Who was the first Indian Governor-General of independent India?",
     "options": [
@@ -2703,7 +2619,7 @@
   },
   {
     "id": "famous_firsts-19",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Which Indian city got the country's first metro rail service in 1984?",
     "options": [
@@ -2713,25 +2629,11 @@
       "Chennai"
     ],
     "correct": 1,
-    "hint": "Its first underground section was in the east of the city."
-  },
-  {
-    "id": "famous_firsts-20",
-    "category":"famous_personalities",
-    "difficulty": "hard",
-    "text": "Who was the first Indian to win a Nobel Prize in a science subject?",
-    "options": [
-      "CV Raman",
-      "Har Gobind Khorana",
-      "S Chandrasekhar",
-      "Venkatraman Ramakrishnan"
-    ],
-    "correct": 0,
-    "hint": "He won in Physics in 1930."
+    "hint": "Its first section ran from Esplanade to Bhowanipore."
   },
   {
     "id": "famous_firsts-21",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "hard",
     "text": "Which country was the first to land a spacecraft near the Moon's south polar region in 2023?",
     "options": [
@@ -2745,7 +2647,7 @@
   },
   {
     "id": "famous_firsts-22",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "expert",
     "text": "Who was the first Indian woman to win the Miss Universe title?",
     "options": [
@@ -2759,7 +2661,7 @@
   },
   {
     "id": "famous_firsts-23",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "expert",
     "text": "In which year did India's Mars orbiter reach Mars on its first attempt?",
     "options": [
@@ -2773,7 +2675,7 @@
   },
   {
     "id": "famous_firsts-24",
-    "category":"famous_personalities",
+    "category": "famous_personalities",
     "difficulty": "expert",
     "text": "Who was the first woman to be elected President of the United Nations General Assembly?",
     "options": [
@@ -2784,19 +2686,5 @@
     ],
     "correct": 0,
     "hint": "She was elected in 1953."
-  },
-  {
-    "id": "famous_firsts-25",
-    "category":"famous_personalities",
-    "difficulty": "expert",
-    "text": "Who was India's first Chief Election Commissioner?",
-    "options": [
-      "TN Seshan",
-      "Sukumar Sen",
-      "SY Quraishi",
-      "Om Prakash Rawat"
-    ],
-    "correct": 1,
-    "hint": "He served from 1950 to 1958."
   }
 ]
