@@ -42,6 +42,25 @@ class Prefs(context: Context) {
             sp.edit().putBoolean("sound", value).apply()
         }
 
+    /** Daily reminder on or off. Off until the member turns it on in Settings. */
+    var reminderOn: Boolean
+        get() = sp.getBoolean("reminder_on", false)
+        set(value) {
+            sp.edit().putBoolean("reminder_on", value).apply()
+        }
+
+    var reminderHour: Int
+        get() = sp.getInt("reminder_hour", 19)
+        set(value) {
+            sp.edit().putInt("reminder_hour", value).apply()
+        }
+
+    var reminderMinute: Int
+        get() = sp.getInt("reminder_minute", 0)
+        set(value) {
+            sp.edit().putInt("reminder_minute", value).apply()
+        }
+
     /** Moves to the next question by itself after an answer. The Next button always works too. */
     var autoNext: Boolean
         get() = sp.getBoolean("auto_next", true)

@@ -133,4 +133,11 @@
     <string name="level_medium">Medium</string>
     <string name="level_expert">Expert</string>
     <string name="level_genius">Genius</string>
+    <!-- daily reminder -->
+    <string name="reminder_title">Daily reminder</string>
+    <string name="reminder_on">Remind me every day</string>
+    <string name="reminder_time">Time: %1$s</string>
+    <string name="reminder_denied">Notifications are off for this app. Turn them on in phone settings to get the reminder.</string>
+    <string name="reminder_channel">Daily reminder</string>
+    <string name="reminder_body">Time for the GK quiz today. Come and play!</string>
 </resources>

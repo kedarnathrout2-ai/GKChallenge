@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!-- No internet permission: the app works fully offline and sends nothing anywhere. -->
+    <!-- Needed on Android 13 and later to show the daily reminder. Asked only when the member switches it on. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
         android:allowBackup="false"

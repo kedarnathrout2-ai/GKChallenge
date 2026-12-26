@@ -132,4 +132,11 @@
     <string name="level_medium">মাঝারি</string>
     <string name="level_expert">বিশেষজ্ঞ</string>
     <string name="level_genius">প্রতিভা</string>
+    <!-- daily reminder -->
+    <string name="reminder_title">দৈনিক অনুস্মারক</string>
+    <string name="reminder_on">প্রতিদিন মনে করিয়ে দিন</string>
+    <string name="reminder_time">সময়: %1$s</string>
+    <string name="reminder_denied">এই অ্যাপের বিজ্ঞপ্তি বন্ধ আছে। অনুস্মারক পেতে ফোনের সেটিংসে চালু করুন।</string>
+    <string name="reminder_channel">দৈনিক অনুস্মারক</string>
+    <string name="reminder_body">আজকের জিকে কুইজ খেলার সময় হয়েছে। চলো খেলি!</string>
 </resources>

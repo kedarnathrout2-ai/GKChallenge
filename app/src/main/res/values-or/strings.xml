@@ -132,4 +132,11 @@
     <string name="level_medium">ମଧ୍ୟମ</string>
     <string name="level_expert">ବିଶେଷଜ୍ଞ</string>
     <string name="level_genius">ପ୍ରତିଭା</string>
+    <!-- daily reminder -->
+    <string name="reminder_title">ଦୈନିକ ସ୍ମାରକ</string>
+    <string name="reminder_on">ପ୍ରତିଦିନ ମନେ ପକାଅ</string>
+    <string name="reminder_time">ସମୟ: %1$s</string>
+    <string name="reminder_denied">ଏହି ଆପ ପାଇଁ ସୂଚନା ବନ୍ଦ ଅଛି। ସ୍ମାରକ ପାଇବାକୁ ଫୋନ୍ ସେଟିଂସରେ ଏଗୁଡ଼ିକୁ ଚାଲୁ କରନ୍ତୁ।</string>
+    <string name="reminder_channel">ଦୈନିକ ସ୍ମାରକ</string>
+    <string name="reminder_body">ଆଜିର ଜିକେ କ୍ୱିଜ୍ ଖେଳିବାର ସମୟ ହୋଇଛି। ଆସନ୍ତୁ ଖେଳିବା!</string>
 </resources>

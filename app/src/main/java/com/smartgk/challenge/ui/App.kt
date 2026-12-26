@@ -66,6 +66,7 @@ import com.smartgk.challenge.R
 import com.smartgk.challenge.audio.Sound
 import com.smartgk.challenge.audio.Speaker
 import com.smartgk.challenge.data.Prefs
+import com.smartgk.challenge.reminder.Reminders
 import com.smartgk.challenge.data.QuestionBank
 import com.smartgk.challenge.logic.AnswerResult
 import com.smartgk.challenge.logic.Categories
@@ -294,6 +295,9 @@ fun App() {
     var autoNextOn by remember { mutableStateOf(prefs.autoNext) }
     var snap by remember { mutableStateOf(Snap.of(prefs)) }
     var splashDone by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) {
+        if (prefs.reminderOn) Reminders.schedule(context, prefs)
+    }
     var screen by remember {
         mutableStateOf<Screen>(if (prefs.language == null) Screen.Language else Screen.Home)
     }
@@ -303,20 +307,19 @@ fun App() {
         else -> isSystemInDarkTheme()
     }
 
+    // Play now: the level and length picked on Home. Only the pool size can make it shorter.
+    fun startPlay(level: PlayLevel, count: Int?) {
+        val picked = Scoring.selectForPlay(bank, level, count, System.nanoTime())
+        screen = Screen.Quiz(Mode.MIXED, null, picked)
+    }
+
     fun startQuiz(mode: Mode, category: String?) {
         if (mode.needsCategory && category == null) {
             screen = Screen.Topics(mode)
             return
         }
         if (mode == Mode.MIXED) {
-            // Mixed GK uses the length and level chosen on Home. Only the pool size can make it shorter.
-            val picked = Scoring.selectForPlay(
-                bank,
-                PlayLevel.fromKey(prefs.levelChoice),
-                prefs.challengeChoice.takeIf { it > 0 },
-                System.nanoTime()
-            )
-            screen = Screen.Quiz(mode, null, picked)
+            startPlay(PlayLevel.fromKey(prefs.levelChoice), prefs.challengeChoice.takeIf { it > 0 })
             return
         }
         val questions = Scoring.selectQuestions(bank, mode, category, LocalDate.now())
@@ -339,9 +342,9 @@ fun App() {
                     available = bank.size,
                     trophiesUnlocked = Trophies.unlockedCount(trophyStats(prefs)),
                     onMode = { Sound.tap(soundOn); startQuiz(it, null) },
-                    onPlay = {
+                    onPlay = { level, count ->
                         Sound.tap(soundOn)
-                        startQuiz(Mode.MIXED, null)
+                        startPlay(level, count)
                     },
                     onBonus = {
                         claimBonus(prefs)
@@ -376,6 +379,7 @@ fun App() {
                         autoNextOn = it
                         prefs.autoNext = it
                     },
+                    prefs = prefs,
                     onReset = {
                         prefs.resetProgress()
                         snap = Snap.of(prefs)
@@ -984,6 +988,7 @@ private fun SettingsScreen(
     onSound: (Boolean) -> Unit,
     autoNext: Boolean,
     onAutoNext: (Boolean) -> Unit,
+    prefs: Prefs,
     onReset: () -> Unit,
     onBack: () -> Unit
 ) {
@@ -1028,6 +1033,8 @@ private fun SettingsScreen(
             Text(stringResource(R.string.setting_auto_next), modifier = Modifier.weight(1f))
             Switch(checked = autoNext, onCheckedChange = onAutoNext)
         }
+
+        ReminderSettings(prefs)
 
         OutlinedButton(onClick = { confirm = true }, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(R.string.reset_progress))

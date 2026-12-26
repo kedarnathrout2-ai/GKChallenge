@@ -132,4 +132,11 @@
     <string name="level_medium">मध्यम</string>
     <string name="level_expert">विशेषज्ञ</string>
     <string name="level_genius">जीनियस</string>
+    <!-- daily reminder -->
+    <string name="reminder_title">रोज़ाना याद दिलाना</string>
+    <string name="reminder_on">हर दिन याद दिलाएँ</string>
+    <string name="reminder_time">समय: %1$s</string>
+    <string name="reminder_denied">इस ऐप के लिए सूचनाएँ बंद हैं। याद दिलाने के लिए फ़ोन की सेटिंग में इन्हें चालू करें।</string>
+    <string name="reminder_channel">रोज़ाना याद दिलाना</string>
+    <string name="reminder_body">आज का जीके क्विज़ खेलने का समय हो गया है। आइए खेलें!</string>
 </resources>

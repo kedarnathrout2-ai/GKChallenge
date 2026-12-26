@@ -132,4 +132,11 @@
     <string name="level_medium">మధ్యస్థ</string>
     <string name="level_expert">నిపుణుడు</string>
     <string name="level_genius">మేధావి</string>
+    <!-- daily reminder -->
+    <string name="reminder_title">రోజువారీ రిమైండర్</string>
+    <string name="reminder_on">ప్రతి రోజు గుర్తు చేయి</string>
+    <string name="reminder_time">సమయం: %1$s</string>
+    <string name="reminder_denied">ఈ యాప్ కోసం నోటిఫికేషన్లు ఆఫ్‌లో ఉన్నాయి. రిమైండర్ కోసం ఫోన్ సెట్టింగ్స్‌లో ఆన్ చేయండి.</string>
+    <string name="reminder_channel">రోజువారీ రిమైండర్</string>
+    <string name="reminder_body">ఈరోజు జీకే క్విజ్ ఆడే సమయం వచ్చింది. రండి ఆడదాం!</string>
 </resources>
