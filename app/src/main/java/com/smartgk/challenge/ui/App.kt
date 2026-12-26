@@ -4,7 +4,9 @@ import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
 import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.togetherWith
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateFloat
@@ -104,8 +106,15 @@ private val rankNames = listOf(
 )
 
 private sealed class Screen {
+    data object Splash : Screen()
+    data object Welcome : Screen()
     data object Language : Screen()
+    data object Level : Screen()
+    data object Challenge : Screen()
     data object Home : Screen()
+    data object Battle : Screen()
+    data object Spin : Screen()
+    data object Surprise : Screen()
     data object Leaderboard : Screen()
     data object Progress : Screen()
     data object Settings : Screen()
@@ -233,6 +242,31 @@ private fun claimBonus(prefs: Prefs): Boolean {
     return true
 }
 
+/** Where the app starts: the opening steps on first launch, the dashboard after that. */
+private fun openingStart(p: Prefs): Screen {
+    if (!p.onboarded && p.language != null && p.onboardStep == 0) {
+        // Installed before the opening screens existed: keep the saved language and skip the opening.
+        p.onboarded = true
+    }
+    if (p.onboarded) return Screen.Home
+    return when (p.onboardStep) {
+        0 -> Screen.Splash
+        1 -> Screen.Welcome
+        2 -> Screen.Language
+        3 -> Screen.Level
+        else -> Screen.Challenge
+    }
+}
+
+private fun Screen.isOpening(): Boolean =
+    this == Screen.Splash || this == Screen.Welcome || this == Screen.Language ||
+        this == Screen.Level || this == Screen.Challenge
+
+private fun finishOpening(p: Prefs) {
+    p.onboarded = true
+    p.onboardStep = 0
+}
+
 private fun levelLabel(lv: PlayLevel): Int = when (lv) {
     PlayLevel.BEGINNER -> R.string.level_beginner
     PlayLevel.MEDIUM -> R.string.level_medium
@@ -294,13 +328,10 @@ fun App() {
     var soundOn by remember { mutableStateOf(prefs.sound) }
     var autoNextOn by remember { mutableStateOf(prefs.autoNext) }
     var snap by remember { mutableStateOf(Snap.of(prefs)) }
-    var splashDone by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) {
         if (prefs.reminderOn) Reminders.schedule(context, prefs)
     }
-    var screen by remember {
-        mutableStateOf<Screen>(if (prefs.language == null) Screen.Language else Screen.Home)
-    }
+    var screen by remember { mutableStateOf<Screen>(openingStart(prefs)) }
     val dark = when (themeChoice) {
         1 -> false
         2 -> true
@@ -328,13 +359,61 @@ fun App() {
 
     MaterialTheme(colorScheme = if (dark) darkColorScheme() else lightColorScheme()) {
         Surface(modifier = Modifier.fillMaxSize()) {
-            BackHandler(enabled = screen !is Screen.Home && screen !is Screen.Language) {
+            BackHandler(enabled = screen !is Screen.Home && !screen.isOpening()) {
                 screen = Screen.Home
             }
-            when (val s = screen) {
-                Screen.Language -> LanguageScreen { tag ->
+            AnimatedContent(
+                targetState = screen,
+                transitionSpec = { fadeIn(tween(350)) togetherWith fadeOut(tween(250)) },
+                label = "screen"
+            ) { current ->
+            when (val s = current) {
+                Screen.Splash -> SplashIntro {
+                    prefs.onboardStep = 1
+                    screen = Screen.Welcome
+                }
+                Screen.Welcome -> WelcomeScreen {
+                    prefs.onboardStep = 2
+                    screen = Screen.Language
+                }
+                Screen.Language -> LanguageCards { tag ->
                     prefs.language = tag
+                    prefs.onboardStep = 3
+                    screen = Screen.Level
                     context.activity()?.recreate()
+                }
+                Screen.Level -> LevelPicker(
+                    onPick = { lv ->
+                        prefs.levelChoice = lv.key
+                        prefs.onboardStep = 4
+                        screen = Screen.Challenge
+                    },
+                    onSkip = {
+                        prefs.onboardStep = 4
+                        screen = Screen.Challenge
+                    }
+                )
+                Screen.Challenge -> ChallengePicker(
+                    onPick = { n ->
+                        prefs.challengeChoice = n
+                        finishOpening(prefs)
+                        snap = Snap.of(prefs)
+                        screen = Screen.Home
+                    },
+                    onSkip = {
+                        finishOpening(prefs)
+                        snap = Snap.of(prefs)
+                        screen = Screen.Home
+                    }
+                )
+                Screen.Battle -> BattleScreen(bank) { screen = Screen.Home }
+                Screen.Spin -> SpinScreen(prefs) {
+                    snap = Snap.of(prefs)
+                    screen = Screen.Home
+                }
+                Screen.Surprise -> SurpriseScreen(bank, prefs) {
+                    snap = Snap.of(prefs)
+                    screen = Screen.Home
                 }
                 Screen.Home -> HomeScreen(
                     snap = snap,
@@ -415,38 +494,8 @@ fun App() {
                     onHome = { screen = Screen.Home }
                 )
             }
-            if (!splashDone) {
-                SplashScreen { splashDone = true }
             }
         }
-    }
-}
-
-@Composable
-private fun SplashScreen(onDone: () -> Unit) {
-    LaunchedEffect(Unit) {
-        delay(1500)
-        onDone()
-    }
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(Color(0xFF000125)),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Center
-    ) {
-        Image(
-            painter = painterResource(R.drawable.splash_brain),
-            contentDescription = null,
-            modifier = Modifier.size(200.dp)
-        )
-        Spacer(Modifier.height(16.dp))
-        Text(
-            stringResource(R.string.app_name),
-            color = Color(0xFFFFD54F),
-            fontWeight = FontWeight.Bold,
-            style = MaterialTheme.typography.titleLarge
-        )
     }
 }
 
@@ -564,29 +613,63 @@ private fun HomeScreen(
                 }
             }
         }
-        Mode.entries.forEach { m ->
+        val tiles: List<Pair<Int, () -> Unit>> = listOf(
+            R.string.tile_play_now to { onPlay(level, if (length == 0) null else length) },
+            R.string.tile_daily to { onMode(Mode.DAILY) },
+            R.string.tile_battle to { onNav(Screen.Battle) },
+            R.string.tile_speed to { onMode(Mode.SPEED) },
+            R.string.tile_endless to { onMode(Mode.ENDLESS) },
+            R.string.tile_trophies to { onNav(Screen.Trophies) },
+            R.string.tile_leaderboard to { onNav(Screen.Leaderboard) },
+            R.string.tile_progress to { onNav(Screen.Progress) }
+        )
+        tiles.chunked(2).forEach { pair ->
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                pair.forEach { (label, action) ->
+                    DashTile(stringResource(label), Modifier.weight(1f), action)
+                }
+            }
+        }
+        Text(
+            stringResource(R.string.trophies_count, trophiesUnlocked, Trophies.all.size),
+            style = MaterialTheme.typography.bodySmall
+        )
+        Card(onClick = { onNav(Screen.Surprise) }, modifier = Modifier.fillMaxWidth()) {
+            Column(modifier = Modifier.padding(16.dp)) {
+                Text(stringResource(R.string.dash_surprise_title), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                Text(stringResource(R.string.dash_surprise_sub))
+            }
+        }
+        Card(onClick = { onNav(Screen.Spin) }, modifier = Modifier.fillMaxWidth()) {
+            Column(modifier = Modifier.padding(16.dp)) {
+                Text(stringResource(R.string.dash_spin_title), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                Text(stringResource(R.string.dash_spin_sub))
+            }
+        }
+        Text(stringResource(R.string.dash_more_modes), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+        Mode.entries.filter { it != Mode.DAILY && it != Mode.SPEED && it != Mode.ENDLESS }.forEach { m ->
             Button(onClick = { onMode(m) }, modifier = Modifier.fillMaxWidth()) {
                 Text(stringResource(modeLabel(m)))
             }
         }
         Text(stringResource(R.string.mode_note), style = MaterialTheme.typography.bodySmall)
-        OutlinedButton(onClick = { onNav(Screen.Trophies) }, modifier = Modifier.fillMaxWidth()) {
-            Column(modifier = Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(stringResource(R.string.trophies_title))
-                Text(
-                    stringResource(R.string.trophies_count, trophiesUnlocked, Trophies.all.size),
-                    style = MaterialTheme.typography.bodySmall
-                )
-            }
-        }
-        OutlinedButton(onClick = { onNav(Screen.Leaderboard) }, modifier = Modifier.fillMaxWidth()) {
-            Text(stringResource(R.string.nav_leaderboard))
-        }
-        OutlinedButton(onClick = { onNav(Screen.Progress) }, modifier = Modifier.fillMaxWidth()) {
-            Text(stringResource(R.string.nav_progress))
-        }
         OutlinedButton(onClick = { onNav(Screen.Settings) }, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(R.string.nav_settings))
+        }
+    }
+}
+
+@Composable
+private fun DashTile(label: String, modifier: Modifier, onClick: () -> Unit) {
+    Card(onClick = onClick, modifier = modifier) {
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(76.dp)
+                .padding(8.dp),
+            contentAlignment = Alignment.Center
+        ) {
+            Text(label, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, maxLines = 2)
         }
     }
 }
